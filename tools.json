@@ -3093,6 +3093,174 @@
    "stars": 19135,
    "lic": "GPL-2.0",
    "checked": "2026-11-29"
+  },
+  {
+   "name": "whisper.cpp",
+   "repo": "ggml-org/whisper.cpp",
+   "cat": "motion",
+   "desc": "تفريغ الكلام لنص بسرعة على جهازك من غير إنترنت.",
+   "kw": [
+    "speech",
+    "to",
+    "text",
+    "transcribe",
+    "whisper",
+    "offline",
+    "subtitles",
+    "تفريغ",
+    "صوت",
+    "نص",
+    "ترجمة"
+   ],
+   "stars": 55667,
+   "lic": "MIT",
+   "checked": "2026-11-29"
+  },
+  {
+   "name": "React",
+   "repo": "react/react",
+   "cat": "web",
+   "desc": "مكتبة بناء واجهات المواقع والتطبيقات الأشهر في العالم.",
+   "kw": [
+    "react",
+    "javascript",
+    "ui",
+    "frontend",
+    "components",
+    "website",
+    "ريأكت",
+    "واجهة",
+    "موقع",
+    "تطبيق"
+   ],
+   "stars": 252948,
+   "lic": "MIT",
+   "checked": "2026-11-29"
+  },
+  {
+   "name": "Docusaurus",
+   "repo": "meta/docusaurus",
+   "cat": "web",
+   "desc": "بيعمل موقع توثيق ودليل استخدام لمشروعك.",
+   "kw": [
+    "docs",
+    "documentation",
+    "website",
+    "static",
+    "markdown",
+    "توثيق",
+    "دليل",
+    "موقع"
+   ],
+   "stars": 66819,
+   "lic": "MIT",
+   "checked": "2026-11-29"
+  },
+  {
+   "name": "Eleventy",
+   "repo": "11ty/buildawesome",
+   "cat": "web",
+   "desc": "مولّد مواقع ثابتة بسيط ومرن.",
+   "kw": [
+    "static",
+    "site",
+    "generator",
+    "blog",
+    "html",
+    "موقع",
+    "ثابت",
+    "مدونة"
+   ],
+   "stars": 20062,
+   "lic": "MIT",
+   "checked": "2026-11-29"
+  },
+  {
+   "name": "Cal.com",
+   "repo": "calcom/cal.diy",
+   "cat": "apps",
+   "desc": "جدولة مواعيد واجتماعات، بديل Calendly.",
+   "kw": [
+    "scheduling",
+    "booking",
+    "meetings",
+    "calendar",
+    "calendly",
+    "appointments",
+    "مواعيد",
+    "حجز",
+    "اجتماعات",
+    "جدولة"
+   ],
+   "stars": 50492,
+   "lic": "MIT",
+   "checked": "2026-11-29"
+  },
+  {
+   "name": "Ente",
+   "repo": "ente/ente",
+   "cat": "apps",
+   "desc": "تخزين صور مشفّر بالكامل، بديل Google Photos.",
+   "kw": [
+    "photos",
+    "encrypted",
+    "backup",
+    "storage",
+    "privacy",
+    "صور",
+    "مشفر",
+    "نسخ",
+    "احتياطي",
+    "خصوصية"
+   ],
+   "stars": 30647,
+   "lic": "AGPL-3.0",
+   "checked": "2026-11-29"
+  },
+  {
+   "name": "llama.cpp",
+   "repo": "ggml-org/llama.cpp",
+   "cat": "ai",
+   "desc": "بتشغّل نماذج الذكاء الاصطناعي اللغوية على جهازك العادي.",
+   "kw": [
+    "llm",
+    "local",
+    "model",
+    "run",
+    "offline",
+    "chatgpt",
+    "inference",
+    "نموذج",
+    "ذكاء",
+    "اصطناعي",
+    "محلي",
+    "تشغيل"
+   ],
+   "stars": 136640,
+   "lic": "MIT",
+   "checked": "2026-11-29"
+  },
+  {
+   "name": "ComfyUI",
+   "repo": "Comfy-Org/ComfyUI",
+   "cat": "ai",
+   "desc": "توليد صور بالذكاء الاصطناعي بواجهة عقد مرنة.",
+   "kw": [
+    "image",
+    "generation",
+    "stable",
+    "diffusion",
+    "workflow",
+    "ai",
+    "art",
+    "توليد",
+    "صور",
+    "ذكاء",
+    "اصطناعي"
+   ],
+   "stars": 149226,
+   "lic": "GPL-3.0",
+   "checked": "2026-11-29"
   }
  ]
 }
