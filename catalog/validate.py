@@ -8,7 +8,7 @@ The existing entries in tools.json are never changed or removed.
 import json, os, sys, urllib.request, urllib.error, datetime
 
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
-MIN_STARS = 1000
+MIN_STARS = 3000
 MAX_IDLE_DAYS = 548  # about 18 months
 OK_LICENSES = {"MIT","Apache-2.0","GPL-2.0","GPL-3.0","AGPL-3.0","LGPL-2.1","LGPL-3.0",
   "BSD-2-Clause","BSD-3-Clause","MPL-2.0","ISC","Unlicense","0BSD","Zlib","BSL-1.0","CC0-1.0",
@@ -20,6 +20,30 @@ def api(repo):
                  **({"Authorization": "Bearer " + TOKEN} if TOKEN else {})})
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.load(r)
+
+NEG = ("Business Source", "Commons Clause", "Elastic License", "Server Side Public", "Sustainable Use", "non-commercial", "NonCommercial")
+
+def detect_license(repo):
+    """When GitHub cannot name the licence, read the LICENSE file and accept only plain, well-known texts."""
+    try:
+        req = urllib.request.Request("https://api.github.com/repos/" + repo + "/license",
+            headers={"Accept": "application/vnd.github+json", "User-Agent": "finder-catalog",
+                     **({"Authorization": "Bearer " + TOKEN} if TOKEN else {})})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            j = json.load(r)
+        import base64
+        t = base64.b64decode(j["content"]).decode("utf-8", "ignore")[:4000]
+    except Exception:
+        return ""
+    if any(n.lower() in t.lower() for n in NEG):
+        return ""
+    if "GNU AFFERO GENERAL PUBLIC LICENSE" in t: return "AGPL-3.0"
+    if "GNU LESSER GENERAL PUBLIC LICENSE" in t: return "LGPL-3.0" if "Version 3" in t else "LGPL-2.1"
+    if "GNU GENERAL PUBLIC LICENSE" in t: return "GPL-3.0" if "Version 3" in t else "GPL-2.0"
+    if "Apache License" in t and "Version 2.0" in t: return "Apache-2.0"
+    if t.lstrip().startswith("MIT License") or "Permission is hereby granted, free of charge" in t: return "MIT"
+    if "Redistribution and use in source and binary forms" in t: return "BSD-3-Clause"
+    return ""
 
 def main():
     seed = json.load(open("catalog/seed.json", encoding="utf-8"))
@@ -39,8 +63,6 @@ def main():
         repo = e["repo"]
         if repo.lower() in known:
             continue
-        if repo in rejected and rejected[repo].get("day") == str(today):
-            continue
         try:
             g = api(repo)
         except urllib.error.HTTPError as ex:
@@ -49,6 +71,8 @@ def main():
             rejected[repo] = {"reason": "api failure", "day": str(today)}; continue
         why = None
         spdx = (g.get("license") or {}).get("spdx_id") or ""
+        if spdx in ("", "NOASSERTION", "Other"):
+            spdx = detect_license(g["full_name"]) or spdx
         pushed = datetime.datetime.strptime(g["pushed_at"][:10], "%Y-%m-%d").date()
         if g.get("archived"): why = "archived"
         elif g.get("disabled"): why = "disabled"
