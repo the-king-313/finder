@@ -46,7 +46,12 @@ def detect_license(repo):
     return ""
 
 def main():
-    seed = json.load(open("catalog/seed.json", encoding="utf-8"))
+    import glob
+    seed = {"new_categories": [], "tools": []}
+    for f in sorted(glob.glob("catalog/seed*.json")):
+        part = json.load(open(f, encoding="utf-8"))
+        seed["new_categories"] += part.get("new_categories", [])
+        seed["tools"] += part.get("tools", [])
     db = json.load(open("tools.json", encoding="utf-8"))
     have_cat = {c["id"] for c in db["categories"]}
     for c in seed.get("new_categories", []):
@@ -59,9 +64,14 @@ def main():
         rejected = {}
     today = datetime.date.today()
     added, skipped = [], []
+    by = {t["repo"].lower(): t for t in db["tools"]}
     for e in seed["tools"]:
         repo = e["repo"]
         if repo.lower() in known:
+            cur = by.get(repo.lower())
+            if cur is not None and cur.get("checked"):  # only seed-added entries; the original 50 stay untouched
+                cur["desc"], cur["kw"], cur["cat"], cur["name"] = e["desc"], e["kw"], e["cat"], e["name"]
+                cur.pop("auto", None)
             continue
         try:
             g = api(repo)
