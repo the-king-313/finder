@@ -835,6 +835,70 @@
     "تايتل",
     "كابشن"
    ]
+  },
+  {
+   "name": "Bootstrap",
+   "repo": "twbs/bootstrap",
+   "cat": "web",
+   "desc": "إطار CSS وجافاسكريبت لبناء مواقع متجاوبة على الموبايل بسرعة، بقوالب وأزرار جاهزة.",
+   "kw": [
+    "css",
+    "framework",
+    "responsive",
+    "website",
+    "ui",
+    "components",
+    "mobile",
+    "bootstrap",
+    "موقع",
+    "تصميم",
+    "متجاوب",
+    "واجهة",
+    "قوالب",
+    "أزرار"
+   ]
+  },
+  {
+   "name": "Firecrawl",
+   "repo": "firecrawl/firecrawl",
+   "cat": "ai",
+   "desc": "بيسحب محتوى المواقع ويحوّله لنص منظم (Markdown) تقدر تدّيه لأي أداة ذكاء اصطناعي. رخصة AGPL.",
+   "kw": [
+    "scrape",
+    "crawler",
+    "markdown",
+    "web",
+    "data",
+    "ai",
+    "api",
+    "extract",
+    "سحب",
+    "مواقع",
+    "بيانات",
+    "زحف",
+    "استخراج",
+    "نصوص"
+   ]
+  },
+  {
+   "name": "Hermes Agent",
+   "repo": "NousResearch/hermes-agent",
+   "cat": "ai",
+   "desc": "مساعد ذكاء اصطناعي بيشتغل كوكيل ويتعلم من استخدامك مع الوقت.",
+   "kw": [
+    "agent",
+    "ai",
+    "assistant",
+    "automation",
+    "llm",
+    "chatbot",
+    "وكيل",
+    "مساعد",
+    "ذكاء",
+    "اصطناعي",
+    "اتمتة",
+    "شات"
+   ]
   }
  ]
 }
