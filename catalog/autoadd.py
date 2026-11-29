@@ -25,7 +25,7 @@ TOPICS = {
  "sec": ["encryption","privacy","vulnerability-scanner","firewall","antivirus","authentication","security-tools","secrets-management","ssl","waf","intrusion-detection"],
 }
 BAD_TOPICS = {"awesome","awesome-list","tutorial","tutorials","course","courses","learning","interview","roadmap","books","book","cheatsheet","cheatsheets","resources","dotfiles","leetcode","education","list","guide","handbook","hacking","pentest","pentesting","exploit","exploits","malware","red-team","redteam","offensive-security","hacking-tools","bugbounty","bug-bounty","ctf","payload","payloads","crack","cracker","keylogger","botnet","ddos","phishing","free-books","interview-questions","coding-interview","system-design","101","challenges","scraper-bot","leak","leaks","cheat","cheats","wordlist","wordlists"}
-BAD_NAME = re.compile(r"(awesome|interview|roadmap|tutorial|cheat|course|handbook|free-programming|dotfiles|^learn|leetcode|books?$)", re.I)
+BAD_NAME = re.compile(r"(-zh|zh-|-cn|cn-|_zh|trpl|translation|translated|-book|book-|awesome|interview|roadmap|tutorial|cheat|course|handbook|free-programming|dotfiles|^learn|leetcode|books?$)", re.I)
 BAD_DESC = re.compile(r"(curated list|a list of|collection of (resources|links)|tutorial|interview|cheat ?sheet|roadmap|jailbreak|exploit|crack)", re.I)
 
 AR = {
@@ -50,15 +50,25 @@ def gh(url):
 def pretty(n):
     return n if any(c.isupper() for c in n) else re.sub(r"[-_.]+"," ",n).title().replace(" ","") if len(n)<4 else re.sub(r"[-_]+"," ",n).title() if "-" in n or "_" in n else n
 
+def latin_ok(d):
+    letters = [c for c in d if c.isalpha()]
+    return bool(letters) and sum(1 for c in letters if ord(c) < 128) / len(letters) >= 0.9
+
 def main():
     db = json.load(open("tools.json", encoding="utf-8"))
     known = {t["repo"].lower() for t in db["tools"]}
     names = {t["name"].lower() for t in db["tools"]}
     today = datetime.date.today()
+    # prune earlier automatic entries that fail the stricter filters
+    db["tools"] = [t for t in db["tools"] if not (t.get("auto") and (not latin_ok(t["desc"]) or BAD_NAME.search(t["name"]) or BAD_DESC.search(t["desc"])))]
+    known = {t["repo"].lower() for t in db["tools"]}
+    names = {t["name"].lower() for t in db["tools"]}
     added = []
+    quota = -(-MAX_NEW // len(TOPICS))
     for cat, topics in TOPICS.items():
+        n_cat = 0
         for tp in topics:
-            if len(added) >= MAX_NEW: break
+            if n_cat >= quota: break
             for page in (1, 2):
                 q = urllib.parse.quote("topic:%s stars:>=%d archived:false fork:false" % (tp, MIN_STARS))
                 try:
@@ -67,14 +77,14 @@ def main():
                     time.sleep(8); break
                 time.sleep(2.2)
                 for g in res.get("items", []):
-                    if len(added) >= MAX_NEW: break
+                    if n_cat >= quota: break
                     repo = g["full_name"]
                     if repo.lower() in known: continue
                     spdx = (g.get("license") or {}).get("spdx_id") or ""
                     top = set(g.get("topics") or [])
                     desc = (g.get("description") or "").strip()
                     if spdx not in OK or g.get("archived") or g.get("fork") or g.get("is_template") or g.get("disabled"): continue
-                    if not desc or len(desc) < 15 or top & BAD_TOPICS or BAD_NAME.search(g["name"]) or BAD_DESC.search(desc): continue
+                    if not desc or len(desc) < 15 or not latin_ok(desc) or top & BAD_TOPICS or BAD_NAME.search(g["name"]) or BAD_DESC.search(desc): continue
                     pushed = datetime.datetime.strptime(g["pushed_at"][:10], "%Y-%m-%d").date()
                     if (today - pushed).days > MAX_IDLE_DAYS: continue
                     if not re.search(r"[A-Za-z]", g["name"]): continue
@@ -90,7 +100,7 @@ def main():
                         if k not in seen: seen.add(k); out.append(k)
                     db["tools"].append({"name": g["name"], "repo": repo, "cat": cat, "desc": desc, "kw": out,
                         "stars": g["stargazers_count"], "lic": spdx, "checked": str(today), "auto": True})
-                    known.add(repo.lower()); names.add(g["name"].lower()); added.append(repo)
+                    known.add(repo.lower()); names.add(g["name"].lower()); added.append(repo); n_cat += 1
                 if len(res.get("items", [])) < 100: break
     json.dump(db, open("tools.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("auto added", len(added), "total", len(db["tools"]))
