@@ -1,0 +1,840 @@
+{
+ "categories": [
+  {
+   "id": "motion",
+   "label": "فيديو وصوت وموشن"
+  },
+  {
+   "id": "web",
+   "label": "مواقع"
+  },
+  {
+   "id": "apps",
+   "label": "تطبيقات وألعاب"
+  },
+  {
+   "id": "design",
+   "label": "تصميم وصور"
+  },
+  {
+   "id": "dev",
+   "label": "برمجة وقواعد بيانات"
+  },
+  {
+   "id": "ai",
+   "label": "ذكاء اصطناعي وأتمتة"
+  },
+  {
+   "id": "sec",
+   "label": "أمان المواقع"
+  }
+ ],
+ "tools": [
+  {
+   "name": "HyperFrames",
+   "repo": "heygen-com/hyperframes",
+   "cat": "motion",
+   "desc": "بيحوّل HTML لأنيميشن وفيديو MP4 — موشن جرافيك بالكود.",
+   "kw": [
+    "html",
+    "video",
+    "mp4",
+    "animation",
+    "motion",
+    "graphics",
+    "موشن",
+    "جرافيك",
+    "فيديو",
+    "انيميشن",
+    "اعلان",
+    "ريلز",
+    "reel"
+   ]
+  },
+  {
+   "name": "Motion Canvas",
+   "repo": "motion-canvas/motion-canvas",
+   "cat": "motion",
+   "desc": "حركة 2D بالكود وكابشنات متحركة ناعمة.",
+   "kw": [
+    "2d",
+    "animation",
+    "typescript",
+    "captions",
+    "كابشن",
+    "انيميشن",
+    "موشن",
+    "شرح",
+    "explainer"
+   ]
+  },
+  {
+   "name": "Blender",
+   "repo": "blender/blender",
+   "cat": "motion",
+   "desc": "3D ومجسمات ورندر للأنيميشن والمشاهد ثلاثية الأبعاد.",
+   "kw": [
+    "3d",
+    "model",
+    "render",
+    "animation",
+    "مجسم",
+    "ثري",
+    "دي",
+    "ثلاثي",
+    "الابعاد",
+    "رندر",
+    "مجسمات"
+   ]
+  },
+  {
+   "name": "FFmpeg",
+   "repo": "FFmpeg/FFmpeg",
+   "cat": "motion",
+   "desc": "تجميع ومونتاج وتحويل أي صيغة فيديو أو صوت.",
+   "kw": [
+    "video",
+    "convert",
+    "compress",
+    "احول",
+    "اصغر",
+    "تصغير",
+    "حجم",
+    "size",
+    "audio",
+    "mp4",
+    "mp3",
+    "تحويل",
+    "ضغط",
+    "فيديو",
+    "صوت",
+    "مونتاج",
+    "قص",
+    "دمج",
+    "trim",
+    "merge"
+   ]
+  },
+  {
+   "name": "three.js",
+   "repo": "mrdoob/three.js",
+   "cat": "motion",
+   "desc": "مشاهد 3D جوه المتصفح: لوجو بيلف، نجوم، إضاءة.",
+   "kw": [
+    "3d",
+    "webgl",
+    "javascript",
+    "browser",
+    "scene",
+    "مشهد",
+    "ثري",
+    "دي",
+    "متصفح",
+    "THREE"
+   ]
+  },
+  {
+   "name": "anime.js",
+   "repo": "juliangarnier/anime",
+   "cat": "motion",
+   "desc": "محرّك حركة خفيف للويب — الكابشنات والانتقالات.",
+   "kw": [
+    "animation",
+    "javascript",
+    "css",
+    "transition",
+    "gsap",
+    "keyframes",
+    "انيميشن",
+    "حركة",
+    "انتقال"
+   ]
+  },
+  {
+   "name": "PixiJS",
+   "repo": "pixijs/pixijs",
+   "cat": "motion",
+   "desc": "رسومات 2D سريعة على الويب بأداء عالي.",
+   "kw": [
+    "2d",
+    "canvas",
+    "webgl",
+    "game",
+    "sprite",
+    "لعبة",
+    "رسومات",
+    "canvas"
+   ]
+  },
+  {
+   "name": "Lottie",
+   "repo": "airbnb/lottie-web",
+   "cat": "motion",
+   "desc": "أنيميشن معمول في After Effects وبيتشغل على الويب والتطبيقات.",
+   "kw": [
+    "lottie",
+    "after",
+    "effects",
+    "json",
+    "animation",
+    "انيميشن",
+    "افتر",
+    "افكتس"
+   ]
+  },
+  {
+   "name": "Astro",
+   "repo": "withastro/astro",
+   "cat": "web",
+   "desc": "مواقع وصفحات هبوط سريعة جداً.",
+   "kw": [
+    "static",
+    "site",
+    "landing",
+    "page",
+    "fast",
+    "astro",
+    "صفحة",
+    "هبوط",
+    "موقع",
+    "ثابت",
+    "سريع",
+    "موقع",
+    "شركة"
+   ]
+  },
+  {
+   "name": "Next.js",
+   "repo": "vercel/next.js",
+   "cat": "web",
+   "desc": "مواقع ديناميكية بـ React لما الصفحة تحتاج بيانات.",
+   "kw": [
+    "react",
+    "ssr",
+    "nextjs",
+    "fullstack",
+    "useState",
+    "jsx",
+    "tsx",
+    "import",
+    "React",
+    "موقع",
+    "ديناميكي",
+    "ريأكت"
+   ]
+  },
+  {
+   "name": "Tailwind CSS",
+   "repo": "tailwindlabs/tailwindcss",
+   "cat": "web",
+   "desc": "تصميم سريع بالكلاسات بدل CSS متكرر.",
+   "kw": [
+    "css",
+    "utility",
+    "class",
+    "styling",
+    "تصميم",
+    "css",
+    "ستايل",
+    "كلاسات"
+   ]
+  },
+  {
+   "name": "Hugo",
+   "repo": "gohugoio/hugo",
+   "cat": "web",
+   "desc": "مواقع ثابتة بتتبني في ثواني.",
+   "kw": [
+    "static",
+    "blog",
+    "markdown",
+    "docs",
+    "مدونة",
+    "ملفات",
+    "markdown",
+    "موقع",
+    "ثابت"
+   ]
+  },
+  {
+   "name": "Strapi",
+   "repo": "strapi/strapi",
+   "cat": "web",
+   "desc": "لوحة تحكم ومحتوى للمواقع (Headless CMS).",
+   "kw": [
+    "cms",
+    "headless",
+    "admin",
+    "api",
+    "محتوى",
+    "لوحة",
+    "تحكم"
+   ]
+  },
+  {
+   "name": "Ghost",
+   "repo": "TryGhost/Ghost",
+   "cat": "web",
+   "desc": "منصة نشر ومدونة — بديل بلوجر لو عايز موقعك لوحدك.",
+   "kw": [
+    "blog",
+    "newsletter",
+    "publishing",
+    "مدونة",
+    "نشر",
+    "مقالات",
+    "نشرة"
+   ]
+  },
+  {
+   "name": "Flutter",
+   "repo": "flutter/flutter",
+   "cat": "apps",
+   "desc": "تطبيق أندرويد و iOS من كود واحد (بناء APK محتاج جهازك أو خدمة بناء).",
+   "kw": [
+    "mobile",
+    "android",
+    "ios",
+    "dart",
+    "apk",
+    "app",
+    "تطبيق",
+    "موبايل",
+    "اندرويد",
+    "ايفون",
+    "Widget",
+    "build",
+    "StatelessWidget"
+   ]
+  },
+  {
+   "name": "Expo",
+   "repo": "expo/expo",
+   "cat": "apps",
+   "desc": "بيبني APK على السحابة بخطة مجانية — بيحل مشكلة الأندرويد.",
+   "kw": [
+    "react",
+    "native",
+    "apk",
+    "build",
+    "android",
+    "تطبيق",
+    "موبايل",
+    "ريأكت",
+    "نيتف",
+    "import",
+    "from",
+    "react-native"
+   ]
+  },
+  {
+   "name": "Tauri",
+   "repo": "tauri-apps/tauri",
+   "cat": "apps",
+   "desc": "تطبيقات كمبيوتر خفيفة وحجمها صغير.",
+   "kw": [
+    "desktop",
+    "app",
+    "rust",
+    "exe",
+    "تطبيق",
+    "كمبيوتر",
+    "ويندوز"
+   ]
+  },
+  {
+   "name": "Penpot",
+   "repo": "penpot/penpot",
+   "cat": "design",
+   "desc": "بديل Figma مجاني — تصميم واجهات ونماذج أولية.",
+   "kw": [
+    "figma",
+    "ui",
+    "ux",
+    "prototype",
+    "design",
+    "واجهات",
+    "تصميم",
+    "نماذج"
+   ]
+  },
+  {
+   "name": "Krita",
+   "repo": "KDE/krita",
+   "cat": "design",
+   "desc": "رسم وتلوين احترافي — مناسب للرسومات والتصميم اليدوي.",
+   "kw": [
+    "paint",
+    "drawing",
+    "illustration",
+    "رسم",
+    "تلوين",
+    "رسومات",
+    "digital",
+    "painting"
+   ]
+  },
+  {
+   "name": "OWASP ZAP",
+   "repo": "zaproxy/zaproxy",
+   "cat": "sec",
+   "desc": "بيفحص الموقع الشغّال على أشهر الثغرات.",
+   "kw": [
+    "security",
+    "scan",
+    "vulnerability",
+    "web",
+    "فحص",
+    "ثغرات",
+    "امان",
+    "موقع",
+    "xss"
+   ]
+  },
+  {
+   "name": "Nuclei",
+   "repo": "projectdiscovery/nuclei",
+   "cat": "sec",
+   "desc": "فحص سريع بقوالب جاهزة للثغرات المعروفة.",
+   "kw": [
+    "vulnerability",
+    "templates",
+    "scan",
+    "cve",
+    "فحص",
+    "ثغرات",
+    "قوالب"
+   ]
+  },
+  {
+   "name": "Semgrep",
+   "repo": "semgrep/semgrep",
+   "cat": "sec",
+   "desc": "بيفحص كود الموقع نفسه قبل النشر.",
+   "kw": [
+    "static",
+    "analysis",
+    "code",
+    "security",
+    "scan",
+    "sast",
+    "فحص",
+    "كود",
+    "امان",
+    "قبل",
+    "النشر"
+   ]
+  },
+  {
+   "name": "sqlmap",
+   "repo": "sqlmapproject/sqlmap",
+   "cat": "sec",
+   "desc": "فحص حقن SQL — على مواقعك بس.",
+   "kw": [
+    "sql",
+    "injection",
+    "فحص",
+    "حقن",
+    "sql"
+   ]
+  },
+  {
+   "name": "TruffleHog",
+   "repo": "trufflesecurity/trufflehog",
+   "cat": "sec",
+   "desc": "بيلاقي باسوردات ومفاتيح مسربة في الكود.",
+   "kw": [
+    "secrets",
+    "leaked",
+    "keys",
+    "passwords",
+    "git",
+    "تسريب",
+    "باسورد",
+    "مفاتيح",
+    "API",
+    "key"
+   ]
+  },
+  {
+   "name": "dirsearch",
+   "repo": "maurosoria/dirsearch",
+   "cat": "sec",
+   "desc": "بيلاقي صفحات الأدمن والملفات المخفية.",
+   "kw": [
+    "hidden",
+    "files",
+    "admin",
+    "pages",
+    "directories",
+    "صفحات",
+    "ادمن",
+    "ملفات",
+    "مخفية"
+   ]
+  },
+  {
+   "name": "testssl.sh",
+   "repo": "testssl/testssl.sh",
+   "cat": "sec",
+   "desc": "بيفحص إعدادات HTTPS والشهادة.",
+   "kw": [
+    "https",
+    "ssl",
+    "tls",
+    "certificate",
+    "شهادة",
+    "https"
+   ]
+  },
+  {
+   "name": "Nikto",
+   "repo": "sullo/nikto",
+   "cat": "sec",
+   "desc": "فاحص سيرفرات كلاسيكي بيجيب المشاكل الشائعة.",
+   "kw": [
+    "web",
+    "server",
+    "scan",
+    "misconfiguration",
+    "فحص",
+    "سيرفر"
+   ]
+  },
+  {
+   "name": "Metasploit",
+   "repo": "rapid7/metasploit-framework",
+   "cat": "sec",
+   "desc": "إطار اختبار اختراق كامل — للمحترفين، على مواقعك بس.",
+   "kw": [
+    "penetration",
+    "testing",
+    "exploit",
+    "pentest",
+    "اختبار",
+    "اختراق"
+   ]
+  },
+  {
+   "name": "Inkscape",
+   "repo": "inkscape/inkscape",
+   "cat": "motion",
+   "desc": "رسم متجه (Vector) للوجوهات والأيقونات والبوسترات.",
+   "kw": [
+    "svg",
+    "vector",
+    "logo",
+    "illustrator",
+    "لوجو",
+    "ايقونات",
+    "فيكتور",
+    "اليستريتور"
+   ]
+  },
+  {
+   "name": "OBS Studio",
+   "repo": "obsproject/obs-studio",
+   "cat": "motion",
+   "desc": "تسجيل الشاشة وبث لايف مجاني بلا علامة مائية.",
+   "kw": [
+    "screen",
+    "record",
+    "stream",
+    "live",
+    "تسجيل",
+    "شاشة",
+    "بث",
+    "لايف",
+    "يوتيوب"
+   ]
+  },
+  {
+   "name": "Audacity",
+   "repo": "audacity/audacity",
+   "cat": "motion",
+   "desc": "تسجيل وتنضيف وتعديل الصوت.",
+   "kw": [
+    "audio",
+    "record",
+    "edit",
+    "podcast",
+    "صوت",
+    "تسجيل",
+    "بودكاست",
+    "تنضيف",
+    "ضوضاء"
+   ]
+  },
+  {
+   "name": "Kdenlive",
+   "repo": "KDE/kdenlive",
+   "cat": "motion",
+   "desc": "مونتاج فيديو بمسارات متعددة وتأثيرات.",
+   "kw": [
+    "video",
+    "editor",
+    "timeline",
+    "premiere",
+    "مونتاج",
+    "فيديو",
+    "تعديل"
+   ]
+  },
+  {
+   "name": "Shotcut",
+   "repo": "mltframework/shotcut",
+   "cat": "motion",
+   "desc": "مونتاج فيديو بسيط وخفيف على أي جهاز.",
+   "kw": [
+    "video",
+    "editor",
+    "simple",
+    "مونتاج",
+    "فيديو",
+    "بسيط",
+    "خفيف"
+   ]
+  },
+  {
+   "name": "GIMP",
+   "repo": "GNOME/gimp",
+   "cat": "design",
+   "desc": "تعديل الصور والفوتوشوب المجاني.",
+   "kw": [
+    "photoshop",
+    "photo",
+    "edit",
+    "retouch",
+    "فوتوشوب",
+    "تعديل",
+    "صور",
+    "ريتوتش"
+   ]
+  },
+  {
+   "name": "Vue",
+   "repo": "vuejs/core",
+   "cat": "web",
+   "desc": "إطار JavaScript سهل لواجهات تفاعلية.",
+   "kw": [
+    "vue",
+    "javascript",
+    "frontend",
+    "template",
+    "v-if",
+    "ref",
+    "واجهة",
+    "تفاعلية"
+   ]
+  },
+  {
+   "name": "Svelte",
+   "repo": "sveltejs/svelte",
+   "cat": "web",
+   "desc": "واجهات خفيفة وسريعة بكود أقل.",
+   "kw": [
+    "svelte",
+    "javascript",
+    "frontend",
+    "component",
+    "واجهة",
+    "خفيفة"
+   ]
+  },
+  {
+   "name": "Godot",
+   "repo": "godotengine/godot",
+   "cat": "apps",
+   "desc": "محرك ألعاب 2D و3D مجاني لأندرويد وكمبيوتر.",
+   "kw": [
+    "game",
+    "engine",
+    "gdscript",
+    "2d",
+    "3d",
+    "لعبة",
+    "العاب",
+    "محرك"
+   ]
+  },
+  {
+   "name": "Node.js",
+   "repo": "nodejs/node",
+   "cat": "dev",
+   "desc": "تشغيل JavaScript على السيرفر وبناء API.",
+   "kw": [
+    "node",
+    "npm",
+    "javascript",
+    "server",
+    "api",
+    "express",
+    "require",
+    "package.json",
+    "سيرفر"
+   ]
+  },
+  {
+   "name": "Django",
+   "repo": "django/django",
+   "cat": "dev",
+   "desc": "موقع وباك إند بـ Python ولوحة أدمن جاهزة.",
+   "kw": [
+    "python",
+    "backend",
+    "admin",
+    "orm",
+    "django",
+    "def",
+    "import",
+    "from",
+    "django",
+    "باك",
+    "اند",
+    "بايثون"
+   ]
+  },
+  {
+   "name": "Laravel",
+   "repo": "laravel/laravel",
+   "cat": "dev",
+   "desc": "باك إند PHP منظم لمواقع كاملة.",
+   "kw": [
+    "php",
+    "backend",
+    "mvc",
+    "eloquent",
+    "artisan",
+    "route",
+    "view",
+    "blade",
+    "<?php",
+    "$request",
+    "باك",
+    "اند"
+   ]
+  },
+  {
+   "name": "Supabase",
+   "repo": "supabase/supabase",
+   "cat": "dev",
+   "desc": "قاعدة بيانات وتسجيل دخول وتخزين بديل Firebase.",
+   "kw": [
+    "database",
+    "auth",
+    "firebase",
+    "postgres",
+    "storage",
+    "قاعدة",
+    "بيانات",
+    "تسجيل",
+    "دخول",
+    "SELECT",
+    "INSERT"
+   ]
+  },
+  {
+   "name": "PostgreSQL",
+   "repo": "postgres/postgres",
+   "cat": "dev",
+   "desc": "قاعدة بيانات قوية للمشاريع الكبيرة.",
+   "kw": [
+    "sql",
+    "database",
+    "relational",
+    "قاعدة",
+    "بيانات",
+    "جداول",
+    "SELECT",
+    "FROM",
+    "WHERE"
+   ]
+  },
+  {
+   "name": "Docker (Moby)",
+   "repo": "moby/moby",
+   "cat": "dev",
+   "desc": "تشغيل المشروع في حاويات بنفس الإعدادات على أي جهاز.",
+   "kw": [
+    "docker",
+    "container",
+    "deploy",
+    "dockerfile",
+    "حاوية",
+    "نشر",
+    "سيرفر"
+   ]
+  },
+  {
+   "name": "VSCodium",
+   "repo": "VSCodium/vscodium",
+   "cat": "dev",
+   "desc": "محرر أكواد VS Code بدون تتبّع.",
+   "kw": [
+    "code",
+    "editor",
+    "ide",
+    "vscode",
+    "محرر",
+    "اكواد",
+    "برمجة"
+   ]
+  },
+  {
+   "name": "n8n",
+   "repo": "n8n-io/n8n",
+   "cat": "ai",
+   "desc": "أتمتة الشغل بين التطبيقات (بدل Zapier) تقدر تشغله على جهازك.",
+   "kw": [
+    "automation",
+    "workflow",
+    "zapier",
+    "webhook",
+    "اتمتة",
+    "ربط",
+    "تطبيقات",
+    "تلقائي"
+   ]
+  },
+  {
+   "name": "Ollama",
+   "repo": "ollama/ollama",
+   "cat": "ai",
+   "desc": "تشغيل نماذج ذكاء اصطناعي (LLM) على جهازك مجاناً.",
+   "kw": [
+    "ai",
+    "llm",
+    "chatgpt",
+    "local",
+    "model",
+    "gpt",
+    "ذكاء",
+    "اصطناعي",
+    "شات",
+    "نموذج",
+    "لغة",
+    "محلي"
+   ]
+  },
+  {
+   "name": "Whisper",
+   "repo": "openai/whisper",
+   "cat": "ai",
+   "desc": "تحويل الصوت لنص (تفريغ وترجمة) مجاناً على جهازك.",
+   "kw": [
+    "speech",
+    "to",
+    "text",
+    "transcribe",
+    "subtitles",
+    "تفريغ",
+    "صوت",
+    "نص",
+    "ترجمة",
+    "سب",
+    "تايتل",
+    "كابشن"
+   ]
+  }
+ ]
+}
