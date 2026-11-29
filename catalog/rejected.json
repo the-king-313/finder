@@ -1,13 +1,5 @@
 {
- "Stirling-Tools/Stirling-PDF": {
-  "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-11-29"
- },
  "laurent22/joplin": {
-  "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-11-29"
- },
- "zotero/zotero": {
   "reason": "licence not clearly open source: NOASSERTION",
   "day": "2026-11-29"
  },
@@ -16,26 +8,6 @@
   "day": "2026-11-29"
  },
  "HandBrake/HandBrake": {
-  "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-11-29"
- },
- "mpv-player/mpv": {
-  "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-11-29"
- },
- "OpenShot/openshot-qt": {
-  "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-11-29"
- },
- "mixxxdj/mixxx": {
-  "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-11-29"
- },
- "WordPress/WordPress": {
-  "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-11-29"
- },
- "medusajs/medusa": {
   "reason": "licence not clearly open source: NOASSERTION",
   "day": "2026-11-29"
  },
@@ -48,14 +20,6 @@
   "day": "2026-11-29"
  },
  "bitwarden/clients": {
-  "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-11-29"
- },
- "neovim/neovim": {
-  "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-11-29"
- },
- "git/git": {
   "reason": "licence not clearly open source: NOASSERTION",
   "day": "2026-11-29"
  },
@@ -83,24 +47,12 @@
   "reason": "licence not clearly open source: NOASSERTION",
   "day": "2026-11-29"
  },
- "jqlang/jq": {
-  "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-11-29"
- },
- "pytorch/pytorch": {
-  "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-11-29"
- },
  "FlowiseAI/Flowise": {
   "reason": "archived",
   "day": "2026-11-29"
  },
  "crowdsec/crowdsec": {
   "reason": "api error 404",
-  "day": "2026-11-29"
- },
- "fail2ban/fail2ban": {
-  "reason": "licence not clearly open source: NOASSERTION",
   "day": "2026-11-29"
  },
  "wazuh/wazuh": {
