@@ -1,0 +1,1871 @@
+{
+ "tools": [
+  {
+   "name": "ArchiveBox",
+   "repo": "ArchiveBox/ArchiveBox",
+   "cat": "docs",
+   "desc": "بيحفظ نسخة كاملة من صفحات الإنترنت اللي يهمك تفضل معاك.",
+   "kw": [
+    "archive",
+    "web",
+    "pages",
+    "save",
+    "backup",
+    "bookmarks",
+    "حفظ",
+    "صفحات",
+    "ارشيف",
+    "مواقع"
+   ]
+  },
+  {
+   "name": "Kiwix",
+   "repo": "Kiwix/kiwix-desktop",
+   "cat": "docs",
+   "desc": "قراءة ويكيبيديا وكتب كاملة من غير إنترنت.",
+   "kw": [
+    "offline",
+    "wikipedia",
+    "reader",
+    "books",
+    "ويكيبيديا",
+    "بدون",
+    "انترنت",
+    "قراءة"
+   ]
+  },
+  {
+   "name": "Calibre",
+   "repo": "calibre-ebook/calibre",
+   "cat": "docs",
+   "desc": "إدارة وتحويل الكتب الإلكترونية بين الصيغ.",
+   "kw": [
+    "ebook",
+    "convert",
+    "epub",
+    "mobi",
+    "pdf",
+    "kindle",
+    "library",
+    "كتب",
+    "الكترونية",
+    "تحويل",
+    "كندل",
+    "مكتبة"
+   ]
+  },
+  {
+   "name": "KOReader",
+   "repo": "koreader/koreader",
+   "cat": "docs",
+   "desc": "قارئ كتب قوي لأجهزة القراءة والموبايل ويدعم العربي.",
+   "kw": [
+    "ebook",
+    "reader",
+    "epub",
+    "pdf",
+    "arabic",
+    "kindle",
+    "قارئ",
+    "كتب",
+    "عربي"
+   ]
+  },
+  {
+   "name": "Anki",
+   "repo": "ankitects/anki",
+   "cat": "docs",
+   "desc": "بطاقات مراجعة ذكية بتساعدك تحفظ أي حاجة.",
+   "kw": [
+    "flashcards",
+    "memorize",
+    "study",
+    "spaced",
+    "repetition",
+    "learn",
+    "بطاقات",
+    "حفظ",
+    "مذاكرة",
+    "مراجعة",
+    "تعلم"
+   ]
+  },
+  {
+   "name": "Obsidian Releases",
+   "repo": "obsidianmd/obsidian-releases",
+   "cat": "docs",
+   "desc": "تحميل ملفات إصدار Obsidian وإضافاته.",
+   "kw": [
+    "obsidian",
+    "plugins",
+    "notes",
+    "ملاحظات"
+   ]
+  },
+  {
+   "name": "HedgeDoc",
+   "repo": "hedgedoc/hedgedoc",
+   "cat": "docs",
+   "desc": "كتابة Markdown تعاونية أونلاين مع فريقك.",
+   "kw": [
+    "collaborative",
+    "markdown",
+    "editor",
+    "notes",
+    "realtime",
+    "كتابة",
+    "تعاون",
+    "فريق",
+    "ملاحظات"
+   ]
+  },
+  {
+   "name": "Outline",
+   "repo": "outline/outline",
+   "cat": "docs",
+   "desc": "ويكي ومعرفة للشركات والفرق بشكل سريع وأنيق.",
+   "kw": [
+    "wiki",
+    "knowledge",
+    "base",
+    "team",
+    "docs",
+    "ويكي",
+    "معرفة",
+    "فريق",
+    "توثيق"
+   ]
+  },
+  {
+   "name": "BookStack",
+   "repo": "BookStackApp/BookStack",
+   "cat": "docs",
+   "desc": "ويكي منظم بكتب وفصول لتوثيق شغلك.",
+   "kw": [
+    "wiki",
+    "documentation",
+    "books",
+    "organize",
+    "ويكي",
+    "توثيق",
+    "تنظيم"
+   ]
+  },
+  {
+   "name": "Focalboard",
+   "repo": "mattermost/focalboard",
+   "cat": "design",
+   "desc": "لوحات مهام ومشاريع على طريقة Trello.",
+   "kw": [
+    "kanban",
+    "board",
+    "tasks",
+    "trello",
+    "notion",
+    "project",
+    "لوحة",
+    "مهام",
+    "مشاريع"
+   ]
+  },
+  {
+   "name": "LVGL",
+   "repo": "lvgl/lvgl",
+   "cat": "design",
+   "desc": "واجهات رسومية للأجهزة المدمجة والشاشات الصغيرة.",
+   "kw": [
+    "embedded",
+    "ui",
+    "graphics",
+    "display",
+    "microcontroller",
+    "واجهة",
+    "شاشة"
+   ]
+  },
+  {
+   "name": "FreeCAD",
+   "repo": "FreeCAD/FreeCAD",
+   "cat": "design",
+   "desc": "تصميم نماذج ثلاثية الأبعاد هندسية دقيقة.",
+   "kw": [
+    "cad",
+    "3d",
+    "modeling",
+    "engineering",
+    "design",
+    "parametric",
+    "تصميم",
+    "هندسي",
+    "ثلاثي",
+    "الابعاد"
+   ]
+  },
+  {
+   "name": "OpenSCAD",
+   "repo": "openscad/openscad",
+   "cat": "design",
+   "desc": "بتصمم مجسمات ثلاثية الأبعاد بالكود.",
+   "kw": [
+    "3d",
+    "cad",
+    "code",
+    "modeling",
+    "printing",
+    "مجسمات",
+    "طباعة",
+    "ثلاثية",
+    "الابعاد"
+   ]
+  },
+  {
+   "name": "PrusaSlicer",
+   "repo": "prusa3d/PrusaSlicer",
+   "cat": "design",
+   "desc": "تجهيز المجسمات للطباعة ثلاثية الأبعاد.",
+   "kw": [
+    "3d",
+    "printing",
+    "slicer",
+    "gcode",
+    "طباعة",
+    "ثلاثية",
+    "الابعاد"
+   ]
+  },
+  {
+   "name": "OrcaSlicer",
+   "repo": "SoftFever/OrcaSlicer",
+   "cat": "design",
+   "desc": "سلايسر طباعة ثلاثية الأبعاد بإعدادات متقدمة.",
+   "kw": [
+    "3d",
+    "printing",
+    "slicer",
+    "filament",
+    "طباعة",
+    "ثلاثية",
+    "الابعاد"
+   ]
+  },
+  {
+   "name": "Cura",
+   "repo": "Ultimaker/Cura",
+   "cat": "design",
+   "desc": "برنامج طباعة ثلاثية الأبعاد الأشهر.",
+   "kw": [
+    "3d",
+    "printing",
+    "slicer",
+    "طباعة",
+    "ثلاثية",
+    "الابعاد"
+   ]
+  },
+  {
+   "name": "Mapbox GL JS",
+   "repo": "mapbox/mapbox-gl-js",
+   "cat": "design",
+   "desc": "خرائط تفاعلية في موقعك.",
+   "kw": [
+    "maps",
+    "interactive",
+    "web",
+    "gis",
+    "خرائط",
+    "موقع"
+   ]
+  },
+  {
+   "name": "Leaflet",
+   "repo": "Leaflet/Leaflet",
+   "cat": "design",
+   "desc": "مكتبة خرائط خفيفة وبسيطة للمواقع.",
+   "kw": [
+    "maps",
+    "web",
+    "javascript",
+    "markers",
+    "leaflet",
+    "خرائط",
+    "موقع",
+    "علامات"
+   ]
+  },
+  {
+   "name": "MapLibre",
+   "repo": "maplibre/maplibre-gl-js",
+   "cat": "design",
+   "desc": "خرائط مفتوحة المصدر بديل Mapbox.",
+   "kw": [
+    "maps",
+    "open",
+    "source",
+    "vector",
+    "tiles",
+    "mapbox",
+    "خرائط",
+    "بديل"
+   ]
+  },
+  {
+   "name": "QGIS",
+   "repo": "qgis/QGIS",
+   "cat": "design",
+   "desc": "نظم معلومات جغرافية لتحليل الخرائط والبيانات المكانية.",
+   "kw": [
+    "gis",
+    "maps",
+    "geospatial",
+    "analysis",
+    "خرائط",
+    "تحليل",
+    "جغرافي"
+   ]
+  },
+  {
+   "name": "OpenStreetMap",
+   "repo": "OpenStreetMap/openstreetmap-website",
+   "cat": "design",
+   "desc": "خريطة العالم الحرة اللي الكل بيساهم فيها.",
+   "kw": [
+    "maps",
+    "world",
+    "free",
+    "openstreetmap",
+    "osm",
+    "خرائط"
+   ]
+  },
+  {
+   "name": "Audacity",
+   "repo": "audacity/audacity",
+   "cat": "motion",
+   "desc": "تسجيل وتحرير الصوت ومعالجته.",
+   "kw": [
+    "audio",
+    "editor",
+    "record",
+    "podcast",
+    "noise",
+    "تسجيل",
+    "صوت",
+    "تحرير",
+    "بودكاست"
+   ]
+  },
+  {
+   "name": "Ardour",
+   "repo": "ardour/ardour",
+   "cat": "motion",
+   "desc": "استوديو تسجيل ومكساج صوت احترافي.",
+   "kw": [
+    "daw",
+    "audio",
+    "recording",
+    "mixing",
+    "music",
+    "مكساج",
+    "تسجيل"
+   ]
+  },
+  {
+   "name": "scrcpy",
+   "repo": "Genymobile/scrcpy",
+   "cat": "motion",
+   "desc": "بتعرض شاشة موبايل الأندرويد على الكمبيوتر وتتحكم فيها.",
+   "kw": [
+    "android",
+    "screen",
+    "mirror",
+    "control",
+    "phone",
+    "usb",
+    "شاشة",
+    "موبايل",
+    "اندرويد",
+    "عرض",
+    "تحكم"
+   ]
+  },
+  {
+   "name": "Navidrome",
+   "repo": "navidrome/navidrome",
+   "cat": "motion",
+   "desc": "سيرفر موسيقى شخصي بتسمع منه من أي مكان.",
+   "kw": [
+    "music",
+    "server",
+    "stream",
+    "library",
+    "subscription",
+    "سيرفر",
+    "موسيقى",
+    "اغاني"
+   ]
+  },
+  {
+   "name": "Gyroflow",
+   "repo": "gyroflow/gyroflow",
+   "cat": "motion",
+   "desc": "تثبيت فيديوهات الأكشن كاميرا بعد التصوير.",
+   "kw": [
+    "video",
+    "stabilization",
+    "gopro",
+    "camera",
+    "gyro",
+    "تثبيت",
+    "فيديو",
+    "كاميرا"
+   ]
+  },
+  {
+   "name": "YoutubeDownloader",
+   "repo": "Tyrrrz/YoutubeDownloader",
+   "cat": "motion",
+   "desc": "تحميل فيديوهات يوتيوب بواجهة بسيطة.",
+   "kw": [
+    "youtube",
+    "download",
+    "video",
+    "mp3",
+    "interface",
+    "تحميل",
+    "يوتيوب"
+   ]
+  },
+  {
+   "name": "TheAlgorithms Python",
+   "repo": "TheAlgorithms/Python",
+   "cat": "motion",
+   "desc": "تعلم الخوارزميات بالكود مع شرح.",
+   "kw": [
+    "algorithms",
+    "learn",
+    "python",
+    "data",
+    "structures",
+    "خوارزميات",
+    "تعلم",
+    "برمجة"
+   ]
+  },
+  {
+   "name": "Vue",
+   "repo": "vuejs/vue",
+   "cat": "web",
+   "desc": "إطار واجهات سهل التعلم وقوي.",
+   "kw": [
+    "vue",
+    "frontend",
+    "framework",
+    "javascript",
+    "واجهة",
+    "موقع"
+   ]
+  },
+  {
+   "name": "SvelteKit",
+   "repo": "sveltejs/kit",
+   "cat": "web",
+   "desc": "إطار لبناء تطبيقات ويب كاملة بـSvelte.",
+   "kw": [
+    "svelte",
+    "framework",
+    "fullstack",
+    "web",
+    "موقع",
+    "تطبيق"
+   ]
+  },
+  {
+   "name": "Remix",
+   "repo": "remix-run/remix",
+   "cat": "web",
+   "desc": "إطار React لتطبيقات ويب سريعة.",
+   "kw": [
+    "react",
+    "framework",
+    "fullstack",
+    "web",
+    "موقع"
+   ]
+  },
+  {
+   "name": "Gatsby",
+   "repo": "gatsbyjs/gatsby",
+   "cat": "web",
+   "desc": "مولّد مواقع ثابتة بـReact.",
+   "kw": [
+    "static",
+    "site",
+    "react",
+    "blog",
+    "موقع",
+    "ثابت"
+   ]
+  },
+  {
+   "name": "Payload CMS",
+   "repo": "payloadcms/payload",
+   "cat": "web",
+   "desc": "نظام إدارة محتوى حديث بالكود.",
+   "kw": [
+    "cms",
+    "headless",
+    "typescript",
+    "content",
+    "محتوى",
+    "ادارة",
+    "موقع"
+   ]
+  },
+  {
+   "name": "Grav",
+   "repo": "getgrav/grav",
+   "cat": "web",
+   "desc": "نظام مواقع بدون قاعدة بيانات، ملفات بس.",
+   "kw": [
+    "cms",
+    "flat",
+    "file",
+    "website",
+    "php",
+    "موقع",
+    "بدون",
+    "قاعدة",
+    "بيانات"
+   ]
+  },
+  {
+   "name": "Discourse",
+   "repo": "discourse/discourse",
+   "cat": "web",
+   "desc": "منتدى نقاش حديث لمجتمعك.",
+   "kw": [
+    "forum",
+    "community",
+    "discussion",
+    "board",
+    "منتدى",
+    "مجتمع",
+    "نقاش"
+   ]
+  },
+  {
+   "name": "Flarum",
+   "repo": "flarum/flarum",
+   "cat": "web",
+   "desc": "منتدى بسيط وسريع.",
+   "kw": [
+    "forum",
+    "community",
+    "discussion",
+    "منتدى",
+    "مجتمع"
+   ]
+  },
+  {
+   "name": "Bagisto",
+   "repo": "bagisto/bagisto",
+   "cat": "web",
+   "desc": "متجر إلكتروني بـLaravel.",
+   "kw": [
+    "ecommerce",
+    "laravel",
+    "store",
+    "متجر",
+    "الكتروني"
+   ]
+  },
+  {
+   "name": "Saleor",
+   "repo": "saleor/saleor",
+   "cat": "web",
+   "desc": "منصة متاجر إلكترونية للشركات الكبيرة.",
+   "kw": [
+    "ecommerce",
+    "headless",
+    "store",
+    "graphql",
+    "متجر",
+    "الكتروني"
+   ]
+  },
+  {
+   "name": "PrestaShop",
+   "repo": "prestashop/PrestaShop",
+   "cat": "web",
+   "desc": "نظام متاجر إلكترونية مشهور.",
+   "kw": [
+    "ecommerce",
+    "store",
+    "shop",
+    "متجر",
+    "الكتروني",
+    "بيع"
+   ]
+  },
+  {
+   "name": "Matomo",
+   "repo": "matomo-org/matomo",
+   "cat": "web",
+   "desc": "إحصائيات زوار موقعك بخصوصية، بديل Google Analytics.",
+   "kw": [
+    "analytics",
+    "visitors",
+    "traffic",
+    "google",
+    "analytics",
+    "privacy",
+    "احصائيات",
+    "زوار",
+    "موقع"
+   ]
+  },
+  {
+   "name": "Plausible",
+   "repo": "plausible/analytics",
+   "cat": "web",
+   "desc": "إحصائيات زوار بسيطة وخفيفة بدون كوكيز.",
+   "kw": [
+    "analytics",
+    "visitors",
+    "privacy",
+    "simple",
+    "احصائيات",
+    "زوار"
+   ]
+  },
+  {
+   "name": "Umami",
+   "repo": "umami-software/umami",
+   "cat": "web",
+   "desc": "إحصائيات موقع بسيطة وخصوصية.",
+   "kw": [
+    "analytics",
+    "website",
+    "visitors",
+    "privacy",
+    "احصائيات",
+    "موقع"
+   ]
+  },
+  {
+   "name": "Formbricks",
+   "repo": "formbricks/formbricks",
+   "cat": "web",
+   "desc": "استبيانات وفيدباك من عملائك.",
+   "kw": [
+    "survey",
+    "feedback",
+    "forms",
+    "nps",
+    "استبيان",
+    "اراء",
+    "عملاء"
+   ]
+  },
+  {
+   "name": "HeyForm",
+   "repo": "heyform/heyform",
+   "cat": "web",
+   "desc": "نماذج واستبيانات بتصميم لطيف.",
+   "kw": [
+    "forms",
+    "survey",
+    "builder",
+    "typeform",
+    "نماذج",
+    "استبيان"
+   ]
+  },
+  {
+   "name": "LimeSurvey",
+   "repo": "LimeSurvey/LimeSurvey",
+   "cat": "web",
+   "desc": "استبيانات متقدمة للأبحاث والشركات.",
+   "kw": [
+    "survey",
+    "research",
+    "questionnaire",
+    "استبيان",
+    "بحث"
+   ]
+  },
+  {
+   "name": "Luanti (Minetest)",
+   "repo": "minetest/minetest",
+   "cat": "apps",
+   "desc": "لعبة بناء مفتوحة شبيهة بماينكرافت وتتعدل.",
+   "kw": [
+    "game",
+    "minecraft",
+    "voxel",
+    "sandbox",
+    "لعبة",
+    "ماينكرافت"
+   ]
+  },
+  {
+   "name": "Kodi",
+   "repo": "kodi/xbmc",
+   "cat": "apps",
+   "desc": "مركز ميديا كامل لتلفزيونك.",
+   "kw": [
+    "media",
+    "center",
+    "tv",
+    "movies",
+    "music",
+    "home",
+    "theater",
+    "تلفزيون",
+    "افلام"
+   ]
+  },
+  {
+   "name": "Mealie",
+   "repo": "mealie-recipes/mealie",
+   "cat": "apps",
+   "desc": "مدير وصفات وجدول وجبات.",
+   "kw": [
+    "recipes",
+    "meal",
+    "planner",
+    "cooking",
+    "وصفات",
+    "طبخ",
+    "وجبات"
+   ]
+  },
+  {
+   "name": "Actual Budget",
+   "repo": "actualbudget/actual",
+   "cat": "apps",
+   "desc": "ميزانية شخصية تتبع بيها مصاريفك.",
+   "kw": [
+    "budget",
+    "personal",
+    "finance",
+    "expenses",
+    "money",
+    "ميزانية",
+    "مصاريف",
+    "فلوس"
+   ]
+  },
+  {
+   "name": "Firefly III",
+   "repo": "firefly-iii/firefly-iii",
+   "cat": "apps",
+   "desc": "مدير مالي شخصي لتتبع دخلك ومصاريفك.",
+   "kw": [
+    "finance",
+    "budget",
+    "expenses",
+    "accounting",
+    "money",
+    "مصاريف",
+    "حسابات",
+    "فلوس"
+   ]
+  },
+  {
+   "name": "Akaunting",
+   "repo": "akaunting/akaunting",
+   "cat": "apps",
+   "desc": "برنامج محاسبة وفواتير للشركات الصغيرة.",
+   "kw": [
+    "accounting",
+    "invoices",
+    "small",
+    "business",
+    "bookkeeping",
+    "محاسبة",
+    "فواتير",
+    "شركة"
+   ]
+  },
+  {
+   "name": "InvoiceShelf",
+   "repo": "InvoiceShelf/InvoiceShelf",
+   "cat": "apps",
+   "desc": "إصدار فواتير وتتبع المدفوعات.",
+   "kw": [
+    "invoices",
+    "billing",
+    "payments",
+    "فواتير",
+    "مدفوعات"
+   ]
+  },
+  {
+   "name": "ERPNext",
+   "repo": "frappe/erpnext",
+   "cat": "apps",
+   "desc": "نظام ERP متكامل للشركات: مخزون ومحاسبة ومبيعات.",
+   "kw": [
+    "erp",
+    "inventory",
+    "accounting",
+    "sales",
+    "crm",
+    "hr",
+    "مخزون",
+    "محاسبة",
+    "مبيعات",
+    "شركة"
+   ]
+  },
+  {
+   "name": "Odoo",
+   "repo": "odoo/odoo",
+   "cat": "apps",
+   "desc": "تطبيقات أعمال متكاملة للشركات.",
+   "kw": [
+    "erp",
+    "crm",
+    "accounting",
+    "inventory",
+    "business",
+    "شركة",
+    "محاسبة",
+    "مبيعات"
+   ]
+  },
+  {
+   "name": "Twenty CRM",
+   "repo": "twentyhq/twenty",
+   "cat": "apps",
+   "desc": "إدارة علاقات العملاء بشكل حديث.",
+   "kw": [
+    "crm",
+    "customers",
+    "sales",
+    "pipeline",
+    "عملاء",
+    "مبيعات"
+   ]
+  },
+  {
+   "name": "Chatwoot",
+   "repo": "chatwoot/chatwoot",
+   "cat": "apps",
+   "desc": "خدمة عملاء: كل رسائل عملائك في مكان واحد.",
+   "kw": [
+    "customer",
+    "support",
+    "chat",
+    "inbox",
+    "helpdesk",
+    "خدمة",
+    "عملاء",
+    "شات",
+    "دعم"
+   ]
+  },
+  {
+   "name": "Zulip",
+   "repo": "zulip/zulip",
+   "cat": "apps",
+   "desc": "شات للفرق منظم بالمواضيع.",
+   "kw": [
+    "team",
+    "chat",
+    "slack",
+    "messaging",
+    "شات",
+    "فريق"
+   ]
+  },
+  {
+   "name": "Zettlr",
+   "repo": "Zettlr/Zettlr",
+   "cat": "apps",
+   "desc": "كتابة أبحاث ومقالات بـMarkdown مع مراجع.",
+   "kw": [
+    "markdown",
+    "writing",
+    "research",
+    "academic",
+    "كتابة",
+    "ابحاث"
+   ]
+  },
+  {
+   "name": "Vaultwarden",
+   "repo": "vaultwarden/vaultwarden",
+   "cat": "apps",
+   "desc": "سيرفر كلمات سر خفيف متوافق مع Bitwarden.",
+   "kw": [
+    "password",
+    "manager",
+    "server",
+    "self-hosted",
+    "كلمات",
+    "سر",
+    "سيرفر"
+   ]
+  },
+  {
+   "name": "Pi-hole",
+   "repo": "pi-hole/pi-hole",
+   "cat": "apps",
+   "desc": "بيحظر الإعلانات على شبكتك كلها.",
+   "kw": [
+    "ads",
+    "blocker",
+    "dns",
+    "network",
+    "privacy",
+    "حظر",
+    "اعلانات",
+    "شبكة"
+   ]
+  },
+  {
+   "name": "AdGuard Home",
+   "repo": "AdguardTeam/AdGuardHome",
+   "cat": "apps",
+   "desc": "حظر إعلانات وتتبع على مستوى الشبكة.",
+   "kw": [
+    "ads",
+    "blocker",
+    "dns",
+    "privacy",
+    "حظر",
+    "اعلانات"
+   ]
+  },
+  {
+   "name": "Tailscale",
+   "repo": "tailscale/tailscale",
+   "cat": "apps",
+   "desc": "شبكة VPN خاصة بين أجهزتك بسهولة.",
+   "kw": [
+    "vpn",
+    "network",
+    "private",
+    "mesh",
+    "remote",
+    "شبكة",
+    "خاصة",
+    "اتصال"
+   ]
+  },
+  {
+   "name": "Homepage",
+   "repo": "gethomepage/homepage",
+   "cat": "apps",
+   "desc": "لوحة رئيسية لخدماتك وسيرفرك.",
+   "kw": [
+    "dashboard",
+    "homelab",
+    "services",
+    "start",
+    "page",
+    "لوحة",
+    "خدمات"
+   ]
+  },
+  {
+   "name": "Portainer",
+   "repo": "portainer/portainer",
+   "cat": "apps",
+   "desc": "إدارة حاويات دوكر بواجهة سهلة.",
+   "kw": [
+    "docker",
+    "containers",
+    "manage",
+    "ui",
+    "حاويات",
+    "ادارة"
+   ]
+  },
+  {
+   "name": "Zed",
+   "repo": "zed-industries/zed",
+   "cat": "dev",
+   "desc": "محرر أكواد سريع جدا ومتعاون.",
+   "kw": [
+    "code",
+    "editor",
+    "fast",
+    "collaborative",
+    "rust",
+    "محرر",
+    "اكواد",
+    "سريع"
+   ]
+  },
+  {
+   "name": "Helix",
+   "repo": "helix-editor/helix",
+   "cat": "dev",
+   "desc": "محرر أكواد في التيرمنال حديث.",
+   "kw": [
+    "editor",
+    "terminal",
+    "modal",
+    "code",
+    "محرر",
+    "تيرمنال"
+   ]
+  },
+  {
+   "name": "bat",
+   "repo": "sharkdp/bat",
+   "cat": "dev",
+   "desc": "بديل cat بألوان ومرقّم الأسطر.",
+   "kw": [
+    "cat",
+    "syntax",
+    "highlight",
+    "terminal",
+    "files",
+    "عرض",
+    "ملفات",
+    "تيرمنال"
+   ]
+  },
+  {
+   "name": "fd",
+   "repo": "sharkdp/fd",
+   "cat": "dev",
+   "desc": "بحث سريع عن الملفات بدل find.",
+   "kw": [
+    "find",
+    "files",
+    "fast",
+    "search",
+    "terminal",
+    "بحث",
+    "ملفات"
+   ]
+  },
+  {
+   "name": "ripgrep",
+   "repo": "BurntSushi/ripgrep",
+   "cat": "dev",
+   "desc": "بحث سريع جدا في نص الكود.",
+   "kw": [
+    "grep",
+    "search",
+    "code",
+    "fast",
+    "text",
+    "بحث",
+    "كود"
+   ]
+  },
+  {
+   "name": "Alacritty",
+   "repo": "alacritty/alacritty",
+   "cat": "dev",
+   "desc": "تيرمنال سريع بكارت الشاشة.",
+   "kw": [
+    "terminal",
+    "gpu",
+    "fast",
+    "emulator",
+    "تيرمنال"
+   ]
+  },
+  {
+   "name": "WezTerm",
+   "repo": "wez/wezterm",
+   "cat": "dev",
+   "desc": "تيرمنال حديث بإمكانيات كبيرة.",
+   "kw": [
+    "terminal",
+    "emulator",
+    "multiplexer",
+    "تيرمنال"
+   ]
+  },
+  {
+   "name": "lazygit",
+   "repo": "lazygit/lazygit",
+   "cat": "dev",
+   "desc": "واجهة Git بسيطة في التيرمنال.",
+   "kw": [
+    "git",
+    "terminal",
+    "ui",
+    "commits",
+    "واجهة",
+    "جيت"
+   ]
+  },
+  {
+   "name": "lazydocker",
+   "repo": "jesseduffield/lazydocker",
+   "cat": "dev",
+   "desc": "واجهة دوكر بسيطة في التيرمنال.",
+   "kw": [
+    "docker",
+    "terminal",
+    "ui",
+    "containers",
+    "دوكر"
+   ]
+  },
+  {
+   "name": "HTTPie",
+   "repo": "httpie/cli",
+   "cat": "dev",
+   "desc": "اختبار API من التيرمنال بشكل واضح.",
+   "kw": [
+    "http",
+    "api",
+    "client",
+    "terminal",
+    "test",
+    "اختبار"
+   ]
+  },
+  {
+   "name": "Hoppscotch",
+   "repo": "hoppscotch/hoppscotch",
+   "cat": "dev",
+   "desc": "اختبار API من المتصفح، بديل Postman.",
+   "kw": [
+    "api",
+    "testing",
+    "postman",
+    "rest",
+    "graphql",
+    "اختبار"
+   ]
+  },
+  {
+   "name": "Apache Superset",
+   "repo": "apache/superset",
+   "cat": "dev",
+   "desc": "لوحات وتحليلات بيانات للشركات.",
+   "kw": [
+    "bi",
+    "dashboard",
+    "analytics",
+    "sql",
+    "data",
+    "لوحات",
+    "تحليل",
+    "بيانات"
+   ]
+  },
+  {
+   "name": "Apache Airflow",
+   "repo": "apache/airflow",
+   "cat": "dev",
+   "desc": "جدولة وتشغيل مهام معالجة البيانات.",
+   "kw": [
+    "workflow",
+    "scheduler",
+    "data",
+    "pipelines",
+    "python",
+    "جدولة",
+    "مهام",
+    "بيانات"
+   ]
+  },
+  {
+   "name": "DuckDB",
+   "repo": "duckdb/duckdb",
+   "cat": "dev",
+   "desc": "قاعدة بيانات تحليلية سريعة بتشتغل على ملفات CSV.",
+   "kw": [
+    "analytics",
+    "sql",
+    "csv",
+    "parquet",
+    "database",
+    "data",
+    "تحليل",
+    "بيانات",
+    "ملفات",
+    "اكسل"
+   ]
+  },
+  {
+   "name": "SQLite",
+   "repo": "sqlite/sqlite",
+   "cat": "dev",
+   "desc": "قاعدة بيانات خفيفة في ملف واحد.",
+   "kw": [
+    "database",
+    "embedded",
+    "sql",
+    "file",
+    "قاعدة",
+    "بيانات",
+    "ملف"
+   ]
+  },
+  {
+   "name": "MySQL",
+   "repo": "mysql/mysql-server",
+   "cat": "dev",
+   "desc": "قاعدة بيانات مشهورة للمواقع.",
+   "kw": [
+    "database",
+    "sql",
+    "mysql",
+    "web",
+    "قاعدة",
+    "بيانات"
+   ]
+  },
+  {
+   "name": "MariaDB",
+   "repo": "mariadb/server",
+   "cat": "dev",
+   "desc": "بديل MySQL مفتوح بالكامل.",
+   "kw": [
+    "database",
+    "sql",
+    "mysql",
+    "قاعدة",
+    "بيانات"
+   ]
+  },
+  {
+   "name": "Elasticsearch",
+   "repo": "elastic/elasticsearch",
+   "cat": "dev",
+   "desc": "محرك بحث وتحليل بيانات.",
+   "kw": [
+    "search",
+    "engine",
+    "analytics",
+    "logs",
+    "بحث",
+    "بيانات"
+   ]
+  },
+  {
+   "name": "Meilisearch",
+   "repo": "meilisearch/meilisearch",
+   "cat": "dev",
+   "desc": "محرك بحث سريع جدا لموقعك، بيفهم الأخطاء.",
+   "kw": [
+    "search",
+    "engine",
+    "typo",
+    "fast",
+    "website",
+    "بحث",
+    "موقع"
+   ]
+  },
+  {
+   "name": "Typesense",
+   "repo": "typesense/typesense",
+   "cat": "dev",
+   "desc": "بحث فوري لموقعك أو تطبيقك.",
+   "kw": [
+    "search",
+    "instant",
+    "typo",
+    "website",
+    "بحث"
+   ]
+  },
+  {
+   "name": "Flutter DevTools",
+   "repo": "flutter/devtools",
+   "cat": "dev",
+   "desc": "أدوات فحص وتحسين تطبيقات Flutter.",
+   "kw": [
+    "flutter",
+    "debug",
+    "performance",
+    "profiling",
+    "تطبيقات"
+   ]
+  },
+  {
+   "name": "React Native",
+   "repo": "facebook/react-native",
+   "cat": "dev",
+   "desc": "بناء تطبيقات موبايل للأندرويد والآيفون بـReact.",
+   "kw": [
+    "mobile",
+    "app",
+    "react",
+    "ios",
+    "android",
+    "تطبيق",
+    "موبايل",
+    "اندرويد",
+    "ايفون"
+   ]
+  },
+  {
+   "name": "Ionic",
+   "repo": "ionic-team/ionic-framework",
+   "cat": "dev",
+   "desc": "تطبيقات موبايل بتقنيات الويب.",
+   "kw": [
+    "mobile",
+    "app",
+    "web",
+    "ionic",
+    "hybrid",
+    "تطبيق",
+    "موبايل"
+   ]
+  },
+  {
+   "name": "Kotlin",
+   "repo": "JetBrains/kotlin",
+   "cat": "dev",
+   "desc": "لغة أندرويد الرسمية، حديثة ومريحة.",
+   "kw": [
+    "kotlin",
+    "android",
+    "language",
+    "jvm",
+    "اندرويد",
+    "لغة"
+   ]
+  },
+  {
+   "name": "TypeScript",
+   "repo": "microsoft/TypeScript",
+   "cat": "dev",
+   "desc": "جافاسكريبت مع أنواع بيانات بتقلل الأخطاء.",
+   "kw": [
+    "typescript",
+    "javascript",
+    "types",
+    "language",
+    "لغة"
+   ]
+  },
+  {
+   "name": "OpenJDK",
+   "repo": "openjdk/jdk",
+   "cat": "dev",
+   "desc": "منصة جافا المفتوحة.",
+   "kw": [
+    "java",
+    "jdk",
+    "jvm",
+    "language",
+    "جافا"
+   ]
+  },
+  {
+   "name": "dotnet runtime",
+   "repo": "dotnet/runtime",
+   "cat": "dev",
+   "desc": ".NET مفتوحة المصدر لبناء تطبيقات متعددة المنصات.",
+   "kw": [
+    "dotnet",
+    "csharp",
+    "runtime",
+    "c#",
+    "تطبيقات"
+   ]
+  },
+  {
+   "name": "PHP",
+   "repo": "php/php-src",
+   "cat": "dev",
+   "desc": "لغة السيرفر اللي بتشغل معظم مواقع الويب.",
+   "kw": [
+    "php",
+    "language",
+    "web",
+    "backend",
+    "لغة",
+    "سيرفر",
+    "موقع"
+   ]
+  },
+  {
+   "name": "Laravel",
+   "repo": "laravel/framework",
+   "cat": "dev",
+   "desc": "أشهر إطار PHP لبناء مواقع وAPI.",
+   "kw": [
+    "php",
+    "laravel",
+    "framework",
+    "web",
+    "backend",
+    "موقع"
+   ]
+  },
+  {
+   "name": "Docker Compose",
+   "repo": "docker/compose",
+   "cat": "dev",
+   "desc": "تشغيل أكتر من حاوية مع بعض بملف واحد.",
+   "kw": [
+    "docker",
+    "compose",
+    "containers",
+    "yaml",
+    "دوكر",
+    "حاويات"
+   ]
+  },
+  {
+   "name": "Argo CD",
+   "repo": "argoproj/argo-cd",
+   "cat": "dev",
+   "desc": "نشر تطبيقات Kubernetes من Git تلقائيا.",
+   "kw": [
+    "gitops",
+    "kubernetes",
+    "deploy",
+    "cd",
+    "نشر"
+   ]
+  },
+  {
+   "name": "Jenkins",
+   "repo": "jenkinsci/jenkins",
+   "cat": "dev",
+   "desc": "أتمتة بناء واختبار ونشر الكود.",
+   "kw": [
+    "ci",
+    "cd",
+    "automation",
+    "build",
+    "deploy",
+    "اتمتة",
+    "نشر"
+   ]
+  },
+  {
+   "name": "GitLab",
+   "repo": "gitlabhq/gitlabhq",
+   "cat": "dev",
+   "desc": "منصة كاملة لإدارة الكود والنشر.",
+   "kw": [
+    "git",
+    "hosting",
+    "ci",
+    "cd",
+    "devops",
+    "repository",
+    "ادارة",
+    "كود"
+   ]
+  },
+  {
+   "name": "Coolify",
+   "repo": "coollabsio/coolify",
+   "cat": "dev",
+   "desc": "استضافة مواقعك وتطبيقاتك على سيرفرك، بديل Vercel.",
+   "kw": [
+    "hosting",
+    "deploy",
+    "self-hosted",
+    "vercel",
+    "heroku",
+    "paas",
+    "استضافة",
+    "نشر"
+   ]
+  },
+  {
+   "name": "Dokku",
+   "repo": "dokku/dokku",
+   "cat": "dev",
+   "desc": "منصة نشر تطبيقات صغيرة على سيرفرك.",
+   "kw": [
+    "deploy",
+    "paas",
+    "heroku",
+    "self-hosted",
+    "نشر"
+   ]
+  },
+  {
+   "name": "AutoGPT",
+   "repo": "Significant-Gravitas/AutoGPT",
+   "cat": "ai",
+   "desc": "وكيل ذكاء اصطناعي ينفذ مهام معقدة بنفسه.",
+   "kw": [
+    "agent",
+    "autonomous",
+    "ai",
+    "tasks",
+    "وكيل",
+    "ذكاء",
+    "اصطناعي",
+    "مهام"
+   ]
+  },
+  {
+   "name": "OpenAI Python",
+   "repo": "openai/openai-python",
+   "cat": "ai",
+   "desc": "مكتبة بايثون للتعامل مع نماذج OpenAI.",
+   "kw": [
+    "openai",
+    "gpt",
+    "api",
+    "python",
+    "ذكاء",
+    "اصطناعي"
+   ]
+  },
+  {
+   "name": "vLLM",
+   "repo": "vllm-project/vllm",
+   "cat": "ai",
+   "desc": "تشغيل نماذج لغوية كبيرة بسرعة على السيرفر.",
+   "kw": [
+    "llm",
+    "inference",
+    "serving",
+    "fast",
+    "gpu",
+    "تشغيل",
+    "نماذج"
+   ]
+  },
+  {
+   "name": "FastChat",
+   "repo": "lm-sys/FastChat",
+   "cat": "ai",
+   "desc": "منصة تدريب وتشغيل شات بوتات.",
+   "kw": [
+    "chatbot",
+    "llm",
+    "training",
+    "serve",
+    "شات",
+    "بوت"
+   ]
+  },
+  {
+   "name": "Gradio",
+   "repo": "gradio-app/gradio",
+   "cat": "ai",
+   "desc": "بتعمل واجهة ويب لنموذجك في دقايق.",
+   "kw": [
+    "ui",
+    "demo",
+    "machine",
+    "learning",
+    "web",
+    "interface",
+    "واجهة",
+    "نموذج"
+   ]
+  },
+  {
+   "name": "Streamlit",
+   "repo": "streamlit/streamlit",
+   "cat": "ai",
+   "desc": "بتحوّل سكريبت بايثون لتطبيق ويب بيانات.",
+   "kw": [
+    "dashboard",
+    "python",
+    "app",
+    "data",
+    "web",
+    "تطبيق",
+    "بيانات"
+   ]
+  },
+  {
+   "name": "pandas",
+   "repo": "pandas-dev/pandas",
+   "cat": "ai",
+   "desc": "تحليل البيانات الجداول في بايثون.",
+   "kw": [
+    "data",
+    "analysis",
+    "python",
+    "dataframe",
+    "csv",
+    "excel",
+    "تحليل",
+    "بيانات",
+    "اكسل"
+   ]
+  },
+  {
+   "name": "NumPy",
+   "repo": "numpy/numpy",
+   "cat": "ai",
+   "desc": "الأساس لحسابات الأرقام والعلوم في بايثون.",
+   "kw": [
+    "numbers",
+    "arrays",
+    "math",
+    "python",
+    "science",
+    "حسابات",
+    "ارقام"
+   ]
+  },
+  {
+   "name": "Jupyter Notebook",
+   "repo": "jupyter/notebook",
+   "cat": "ai",
+   "desc": "دفتر كود وشرح وبيانات تفاعلي.",
+   "kw": [
+    "notebook",
+    "python",
+    "data",
+    "analysis",
+    "science",
+    "دفتر",
+    "بيانات"
+   ]
+  },
+  {
+   "name": "OpenCV",
+   "repo": "opencv/opencv",
+   "cat": "ai",
+   "desc": "معالجة الصور والفيديو ورؤية الحاسب.",
+   "kw": [
+    "computer",
+    "vision",
+    "image",
+    "video",
+    "processing",
+    "face",
+    "رؤية",
+    "صور",
+    "فيديو"
+   ]
+  },
+  {
+   "name": "YOLO Ultralytics",
+   "repo": "ultralytics/ultralytics",
+   "cat": "ai",
+   "desc": "كشف وتتبع الأجسام في الصور والفيديو.",
+   "kw": [
+    "object",
+    "detection",
+    "yolo",
+    "vision",
+    "tracking",
+    "كشف",
+    "اجسام",
+    "صور"
+   ]
+  },
+  {
+   "name": "faster-whisper",
+   "repo": "SYSTRAN/faster-whisper",
+   "cat": "ai",
+   "desc": "نسخة أسرع من Whisper لتفريغ الصوت.",
+   "kw": [
+    "speech",
+    "to",
+    "text",
+    "transcribe",
+    "faster",
+    "whisper",
+    "تفريغ",
+    "صوت"
+   ]
+  },
+  {
+   "name": "Coqui TTS",
+   "repo": "coqui-ai/TTS",
+   "cat": "ai",
+   "desc": "تحويل النص لصوت بشري بالذكاء الاصطناعي.",
+   "kw": [
+    "text",
+    "to",
+    "speech",
+    "tts",
+    "voice",
+    "نص",
+    "صوت",
+    "قراءة"
+   ]
+  },
+  {
+   "name": "Stable Diffusion Models",
+   "repo": "Stability-AI/generative-models",
+   "cat": "ai",
+   "desc": "نماذج توليد الصور والفيديو من Stability AI.",
+   "kw": [
+    "image",
+    "generation",
+    "diffusion",
+    "ai",
+    "توليد",
+    "صور"
+   ]
+  },
+  {
+   "name": "InvokeAI",
+   "repo": "invoke-ai/InvokeAI",
+   "cat": "ai",
+   "desc": "توليد صور بالذكاء الاصطناعي بواجهة احترافية.",
+   "kw": [
+    "image",
+    "generation",
+    "stable",
+    "diffusion",
+    "creative",
+    "توليد",
+    "صور"
+   ]
+  },
+  {
+   "name": "ModSecurity",
+   "repo": "owasp-modsecurity/ModSecurity",
+   "cat": "sec",
+   "desc": "جدار حماية لتطبيقات الويب بيصد الهجمات.",
+   "kw": [
+    "waf",
+    "firewall",
+    "web",
+    "protect",
+    "attacks",
+    "جدار",
+    "حماية",
+    "موقع",
+    "هجمات"
+   ]
+  },
+  {
+   "name": "Sigma",
+   "repo": "SigmaHQ/sigma",
+   "cat": "sec",
+   "desc": "قواعد موحدة لكشف التهديدات في سجلات الأنظمة.",
+   "kw": [
+    "detection",
+    "rules",
+    "logs",
+    "siem",
+    "threat",
+    "كشف",
+    "تهديدات",
+    "سجلات"
+   ]
+  },
+  {
+   "name": "OSSEC",
+   "repo": "ossec/ossec-hids",
+   "cat": "sec",
+   "desc": "كشف اختراق ومراقبة سلامة ملفات السيرفر.",
+   "kw": [
+    "intrusion",
+    "detection",
+    "hids",
+    "monitoring",
+    "server",
+    "كشف",
+    "اختراق"
+   ]
+  },
+  {
+   "name": "Let's Encrypt Boulder",
+   "repo": "letsencrypt/boulder",
+   "cat": "sec",
+   "desc": "محرك شهادات HTTPS المجانية.",
+   "kw": [
+    "ssl",
+    "https",
+    "certificate",
+    "free",
+    "شهادة",
+    "حماية"
+   ]
+  },
+  {
+   "name": "Certbot",
+   "repo": "certbot/certbot",
+   "cat": "sec",
+   "desc": "بتركّب شهادة HTTPS مجانية لموقعك.",
+   "kw": [
+    "ssl",
+    "https",
+    "certificate",
+    "lets",
+    "encrypt",
+    "free",
+    "شهادة",
+    "حماية",
+    "موقع"
+   ]
+  },
+  {
+   "name": "Bitwarden Server",
+   "repo": "bitwarden/server",
+   "cat": "sec",
+   "desc": "سيرفر مدير كلمات السر Bitwarden.",
+   "kw": [
+    "password",
+    "manager",
+    "server",
+    "كلمات",
+    "سر"
+   ]
+  },
+  {
+   "name": "ClamAV",
+   "repo": "ClamAV/clamav",
+   "cat": "sec",
+   "desc": "مضاد فيروسات مفتوح لفحص الملفات والإيميلات.",
+   "kw": [
+    "antivirus",
+    "malware",
+    "scan",
+    "virus",
+    "فحص",
+    "فيروسات"
+   ]
+  },
+  {
+   "name": "VeraCrypt",
+   "repo": "veracrypt/VeraCrypt",
+   "cat": "sec",
+   "desc": "تشفير الأقراص والملفات بقوة.",
+   "kw": [
+    "encryption",
+    "disk",
+    "files",
+    "secure",
+    "تشفير",
+    "ملفات"
+   ]
+  },
+  {
+   "name": "Cryptomator",
+   "repo": "cryptomator/cryptomator",
+   "cat": "sec",
+   "desc": "تشفير ملفاتك على السحابة قبل رفعها.",
+   "kw": [
+    "encryption",
+    "cloud",
+    "files",
+    "privacy",
+    "تشفير",
+    "سحابة"
+   ]
+  },
+  {
+   "name": "TheHive",
+   "repo": "TheHive-Project/TheHive",
+   "cat": "sec",
+   "desc": "إدارة الحوادث الأمنية لفرق الحماية.",
+   "kw": [
+    "incident",
+    "response",
+    "security",
+    "team",
+    "حوادث",
+    "امنية"
+   ]
+  }
+ ]
+}
