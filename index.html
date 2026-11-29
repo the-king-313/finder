@@ -13,6 +13,14 @@
 <meta property="og:title" content="Finder — اكتب احتياجك وهنقولك أنسب أداة مفتوحة المصدر">
 <meta property="og:description" content="أدوات مفتوحة المصدر ومجانية، والقائمة بتكبر كل يوم. اكتب اللي محتاجه أو الصق كودك، والترشيح بيتم في متصفحك من غير تتبع.">
 <meta property="og:url" content="https://the-king-313.github.io/finder/">
+<meta property="og:image" content="https://the-king-313.github.io/finder/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Finder — أداة مفتوحة المصدر لكل حاجة محتاجها">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Finder — اكتب احتياجك وهنقولك أنسب أداة مفتوحة المصدر">
+<meta name="twitter:description" content="أدوات مفتوحة المصدر ومجانية، والترشيح بيتم في متصفحك من غير تتبع.">
+<meta name="twitter:image" content="https://the-king-313.github.io/finder/og-image.png">
 <meta name="description" content="اكتب احتياجك أو الكود اللي معاك، وFinder يقولك أنسب أداة مفتوحة المصدر ومجانية. مفتوح المصدر وتقدر تضيف أدوات.">
 <style>@font-face {
   font-family: 'Tajawal';
@@ -119,6 +127,8 @@ summary b{color:var(--gold)}
 ol{margin:0;padding:0 18px 0 0;font-size:13px;line-height:2;color:#CFC4AE}
 code{direction:ltr;unicode-bidi:embed;background:rgba(255,255,255,.08);padding:1px 6px;border-radius:6px;font-size:12px}
 footer{color:#8A8170;font-size:11.5px;line-height:1.8;text-align:center;margin-top:18px}
+.sharebtn{margin-top:10px;padding:7px 16px;border-radius:999px;border:1px solid rgba(233,185,73,.45);background:rgba(233,185,73,.10);color:#E9B949;font-family:inherit;font-size:12px;cursor:pointer}
+.sharebtn:hover{background:rgba(233,185,73,.18)}
 </style>
 </head>
 <body>
@@ -146,7 +156,7 @@ footer{color:#8A8170;font-size:11.5px;line-height:1.8;text-align:center;margin-t
 <li>ضيف: الاسم، رابط الريبو، القسم، وصف سطر، وكلمات مفتاحية بالعربي والإنجليزي.</li>
 <li>ابعت Pull Request. الأداة لازم تكون مفتوحة المصدر برخصة واضحة.</li>
 </ol></div>
-<footer>مفيش إعلانات ولا تتبّع ولا تسجيل<br>الكود والقائمة مفتوحين للجميع<br><a href="https://the-king-313.github.io/tools/" style="color:var(--gold)">Tools: أدوات هتحتاجها في شغلك</a></footer>
+<footer>مفيش إعلانات ولا تتبّع ولا تسجيل<br>الكود والقائمة مفتوحين للجميع<br><a href="https://the-king-313.github.io/tools/" style="color:var(--gold)">Tools: أدوات هتحتاجها في شغلك</a><br><button id="share" class="sharebtn" type="button">شارك الموقع</button></footer>
 </main>
 <script id="data" type="application/json">{
  "categories": [
@@ -1039,5 +1049,21 @@ fetch('tools.json').then(function(r){return r.ok?r.json():null}).then(function(d
 if(location.hash.indexOf('#q=')===0){document.getElementById('q').value=decodeURIComponent(location.hash.slice(3));run()}
 })();
 </script>
+<script>
+(function(){
+  var btn=document.getElementById('share');
+  if(!btn)return;
+  var label=btn.textContent;
+  btn.addEventListener('click',function(){
+    var url='https://the-king-313.github.io/finder/';
+    var text='Finder — اكتب اللي محتاجه بالعربي وأقولك أنسب أداة مفتوحة المصدر ومجانية.';
+    function reset(){setTimeout(function(){btn.textContent=label},2200)}
+    if(navigator.share){navigator.share({title:'Finder',text:text,url:url}).then(reset).catch(reset);return}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(function(){btn.textContent='اتنسخ اللينك ✓';reset()}).catch(function(){btn.textContent=url;reset()});return}
+    btn.textContent=url;
+  });
+})();
+</script>
 </body>
 </html>
+

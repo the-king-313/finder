@@ -1,21 +1,36 @@
 # Finder
 
-أداة مجانية ومفتوحة المصدر: اكتب اللي محتاجه (بالعربي أو الإنجليزي) أو الصق جزء من الكود، وهتعرف أنسب أداة مفتوحة المصدر.
-
-A free, open-source finder: describe what you need (Arabic or English) or paste a code snippet, and it suggests the most suitable open-source tools.
+**اكتب اللي محتاجه بالعربي، واعرف أنسب أداة مفتوحة المصدر ومجانية.**
+Describe what you need in Arabic or English (or paste a code snippet) and get the most suitable open-source tool.
 
 Live: https://the-king-313.github.io/finder/
 
-## How it works / إزاي بيشتغل
+Free, open source, no sign-up, no ads, no tracking. Everything runs in your browser.
 
-- Keyword matching in the browser. No AI, no paid APIs, no server. Nothing you type is sent or stored.
-- Arabic is normalised (alef, ya, ta marbuta, diacritics, "ال"). Keywords that appear in fewer tools weigh more. Code hints such as `<?php` weigh heavily.
-- Limits: it can miss phrasing that is not in a tool's keywords, and it is not a code analyser. If a result is off, add better keywords.
-- المطابقة بالكلمات المفتاحية جوه المتصفح، مش ذكاء اصطناعي، ومفيش حاجة بتتبعت لأي سيرفر.
+---
+
+## ليه Finder؟
+
+المشكلة: بتدوّر على أداة تعمل حاجة معينة، تقعد ساعات بين فيديوهات ومواقع، وفي الآخر تلاقيها باشتراك شهري — والبديل المفتوح موجود بس مدفون.
+
+Finder بياخد احتياجك بلغة عادية (عربي أو إنجليزي) أو جزء كود، ويرشحلك أدوات مفتوحة المصدر من قائمة مراجعة، كل أداة برابط الريبو بتاعها.
+
+## How it works
+
+- **Keyword matching in the browser.** No AI, no paid APIs, no server. Nothing you type is sent or stored.
+- **Arabic normalisation:** alef, ya, ta marbuta, diacritics and the definite article «ال» are normalised before matching.
+- **Weights:** a keyword that appears in fewer tools counts more; code hints such as `<?php` weigh heavily.
+- **Data:** the whole catalogue is one file, [`tools.json`](tools.json), in 7 categories: motion, web, apps, design, dev, ai, sec.
+
+## Limits
+
+- It is **not** an AI and **not** a code analyser. It can miss phrasing that is not in a tool's keywords; adding better keywords fixes that.
+- The list is curated by hand. A missing tool is a missing entry, not a judgement.
+- Security tools are for your own sites, or ones you have written permission to test.
 
 ## Add a tool / ضيف أداة
 
-1. Edit `tools.json` (or open an Issue with the details).
+1. Edit [`tools.json`](tools.json) (or open an Issue with the details).
 2. Add an object to `tools`:
 
 ```json
@@ -31,7 +46,19 @@ Live: https://the-king-313.github.io/finder/
 3. `cat` must be one of the ids in `categories` (motion, web, apps, design, dev, ai, sec).
 4. Send a Pull Request.
 
-Rules: the tool must be open source with a clear license, the repo must exist on GitHub, and the description must be honest. Security tools are for your own sites or ones you have written permission to test.
+Rules: the tool must be open source with a clear license, the repo must exist on GitHub, and the description must be honest.
+
+## Run it locally
+
+No build step. Serve the folder and open `index.html`:
+
+```bash
+python3 -m http.server 8000
+```
+
+## Contributing
+
+Issues and pull requests are welcome — new tools, better Arabic keywords, or a phrasing that gave a wrong result. If a result is off, say what you typed and what you expected.
 
 ## License
 
