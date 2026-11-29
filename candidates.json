@@ -1,1 +1,103 @@
-{"candidates": []}
+{
+ "candidates": [
+  {
+   "repo": "affaan-m/ECC",
+   "name": "ECC",
+   "stars": 312876,
+   "license": "MIT",
+   "desc_en": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "topics": [
+    "ai-agents",
+    "anthropic",
+    "claude",
+    "claude-code",
+    "developer-tools",
+    "llm",
+    "mcp",
+    "productivity"
+   ],
+   "cat": "ai",
+   "found": "2026-11-29",
+   "status": "pending"
+  },
+  {
+   "repo": "NousResearch/hermes-agent",
+   "name": "hermes-agent",
+   "stars": 266968,
+   "license": "MIT",
+   "desc_en": "The agent that grows with you",
+   "topics": [
+    "ai",
+    "ai-agent",
+    "ai-agents",
+    "anthropic",
+    "chatgpt",
+    "claude",
+    "claude-code",
+    "codex"
+   ],
+   "cat": "ai",
+   "found": "2026-11-29",
+   "status": "pending"
+  },
+  {
+   "repo": "firecrawl/firecrawl",
+   "name": "firecrawl",
+   "stars": 212790,
+   "license": "AGPL-3.0",
+   "desc_en": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+   "topics": [
+    "ai",
+    "ai-agents",
+    "ai-crawler",
+    "ai-scraping",
+    "ai-search",
+    "crawler",
+    "data-extraction",
+    "html-to-markdown"
+   ],
+   "cat": "ai",
+   "found": "2026-11-29",
+   "status": "pending"
+  },
+  {
+   "repo": "DietrichGebert/ponytail",
+   "name": "ponytail",
+   "stars": 201300,
+   "license": "MIT",
+   "desc_en": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude",
+    "claude-code",
+    "claude-code-plugin",
+    "cursor-rules",
+    "developer-tools",
+    "llm"
+   ],
+   "cat": "ai",
+   "found": "2026-11-29",
+   "status": "pending"
+  },
+  {
+   "repo": "twbs/bootstrap",
+   "name": "bootstrap",
+   "stars": 175119,
+   "license": "MIT",
+   "desc_en": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+   "topics": [
+    "bootstrap",
+    "css",
+    "css-framework",
+    "html",
+    "javascript",
+    "sass",
+    "scss"
+   ],
+   "cat": "web",
+   "found": "2026-11-29",
+   "status": "pending"
+  }
+ ]
+}
