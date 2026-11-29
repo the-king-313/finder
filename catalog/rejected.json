@@ -62,5 +62,113 @@
  "jeremylong/DependencyCheck": {
   "reason": "archived",
   "day": "2026-11-29"
+ },
+ "Kiwix/kiwix-desktop": {
+  "reason": "stars below 3000",
+  "day": "2026-11-29"
+ },
+ "calibre-ebook/calibre": {
+  "reason": "api error 404",
+  "day": "2026-11-29"
+ },
+ "ankitects/anki": {
+  "reason": "licence not clearly open source: NOASSERTION",
+  "day": "2026-11-29"
+ },
+ "obsidianmd/obsidian-releases": {
+  "reason": "licence not clearly open source: none",
+  "day": "2026-11-29"
+ },
+ "outline/outline": {
+  "reason": "licence not clearly open source: NOASSERTION",
+  "day": "2026-11-29"
+ },
+ "OpenStreetMap/openstreetmap-website": {
+  "reason": "stars below 3000",
+  "day": "2026-11-29"
+ },
+ "vuejs/vue": {
+  "reason": "no activity for 18 months",
+  "day": "2026-11-29"
+ },
+ "prestashop/PrestaShop": {
+  "reason": "licence not clearly open source: NOASSERTION",
+  "day": "2026-11-29"
+ },
+ "minetest/minetest": {
+  "reason": "licence not clearly open source: NOASSERTION",
+  "day": "2026-11-29"
+ },
+ "kodi/xbmc": {
+  "reason": "api error 404",
+  "day": "2026-11-29"
+ },
+ "akaunting/akaunting": {
+  "reason": "licence not clearly open source: NOASSERTION",
+  "day": "2026-11-29"
+ },
+ "InvoiceShelf/InvoiceShelf": {
+  "reason": "stars below 3000",
+  "day": "2026-11-29"
+ },
+ "vaultwarden/vaultwarden": {
+  "reason": "api error 404",
+  "day": "2026-11-29"
+ },
+ "pi-hole/pi-hole": {
+  "reason": "licence not clearly open source: NOASSERTION",
+  "day": "2026-11-29"
+ },
+ "lazygit/lazygit": {
+  "reason": "api error 404",
+  "day": "2026-11-29"
+ },
+ "httpie/cli": {
+  "reason": "no activity for 18 months",
+  "day": "2026-11-29"
+ },
+ "sqlite/sqlite": {
+  "reason": "licence not clearly open source: NOASSERTION",
+  "day": "2026-11-29"
+ },
+ "elastic/elasticsearch": {
+  "reason": "licence not clearly open source: NOASSERTION",
+  "day": "2026-11-29"
+ },
+ "meilisearch/meilisearch": {
+  "reason": "licence not clearly open source: NOASSERTION",
+  "day": "2026-11-29"
+ },
+ "flutter/devtools": {
+  "reason": "stars below 3000",
+  "day": "2026-11-29"
+ },
+ "JetBrains/kotlin": {
+  "reason": "licence not clearly open source: none",
+  "day": "2026-11-29"
+ },
+ "Significant-Gravitas/AutoGPT": {
+  "reason": "licence not clearly open source: NOASSERTION",
+  "day": "2026-11-29"
+ },
+ "coqui-ai/TTS": {
+  "reason": "no activity for 18 months",
+  "day": "2026-11-29"
+ },
+ "SigmaHQ/sigma": {
+  "reason": "licence not clearly open source: NOASSERTION",
+  "day": "2026-11-29"
+ },
+ "bitwarden/server": {
+  "reason": "licence not clearly open source: NOASSERTION",
+  "day": "2026-11-29"
+ },
+ "ClamAV/clamav": {
+  "reason": "api error 404",
+  "day": "2026-11-29"
+ },
+ "TheHive-Project/TheHive": {
+  "reason": "archived",
+  "day": "2026-11-29"
  }
 }
