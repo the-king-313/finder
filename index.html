@@ -1038,7 +1038,8 @@ function build(){
   document.getElementById('cnt').textContent=DB.tools.length;
   document.getElementById('cat').innerHTML=DB.categories.map(function(c){
     var l=DB.tools.filter(function(t){return t.cat===c.id});
-    return '<details><summary>'+esc(c.label)+' <b>'+l.length+'</b></summary>'+l.map(function(t){return '<div class="it"><a dir="ltr" href="https://github.com/'+esc(t.repo)+'" target="_blank" rel="noopener nofollow">'+esc(t.name)+'</a>'+esc(t.desc)+'</div>'}).join('')+'</details>'}).join('');
+    return '<details data-c="'+esc(c.id)+'"><summary>'+esc(c.label)+' <b>'+l.length+'</b></summary><div class="lst"></div></details>'}).join('');
+  [].forEach.call(document.querySelectorAll('#cat details'),function(dt){dt.addEventListener('toggle',function(){var box=dt.querySelector('.lst');if(!dt.open||box.childNodes.length)return;var id=dt.getAttribute('data-c');box.innerHTML=DB.tools.filter(function(t){return t.cat===id}).map(function(t){return '<div class="it"><a dir="ltr" href="https://github.com/'+esc(t.repo)+'" target="_blank" rel="noopener nofollow">'+esc(t.name)+'</a>'+esc(t.desc)+'</div>'}).join('')})});
   var ex=['عايز أحول فيديو لـ mp4 وأصغّر حجمه','أعمل تطبيق أندرويد','أفحص موقعي من الثغرات','أفرّغ صوت لنص','أعمل لوجو'];
   document.getElementById('ex').innerHTML=ex.map(function(e){return '<button type="button">'+esc(e)+'</button>'}).join('');
   [].forEach.call(document.querySelectorAll('#ex button'),function(b){b.onclick=function(){document.getElementById('q').value=b.textContent;run()}});
