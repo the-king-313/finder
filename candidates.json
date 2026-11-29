@@ -18,7 +18,8 @@
    ],
    "cat": "ai",
    "found": "2026-11-29",
-   "status": "pending"
+   "status": "pending",
+   "note": "needs a closer look"
   },
   {
    "repo": "NousResearch/hermes-agent",
@@ -38,7 +39,8 @@
    ],
    "cat": "ai",
    "found": "2026-11-29",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-11-29"
   },
   {
    "repo": "firecrawl/firecrawl",
@@ -58,7 +60,8 @@
    ],
    "cat": "ai",
    "found": "2026-11-29",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-11-29"
   },
   {
    "repo": "DietrichGebert/ponytail",
@@ -78,7 +81,8 @@
    ],
    "cat": "ai",
    "found": "2026-11-29",
-   "status": "pending"
+   "status": "pending",
+   "note": "needs a closer look"
   },
   {
    "repo": "twbs/bootstrap",
@@ -97,7 +101,8 @@
    ],
    "cat": "web",
    "found": "2026-11-29",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-11-29"
   }
  ]
 }
