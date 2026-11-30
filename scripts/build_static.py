@@ -61,7 +61,7 @@ for c in cats:
     l = by[c["id"]][:TOP_PER_CAT]
     blk.append('<section><h3>%s</h3><ul>%s</ul></section>' % (esc(c["label"]), "".join(item(t) for t in l)))
 block = S + "".join(blk) + E
-link = LINK_S + '<p><a href="catalog.html">قائمة كل الأدوات (%d) في صفحة واحدة</a></p>' % len(tools) + LINK_E
+link = LINK_S + '<p style="text-align:center;margin:18px 0"><a href="catalog.html" style="color:var(--gold)">قائمة كل الأدوات (%d) في صفحة واحدة</a></p>' % len(tools) + LINK_E
 src = open("index.html", encoding="utf-8").read()
 if S in src:
     src = re.sub(re.escape(S) + ".*?" + re.escape(E), lambda m: block, src, flags=re.S)
