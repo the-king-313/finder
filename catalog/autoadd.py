@@ -65,7 +65,12 @@ def main():
         if t.get("auto") and not t.get("ar"):
             t["kw"] = [k for k in t["kw"] if k not in GENW]
     db["tools"] = [t for t in db["tools"] if not (t.get("auto") and not t.get("ar") and (not latin_ok(t["desc"]) or BAD_NAME.search(t["name"]) or BAD_DESC.search(t["desc"])))]
-    known = {t["repo"].lower() for t in db["tools"]}
+    try:
+        db["tools"] = [t for t in db["tools"] if t["repo"].lower() not in {r.lower() for r in json.load(open("catalog/remove.json", encoding="utf-8"))}]
+        REMOVED = {r.lower() for r in json.load(open("catalog/remove.json", encoding="utf-8"))}
+    except Exception:
+        REMOVED = set()
+    known = {t["repo"].lower() for t in db["tools"]} | REMOVED
     names = {t["name"].lower() for t in db["tools"]}
     added = []
     quota = -(-MAX_NEW // len(TOPICS))
