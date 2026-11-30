@@ -60,6 +60,10 @@ def main():
     names = {t["name"].lower() for t in db["tools"]}
     today = datetime.date.today()
     # prune earlier automatic entries that fail the stricter filters
+    GENW = set(" ".join(GEN.values()).split())
+    for t in db["tools"]:
+        if t.get("auto"):
+            t["kw"] = [k for k in t["kw"] if k not in GENW]
     db["tools"] = [t for t in db["tools"] if not (t.get("auto") and (not latin_ok(t["desc"]) or BAD_NAME.search(t["name"]) or BAD_DESC.search(t["desc"])))]
     known = {t["repo"].lower() for t in db["tools"]}
     names = {t["name"].lower() for t in db["tools"]}
@@ -93,7 +97,6 @@ def main():
                     kw = [g["name"].lower()] + sorted(top)[:8]
                     for t in [tp] + sorted(top):
                         if t in AR: kw += AR[t].split()
-                    kw += GEN[cat].split()
                     kw += [w for w in re.findall(r"[a-z]{4,}", desc.lower()) if w not in STOP][:8]
                     seen, out = set(), []
                     for k in kw:
