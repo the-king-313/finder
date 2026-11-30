@@ -3,10 +3,7 @@ name: تحديث كتالوج الأدوات
 on:
   push:
     paths:
-      - "catalog/seed.json"
-      - "catalog/seed2.json"
-      - "catalog/seed3.json"
-      - "catalog/seed4.json"
+      - "catalog/seed*.json"
       - "catalog/allow.json"
       - "catalog/remove.json"
       - "catalog/overrides.json"
