@@ -1,32 +1,4 @@
 {
- "laurent22/joplin": {
-  "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-11-30"
- },
- "ImageMagick/ImageMagick": {
-  "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-11-30"
- },
- "HandBrake/HandBrake": {
-  "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-11-30"
- },
- "qbittorrent/qBittorrent": {
-  "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-11-30"
- },
- "keepassxreboot/keepassxc": {
-  "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-11-30"
- },
- "bitwarden/clients": {
-  "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-11-30"
- },
- "oven-sh/bun": {
-  "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-11-30"
- },
  "python/cpython": {
   "reason": "licence not clearly open source: NOASSERTION",
   "day": "2026-11-30"
@@ -69,10 +41,6 @@
  },
  "calibre-ebook/calibre": {
   "reason": "api error 404",
-  "day": "2026-11-30"
- },
- "ankitects/anki": {
-  "reason": "licence not clearly open source: NOASSERTION",
   "day": "2026-11-30"
  },
  "obsidianmd/obsidian-releases": {
@@ -169,10 +137,6 @@
  },
  "TheHive-Project/TheHive": {
   "reason": "archived",
-  "day": "2026-11-30"
- },
- "transmission/transmission": {
-  "reason": "licence not clearly open source: NOASSERTION",
   "day": "2026-11-30"
  }
 }
