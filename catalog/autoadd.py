@@ -62,9 +62,9 @@ def main():
     # prune earlier automatic entries that fail the stricter filters
     GENW = set(" ".join(GEN.values()).split())
     for t in db["tools"]:
-        if t.get("auto"):
+        if t.get("auto") and not t.get("ar"):
             t["kw"] = [k for k in t["kw"] if k not in GENW]
-    db["tools"] = [t for t in db["tools"] if not (t.get("auto") and (not latin_ok(t["desc"]) or BAD_NAME.search(t["name"]) or BAD_DESC.search(t["desc"])))]
+    db["tools"] = [t for t in db["tools"] if not (t.get("auto") and not t.get("ar") and (not latin_ok(t["desc"]) or BAD_NAME.search(t["name"]) or BAD_DESC.search(t["desc"])))]
     known = {t["repo"].lower() for t in db["tools"]}
     names = {t["name"].lower() for t in db["tools"]}
     added = []
