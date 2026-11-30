@@ -103,6 +103,101 @@
    "found": "2026-11-29",
    "status": "approved",
    "reviewed": "2026-11-29"
+  },
+  {
+   "repo": "farion1231/cc-switch",
+   "name": "cc-switch",
+   "stars": 158128,
+   "license": "MIT",
+   "desc_en": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+   "topics": [
+    "ai-tools",
+    "claude-code",
+    "codex",
+    "deepseek-harness",
+    "desktop-app",
+    "grok",
+    "grokbuild",
+    "hermes"
+   ],
+   "cat": "apps",
+   "found": "2026-11-30",
+   "status": "pending"
+  },
+  {
+   "repo": "harry0703/MoneyPrinterTurbo",
+   "name": "MoneyPrinterTurbo",
+   "stars": 146702,
+   "license": "MIT",
+   "desc_en": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
+   "topics": [
+    "ai-video-generator",
+    "content-creation",
+    "ffmpeg",
+    "instagram-reels",
+    "llm",
+    "python",
+    "short-video",
+    "subtitles"
+   ],
+   "cat": "ai",
+   "found": "2026-11-30",
+   "status": "pending"
+  },
+  {
+   "repo": "nexu-io/open-design",
+   "name": "open-design",
+   "stars": 110281,
+   "license": "Apache-2.0",
+   "desc_en": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
+   "topics": [
+    "agent-skills",
+    "ai-design",
+    "byok",
+    "claude-code-for-design",
+    "claude-design",
+    "codex-design",
+    "cursor-design",
+    "deepseek"
+   ],
+   "cat": "apps",
+   "found": "2026-11-30",
+   "status": "pending"
+  },
+  {
+   "repo": "3b1b/manim",
+   "name": "manim",
+   "stars": 97112,
+   "license": "MIT",
+   "desc_en": "Animation engine for explanatory math videos",
+   "topics": [
+    "3b1b-videos",
+    "animation",
+    "explanatory-math-videos",
+    "python"
+   ],
+   "cat": "motion",
+   "found": "2026-11-30",
+   "status": "pending"
+  },
+  {
+   "repo": "storytold/photocraft",
+   "name": "photocraft",
+   "stars": 82224,
+   "license": "Apache-2.0",
+   "desc_en": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
+   "topics": [
+    "art",
+    "image-editing",
+    "image-editing-software",
+    "image-editor",
+    "images",
+    "photo-editing",
+    "rust"
+   ],
+   "cat": "design",
+   "found": "2026-11-30",
+   "status": "pending"
   }
  ]
 }
