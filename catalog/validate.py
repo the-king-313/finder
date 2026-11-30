@@ -9,6 +9,7 @@ import re, json, os, sys, urllib.request, urllib.error, datetime
 
 TOKEN = os.environ.get("GITHUB_TOKEN", "")
 MIN_STARS = 3000
+CAT_MIN_STARS = {"mcp": 1000, "skills": 500}  # per-category floors; others use MIN_STARS
 MAX_IDLE_DAYS = 548  # about 18 months
 OK_LICENSES = {"MIT","Apache-2.0","GPL-2.0","GPL-3.0","AGPL-3.0","LGPL-2.1","LGPL-3.0",
   "BSD-2-Clause","BSD-3-Clause","MPL-2.0","ISC","Unlicense","0BSD","Zlib","BSL-1.0","CC0-1.0",
@@ -96,10 +97,11 @@ def main():
         if spdx not in OK_LICENSES and repo.lower() in ALLOW:  # LICENSE file read by hand: truly open source
             spdx = ALLOW[repo.lower()]
         pushed = datetime.datetime.strptime(g["pushed_at"][:10], "%Y-%m-%d").date()
+        min_stars = CAT_MIN_STARS.get(e["cat"], MIN_STARS)
         if g.get("archived"): why = "archived"
         elif g.get("disabled"): why = "disabled"
         elif spdx not in OK_LICENSES and repo.lower() not in ALLOW: why = "licence not clearly open source: %s" % (spdx or "none")
-        elif g["stargazers_count"] < MIN_STARS: why = "stars below %d" % MIN_STARS
+        elif g["stargazers_count"] < min_stars: why = "stars below %d" % min_stars
         elif (today - pushed).days > MAX_IDLE_DAYS: why = "no activity for 18 months"
         elif e["cat"] not in have_cat: why = "unknown category"
         elif not e.get("kw") or len(e["kw"]) < 4 or not e.get("desc"): why = "missing keywords or description"
