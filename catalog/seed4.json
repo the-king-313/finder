@@ -1,0 +1,882 @@
+{
+ "new_categories": [],
+ "tools": [
+  {
+   "name": "czkawka",
+   "repo": "qarmin/czkawka",
+   "cat": "apps",
+   "desc": "بيدوّر على الملفات والصور المكررة والفاضية ويمسحها عشان توفر مساحة.",
+   "kw": [
+    "ملفات",
+    "صور",
+    "مكررة",
+    "مكرر",
+    "تكرار",
+    "مسح",
+    "تنضيف",
+    "مساحه",
+    "تنظيف",
+    "duplicate",
+    "duplicates",
+    "cleaner"
+   ]
+  },
+  {
+   "name": "dupeGuru",
+   "repo": "arsenetar/dupeguru",
+   "cat": "apps",
+   "desc": "بيلاقي الملفات والصور والأغاني المكررة على جهازك.",
+   "kw": [
+    "ملفات",
+    "صور",
+    "اغاني",
+    "مكرر",
+    "مكررة",
+    "تكرار",
+    "مسح",
+    "تنظيف",
+    "duplicate"
+   ]
+  },
+  {
+   "name": "LibreTranslate",
+   "repo": "LibreTranslate/LibreTranslate",
+   "cat": "apps",
+   "desc": "ترجمة نصوص مفتوحة المصدر تشغّلها على جهازك أوفلاين من غير إنترنت.",
+   "kw": [
+    "ترجمه",
+    "ترجم",
+    "نصوص",
+    "اوفلاين",
+    "بدون",
+    "انترنت",
+    "مترجم",
+    "translate",
+    "translator",
+    "api"
+   ]
+  },
+  {
+   "name": "Argos Translate",
+   "repo": "argosopentech/argos-translate",
+   "cat": "ai",
+   "desc": "مكتبة ترجمة أوفلاين بين لغات كتير.",
+   "kw": [
+    "ترجمه",
+    "ترجم",
+    "اوفلاين",
+    "بدون",
+    "انترنت",
+    "لغات",
+    "translate",
+    "offline"
+   ]
+  },
+  {
+   "name": "translate-shell",
+   "repo": "soimort/translate-shell",
+   "cat": "dev",
+   "desc": "ترجمة سريعة من التيرمنال بأمر واحد.",
+   "kw": [
+    "ترجمه",
+    "ترجم",
+    "تيرمنال",
+    "امر",
+    "سريع",
+    "translate",
+    "cli"
+   ]
+  },
+  {
+   "name": "GrapesJS",
+   "repo": "GrapesJS/grapesjs",
+   "cat": "web",
+   "desc": "محرر سحب وإفلات بتبني بيه صفحات وإيميلات من غير كود.",
+   "kw": [
+    "موقع",
+    "صفحات",
+    "بدون",
+    "كود",
+    "سحب",
+    "وافلات",
+    "تصميم",
+    "موقع",
+    "شركه",
+    "بناء",
+    "مواقع",
+    "no-code",
+    "builder",
+    "webflow"
+   ]
+  },
+  {
+   "name": "bolt.diy",
+   "repo": "stackblitz-labs/bolt.diy",
+   "cat": "ai",
+   "desc": "بتطلب موقع أو تطبيق بالكلام وبيكتب الكود لوحده.",
+   "kw": [
+    "موقع",
+    "تطبيق",
+    "ذكاء",
+    "اصطناعي",
+    "بدون",
+    "كود",
+    "بناء",
+    "موقع",
+    "شركه",
+    "بالكلام",
+    "bolt"
+   ]
+  },
+  {
+   "name": "Mautic",
+   "repo": "mautic/mautic",
+   "cat": "apps",
+   "desc": "منصة أتمتة تسويق: حملات إيميل ومتابعة العملاء.",
+   "kw": [
+    "تسويق",
+    "ايميل",
+    "حملات",
+    "عملاء",
+    "اتمته",
+    "marketing",
+    "automation"
+   ]
+  },
+  {
+   "name": "Postal",
+   "repo": "postalserver/postal",
+   "cat": "apps",
+   "desc": "سيرفر إرسال إيميلات احترافي بديل لخدمات الإرسال المدفوعة.",
+   "kw": [
+    "ايميل",
+    "ارسال",
+    "سيرفر",
+    "smtp",
+    "رسائل",
+    "mail"
+   ]
+  },
+  {
+   "name": "Mailcow",
+   "repo": "mailcow/mailcow-dockerized",
+   "cat": "apps",
+   "desc": "سيرفر إيميل كامل لشركتك على سيرفرك.",
+   "kw": [
+    "ايميل",
+    "بريد",
+    "سيرفر",
+    "شركه",
+    "دومين",
+    "mail",
+    "server"
+   ]
+  },
+  {
+   "name": "OpnForm",
+   "repo": "JhumanJ/OpnForm",
+   "cat": "apps",
+   "desc": "بديل مفتوح لجوجل فورم: فورمات وردود غير محدودة.",
+   "kw": [
+    "فورم",
+    "نموذج",
+    "استبيان",
+    "جوجل",
+    "فورم",
+    "بديل",
+    "form"
+   ]
+  },
+  {
+   "name": "Easy!Appointments",
+   "repo": "alextselegidis/easyappointments",
+   "cat": "apps",
+   "desc": "نظام حجز مواعيد للعيادات والمحلات على موقعك.",
+   "kw": [
+    "حجز",
+    "مواعيد",
+    "مواعيد",
+    "عيادة",
+    "عملاء",
+    "جدول",
+    "booking",
+    "appointments"
+   ]
+  },
+  {
+   "name": "Healthchecks",
+   "repo": "healthchecks/healthchecks",
+   "cat": "apps",
+   "desc": "بيراقب المهام المجدولة وبيبعتلك لو وقفت.",
+   "kw": [
+    "مراقبه",
+    "مهام",
+    "مجدوله",
+    "تنبيه",
+    "وقف",
+    "cron",
+    "monitoring"
+   ]
+  },
+  {
+   "name": "Upptime",
+   "repo": "upptime/upptime",
+   "cat": "sec",
+   "desc": "مراقبة موقعك وصفحة حالة مجانية على GitHub.",
+   "kw": [
+    "مراقبه",
+    "موقع",
+    "وقع",
+    "صفحه",
+    "حاله",
+    "uptime",
+    "status",
+    "monitoring"
+   ]
+  },
+  {
+   "name": "AzuraCast",
+   "repo": "AzuraCast/AzuraCast",
+   "cat": "apps",
+   "desc": "راديو ويب ومحطة بث صوتي على سيرفرك بسهولة.",
+   "kw": [
+    "راديو",
+    "بث",
+    "صوتي",
+    "بودكاست",
+    "محطه",
+    "موسيقي",
+    "radio",
+    "streaming"
+   ]
+  },
+  {
+   "name": "Wekan",
+   "repo": "wekan/wekan",
+   "cat": "apps",
+   "desc": "لوحات كانبان لتنظيم الشغل زي تريلو.",
+   "kw": [
+    "كانبان",
+    "مهام",
+    "تريلو",
+    "لوحات",
+    "تنظيم",
+    "فريق",
+    "trello",
+    "kanban"
+   ]
+  },
+  {
+   "name": "CapRover",
+   "repo": "caprover/caprover",
+   "cat": "dev",
+   "desc": "نشر تطبيقات وقواعد بيانات على سيرفرك بضغطة.",
+   "kw": [
+    "استضافه",
+    "نشر",
+    "تطبيق",
+    "سيرفر",
+    "paas",
+    "deploy",
+    "hosting"
+   ]
+  },
+  {
+   "name": "Dokploy",
+   "repo": "Dokploy/dokploy",
+   "cat": "dev",
+   "desc": "بديل مفتوح لـ Vercel وNetlify على سيرفرك.",
+   "kw": [
+    "استضافه",
+    "نشر",
+    "موقع",
+    "تطبيق",
+    "سيرفر",
+    "vercel",
+    "netlify",
+    "deploy"
+   ]
+  },
+  {
+   "name": "lego",
+   "repo": "go-acme/lego",
+   "cat": "sec",
+   "desc": "عميل شهادات SSL مجانية بيدعم مزودين كتير.",
+   "kw": [
+    "شهاده",
+    "ssl",
+    "https",
+    "تجديد",
+    "دومين",
+    "certificate",
+    "acme"
+   ]
+  },
+  {
+   "name": "Komga",
+   "repo": "gotson/komga",
+   "cat": "apps",
+   "desc": "سيرفر مكتبة كوميكس ومانجا وكتب.",
+   "kw": [
+    "كوميكس",
+    "مانجا",
+    "كتب",
+    "مكتبه",
+    "سيرفر",
+    "comics",
+    "manga"
+   ]
+  },
+  {
+   "name": "Foliate",
+   "repo": "johnfactotum/foliate",
+   "cat": "apps",
+   "desc": "قارئ كتب إلكترونية شيك للينكس.",
+   "kw": [
+    "كتب",
+    "قراءه",
+    "epub",
+    "قارئ",
+    "لينكس",
+    "ebook",
+    "reader"
+   ]
+  },
+  {
+   "name": "Dolphin",
+   "repo": "dolphin-emu/dolphin",
+   "cat": "apps",
+   "desc": "محاكي جيمكيوب وWii للكمبيوتر.",
+   "kw": [
+    "العاب",
+    "محاكي",
+    "جيم",
+    "كيوب",
+    "وي",
+    "nintendo",
+    "wii",
+    "gamecube",
+    "emulator"
+   ]
+  },
+  {
+   "name": "PPSSPP",
+   "repo": "hrydgard/ppsspp",
+   "cat": "apps",
+   "desc": "محاكي PSP بيشغّل ألعابها على الكمبيوتر والموبايل.",
+   "kw": [
+    "العاب",
+    "محاكي",
+    "بي",
+    "اس",
+    "بي",
+    "psp",
+    "emulator"
+   ]
+  },
+  {
+   "name": "MAME",
+   "repo": "mamedev/mame",
+   "cat": "apps",
+   "desc": "محاكي ألعاب الأركيد القديمة.",
+   "kw": [
+    "العاب",
+    "اركيد",
+    "قديمه",
+    "محاكي",
+    "arcade",
+    "emulator"
+   ]
+  },
+  {
+   "name": "DuckStation",
+   "repo": "stenzek/duckstation",
+   "cat": "apps",
+   "desc": "محاكي بلايستيشن 1 سريع.",
+   "kw": [
+    "العاب",
+    "محاكي",
+    "بلايستيشن",
+    "1",
+    "ps1",
+    "emulator"
+   ]
+  },
+  {
+   "name": "Shiori",
+   "repo": "go-shiori/shiori",
+   "cat": "apps",
+   "desc": "مدير مفضلات بسيط تحفظ بيه صفحات الإنترنت.",
+   "kw": [
+    "مفضله",
+    "روابط",
+    "حفظ",
+    "صفحات",
+    "bookmarks"
+   ]
+  },
+  {
+   "name": "reveal.js",
+   "repo": "hakimel/reveal.js",
+   "cat": "docs",
+   "desc": "عروض تقديمية احترافية بتتعمل بـ HTML.",
+   "kw": [
+    "عرض",
+    "تقديمي",
+    "سلايدات",
+    "بوربوينت",
+    "شرائح",
+    "presentation",
+    "slides"
+   ]
+  },
+  {
+   "name": "Kotlin",
+   "repo": "JetBrains/kotlin",
+   "cat": "dev",
+   "desc": "لغة برمجة حديثة لتطبيقات أندرويد وغيرها.",
+   "kw": [
+    "لغه",
+    "برمجه",
+    "اندرويد",
+    "تطبيق",
+    "موبايل",
+    "كوتلن",
+    "programming",
+    "language"
+   ]
+  },
+  {
+   "name": "VisiData",
+   "repo": "saulpw/visidata",
+   "cat": "docs",
+   "desc": "بتتصفح وتحلل جداول وبيانات كبيرة من التيرمنال.",
+   "kw": [
+    "جداول",
+    "بيانات",
+    "اكسل",
+    "csv",
+    "تحليل",
+    "تيرمنال",
+    "spreadsheet",
+    "data"
+   ]
+  },
+  {
+   "name": "Akaunting",
+   "repo": "akaunting/akaunting",
+   "cat": "apps",
+   "desc": "برنامج محاسبة وفواتير للشركات الصغيرة.",
+   "kw": [
+    "محاسبه",
+    "فواتير",
+    "شركه",
+    "صغيره",
+    "مصاريف",
+    "accounting",
+    "invoicing"
+   ]
+  },
+  {
+   "name": "Kap",
+   "repo": "wulkano/Kap",
+   "cat": "motion",
+   "desc": "تسجيل شاشة ماك بسيط وشيك.",
+   "kw": [
+    "تسجيل",
+    "شاشه",
+    "فيديو",
+    "ماك",
+    "screen",
+    "recorder"
+   ]
+  },
+  {
+   "name": "Peek",
+   "repo": "phw/peek",
+   "cat": "motion",
+   "desc": "تسجيل شاشة لـGIF بسهولة على لينكس.",
+   "kw": [
+    "تسجيل",
+    "شاشه",
+    "جيف",
+    "gif",
+    "لينكس",
+    "screen",
+    "recorder"
+   ]
+  },
+  {
+   "name": "ScreenToGif",
+   "repo": "NickeManarin/ScreenToGif",
+   "cat": "motion",
+   "desc": "تسجيل الشاشة وتحويله لـGIF وتعديله على ويندوز.",
+   "kw": [
+    "تسجيل",
+    "شاشه",
+    "جيف",
+    "gif",
+    "ويندوز",
+    "screen",
+    "recorder"
+   ]
+  },
+  {
+   "name": "PowerToys",
+   "repo": "microsoft/PowerToys",
+   "cat": "apps",
+   "desc": "أدوات مجانية من مايكروسوفت بتسرّع شغلك على ويندوز.",
+   "kw": [
+    "ويندوز",
+    "ادوات",
+    "تسريع",
+    "اختصارات",
+    "تغيير",
+    "حجم",
+    "صور",
+    "windows",
+    "utilities"
+   ]
+  },
+  {
+   "name": "Rufus",
+   "repo": "pbatard/rufus",
+   "cat": "apps",
+   "desc": "بيعمل فلاشة بوت لتثبيت ويندوز أو لينكس.",
+   "kw": [
+    "فلاشه",
+    "بوت",
+    "تثبيت",
+    "ويندوز",
+    "لينكس",
+    "usb",
+    "bootable"
+   ]
+  },
+  {
+   "name": "Ventoy",
+   "repo": "ventoy/Ventoy",
+   "cat": "apps",
+   "desc": "فلاشة واحدة بتشغّل أكتر من نظام تشغيل.",
+   "kw": [
+    "فلاشه",
+    "بوت",
+    "تثبيت",
+    "ويندوز",
+    "لينكس",
+    "انظمه",
+    "usb",
+    "bootable",
+    "multiboot"
+   ]
+  },
+  {
+   "name": "balenaEtcher",
+   "repo": "balena-io/etcher",
+   "cat": "apps",
+   "desc": "بيكتب صور الأنظمة على الفلاشة وكروت الذاكرة بأمان.",
+   "kw": [
+    "فلاشه",
+    "كارت",
+    "ذاكره",
+    "نظام",
+    "تشغيل",
+    "صوره",
+    "حرق",
+    "usb",
+    "flash"
+   ]
+  },
+  {
+   "name": "Notepad++",
+   "repo": "notepad-plus-plus/notepad-plus-plus",
+   "cat": "dev",
+   "desc": "محرر نصوص وكود خفيف وسريع لويندوز.",
+   "kw": [
+    "محرر",
+    "نصوص",
+    "كود",
+    "ويندوز",
+    "نوت",
+    "باد",
+    "notepad",
+    "editor"
+   ]
+  },
+  {
+   "name": "Dashy",
+   "repo": "Lissy93/dashy",
+   "cat": "apps",
+   "desc": "لوحة بتنظم روابط وخدمات سيرفرك البيتي.",
+   "kw": [
+    "داشبورد",
+    "صفحه",
+    "رئيسيه",
+    "سيرفر",
+    "روابط",
+    "dashboard"
+   ]
+  },
+  {
+   "name": "Nginx Proxy Manager",
+   "repo": "NginxProxyManager/nginx-proxy-manager",
+   "cat": "sec",
+   "desc": "واجهة سهلة لنشر مواقعك وإدارة HTTPS وبروكسي.",
+   "kw": [
+    "بروكسي",
+    "https",
+    "شهاده",
+    "نشر",
+    "مواقع",
+    "دومين",
+    "سيرفر",
+    "proxy"
+   ]
+  },
+  {
+   "name": "File Browser",
+   "repo": "filebrowser/filebrowser",
+   "cat": "apps",
+   "desc": "مدير ملفات على المتصفح لسيرفرك.",
+   "kw": [
+    "ملفات",
+    "رفع",
+    "تحميل",
+    "سيرفر",
+    "متصفح",
+    "مدير",
+    "files",
+    "browser"
+   ]
+  },
+  {
+   "name": "BorgBackup",
+   "repo": "borgbackup/borg",
+   "cat": "sec",
+   "desc": "نسخ احتياطي بيوفّر مساحة بضغط ومنع التكرار.",
+   "kw": [
+    "نسخ",
+    "احتياطي",
+    "باك",
+    "اب",
+    "ملفات",
+    "ضغط",
+    "backup"
+   ]
+  },
+  {
+   "name": "Duplicati",
+   "repo": "duplicati/duplicati",
+   "cat": "sec",
+   "desc": "نسخ احتياطي مشفر لملفاتك على السحابة.",
+   "kw": [
+    "نسخ",
+    "احتياطي",
+    "باك",
+    "اب",
+    "سحابه",
+    "تشفير",
+    "backup",
+    "cloud"
+   ]
+  },
+  {
+   "name": "PhotoPrism",
+   "repo": "photoprism/photoprism",
+   "cat": "apps",
+   "desc": "معرض صور ذكي بيرتّب صورك ويتعرف على الوجوه.",
+   "kw": [
+    "صور",
+    "معرض",
+    "ذكي",
+    "صوري",
+    "جوجل",
+    "فوتوز",
+    "بديل",
+    "photos",
+    "gallery"
+   ]
+  },
+  {
+   "name": "Rocket.Chat",
+   "repo": "RocketChat/Rocket.Chat",
+   "cat": "apps",
+   "desc": "منصة شات للفرق والشركات بديل سلاك.",
+   "kw": [
+    "شات",
+    "فريق",
+    "شركه",
+    "سلاك",
+    "slack",
+    "team",
+    "chat"
+   ]
+  },
+  {
+   "name": "Moodle",
+   "repo": "moodle/moodle",
+   "cat": "apps",
+   "desc": "منصة تعليم إلكتروني لعمل كورسات وامتحانات.",
+   "kw": [
+    "تعليم",
+    "كورسات",
+    "امتحانات",
+    "مدرسه",
+    "جامعه",
+    "طلاب",
+    "lms",
+    "elearning"
+   ]
+  },
+  {
+   "name": "Etherpad",
+   "repo": "ether/etherpad-lite",
+   "cat": "docs",
+   "desc": "محرر نصوص جماعي بتكتبوا فيه مع بعض لحظيًا.",
+   "kw": [
+    "محرر",
+    "نص",
+    "تعاون",
+    "كتابه",
+    "جماعيه",
+    "real-time",
+    "collaborative"
+   ]
+  },
+  {
+   "name": "Phaser",
+   "repo": "phaserjs/phaser",
+   "cat": "dev",
+   "desc": "إطار لعمل ألعاب ويب بـ JavaScript.",
+   "kw": [
+    "لعبه",
+    "العاب",
+    "ويب",
+    "جافاسكريبت",
+    "متصفح",
+    "game",
+    "html5"
+   ]
+  },
+  {
+   "name": "Bevy",
+   "repo": "bevyengine/bevy",
+   "cat": "dev",
+   "desc": "محرك ألعاب بلغة Rust.",
+   "kw": [
+    "لعبه",
+    "العاب",
+    "محرك",
+    "راست",
+    "game",
+    "engine"
+   ]
+  },
+  {
+   "name": "Ren'Py",
+   "repo": "renpy/renpy",
+   "cat": "dev",
+   "desc": "محرك روايات تفاعلية وألعاب قصصية.",
+   "kw": [
+    "لعبه",
+    "روايه",
+    "قصه",
+    "تفاعليه",
+    "visual",
+    "novel"
+   ]
+  },
+  {
+   "name": "Teable",
+   "repo": "teableio/teable",
+   "cat": "apps",
+   "desc": "قاعدة بيانات بشكل جدول إكسل بديل Airtable.",
+   "kw": [
+    "قاعده",
+    "بيانات",
+    "جداول",
+    "اكسل",
+    "ايرتيبل",
+    "airtable",
+    "database"
+   ]
+  },
+  {
+   "name": "OpenVPN",
+   "repo": "OpenVPN/openvpn",
+   "cat": "sec",
+   "desc": "برنامج VPN قديم وموثوق لشبكة خاصة آمنة.",
+   "kw": [
+    "في",
+    "بي",
+    "ان",
+    "شبكه",
+    "خاصه",
+    "تشفير",
+    "vpn"
+   ]
+  },
+  {
+   "name": "Headscale",
+   "repo": "juanfont/headscale",
+   "cat": "sec",
+   "desc": "سيرفر تحكم Tailscale مفتوح تستضيفه بنفسك.",
+   "kw": [
+    "شبكه",
+    "خاصه",
+    "في",
+    "بي",
+    "ان",
+    "tailscale",
+    "vpn"
+   ]
+  },
+  {
+   "name": "NetBird",
+   "repo": "netbirdio/netbird",
+   "cat": "sec",
+   "desc": "شبكة خاصة آمنة بين أجهزتك وفريقك.",
+   "kw": [
+    "شبكه",
+    "خاصه",
+    "في",
+    "بي",
+    "ان",
+    "اجهزه",
+    "فريق",
+    "vpn",
+    "mesh"
+   ]
+  },
+  {
+   "name": "Outline VPN",
+   "repo": "Jigsaw-Code/outline-server",
+   "cat": "sec",
+   "desc": "بتعمل سيرفر VPN خاص بيك في دقايق.",
+   "kw": [
+    "في",
+    "بي",
+    "ان",
+    "سيرفر",
+    "خاص",
+    "شبكه",
+    "vpn"
+   ]
+  },
+  {
+   "name": "Pi-hole",
+   "repo": "pi-hole/pi-hole",
+   "cat": "apps",
+   "desc": "بيحجب الإعلانات على شبكتك كلها من الراوتر.",
+   "kw": [
+    "حجب",
+    "اعلانات",
+    "شبكه",
+    "راوتر",
+    "خصوصيه",
+    "adblock",
+    "dns"
+   ]
+  }
+ ]
+}
