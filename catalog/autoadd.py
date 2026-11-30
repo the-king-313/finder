@@ -23,10 +23,16 @@ TOPICS = {
  "dev": ["developer-tools","database","cli","terminal","devops","docker","kubernetes","code-editor","programming-language","api","testing","monitoring","git","low-code","orm","ci-cd"],
  "ai": ["machine-learning","llm","deep-learning","chatbot","ai-agents","computer-vision","nlp","speech-recognition","text-to-speech","stable-diffusion","data-science","rag"],
  "sec": ["encryption","privacy","vulnerability-scanner","firewall","antivirus","authentication","security-tools","secrets-management","ssl","waf","intrusion-detection"],
+ "mcp": ["mcp-server","model-context-protocol"],
+ "skills": ["agent-skills","claude-skills"],
 }
+CAT_MIN = {"mcp": 1000, "skills": 500}  # per-category star floors; others use MIN_STARS
+CAT_ANCHOR = {"mcp": "mcp in:name", "skills": "skill in:name"}  # keep results on-topic
+CAT_QUOTA = {"mcp": 100, "skills": 120}  # first fill for the new sections
+
 BAD_TOPICS = {"awesome","awesome-list","tutorial","tutorials","course","courses","learning","interview","roadmap","books","book","cheatsheet","cheatsheets","resources","dotfiles","leetcode","education","list","guide","handbook","hacking","pentest","pentesting","exploit","exploits","malware","red-team","redteam","offensive-security","hacking-tools","bugbounty","bug-bounty","ctf","payload","payloads","crack","cracker","keylogger","botnet","ddos","phishing","free-books","interview-questions","coding-interview","system-design","101","challenges","scraper-bot","leak","leaks","cheat","cheats","wordlist","wordlists"}
-BAD_NAME = re.compile(r"(-zh|zh-|-cn|cn-|_zh|trpl|translation|translated|-book|book-|awesome|interview|roadmap|tutorial|cheat|course|handbook|free-programming|dotfiles|^learn|leetcode|books?$)", re.I)
-BAD_DESC = re.compile(r"(curated list|a list of|collection of (resources|links)|tutorial|interview|cheat ?sheet|roadmap|jailbreak|exploit|crack)", re.I)
+BAD_NAME = re.compile(r"(-zh|zh-|-cn|cn-|_zh|trpl|translation|translated|-book|book-|awesome|interview|roadmap|tutorial|cheat|course|handbook|free-programming|dotfiles|^learn|leetcode|books?|for-beginners)$", re.I)
+BAD_DESC = re.compile(r"(curated list|a list of|collection of (resources|links)|tutorial|interview|cheat ?sheet|roadmap|jailbreak|exploit|crack|curriculum)", re.I)
 
 AR = {
  "pdf":"pdf بي دي اف ملف","ocr":"استخراج نص سكانر صور","markdown":"ماركداون كتابة نص","note-taking":"ملاحظات تدوين","notes":"ملاحظات","ebook":"كتب الكترونية قراءة","documentation":"توثيق دليل","wiki":"ويكي معرفة","latex":"ابحاث تنسيق","document-management":"مستندات ارشيف",
@@ -36,9 +42,10 @@ AR = {
  "self-hosted":"استضافة ذاتية سيرفر","selfhosted":"استضافة ذاتية سيرفر","productivity":"انتاجية تنظيم","password-manager":"كلمات سر مدير","file-sharing":"مشاركة ملفات","erp":"شركة ادارة مخزون محاسبة","crm":"عملاء مبيعات","emulator":"محاكي العاب","home-automation":"بيت ذكي","chat":"شات مراسلة","email-client":"ايميل بريد","accounting":"محاسبة فواتير","backup":"نسخ احتياطي","game-engine":"العاب صناعة","vpn":"شبكة خاصة","rss-reader":"اخبار قراءة",
  "developer-tools":"ادوات مبرمجين برمجة","database":"قاعدة بيانات","cli":"سطر اوامر تيرمنال","terminal":"تيرمنال","devops":"نشر سيرفرات","docker":"دوكر حاويات","kubernetes":"كوبرنتس حاويات","code-editor":"محرر اكواد","programming-language":"لغة برمجة","api":"واجهة برمجة","testing":"اختبار","monitoring":"مراقبة","git":"جيت اكواد","low-code":"بدون كود","orm":"قاعدة بيانات","ci-cd":"نشر اتمتة",
  "machine-learning":"تعلم الة ذكاء اصطناعي","llm":"ذكاء اصطناعي نموذج لغوي شات","deep-learning":"تعلم عميق ذكاء اصطناعي","chatbot":"شات بوت","ai-agents":"وكيل ذكاء اصطناعي","computer-vision":"رؤية صور فيديو","nlp":"لغة نصوص ذكاء","speech-recognition":"تفريغ صوت نص","text-to-speech":"نص لصوت قراءة","stable-diffusion":"توليد صور","data-science":"تحليل بيانات","rag":"شات مع ملفات",
+ "mcp-server":"ام سي بي سيرفر وكيل","model-context-protocol":"ام سي بي بروتوكول وكيل","agent-skills":"مهارات وكيل","claude-skills":"مهارات كلود",
  "encryption":"تشفير حماية","privacy":"خصوصية","vulnerability-scanner":"فحص ثغرات","firewall":"جدار حماية","antivirus":"فيروسات حماية","authentication":"تسجيل دخول مصادقة","security-tools":"امان حماية","secrets-management":"كلمات سر مفاتيح","ssl":"شهادة https","waf":"حماية موقع","intrusion-detection":"كشف اختراق",
 }
-GEN = {"docs":"مستندات ملفات","design":"تصميم صور","motion":"فيديو صوت","web":"مواقع ويب","apps":"تطبيق برنامج","dev":"برمجة مبرمجين","ai":"ذكاء اصطناعي","sec":"امان حماية"}
+GEN = {"docs":"مستندات ملفات","design":"تصميم صور","motion":"فيديو صوت","web":"مواقع ويب","apps":"تطبيق برنامج","dev":"برمجة مبرمجين","ai":"ذكاء اصطناعي","sec":"امان حماية","mcp":"ام سي بي سيرفر","skills":"مهارات وكيل"}
 STOP = set("with from that this your have into more than their about which using used when also open source free fast simple powerful modern tool tools based built make makes easy easily like just what where".split())
 
 def gh(url):
@@ -73,13 +80,14 @@ def main():
     known = {t["repo"].lower() for t in db["tools"]} | REMOVED
     names = {t["name"].lower() for t in db["tools"]}
     added = []
-    quota = -(-MAX_NEW // len(TOPICS))
+    quota_default = -(-MAX_NEW // len(TOPICS))
     for cat, topics in TOPICS.items():
+        quota = CAT_QUOTA.get(cat, quota_default)
         n_cat = 0
         for tp in topics:
             if n_cat >= quota: break
             for page in (1, 2):
-                q = urllib.parse.quote("topic:%s stars:>=%d archived:false fork:false" % (tp, MIN_STARS))
+                q = urllib.parse.quote("topic:%s stars:>=%d archived:false fork:false %s" % (tp, CAT_MIN.get(cat, MIN_STARS), CAT_ANCHOR.get(cat, "")))
                 try:
                     res = gh("https://api.github.com/search/repositories?q=%s&sort=stars&order=desc&per_page=100&page=%d" % (q, page))
                 except Exception:
