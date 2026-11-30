@@ -1012,7 +1012,7 @@ function prep(){DF={};DB.tools.forEach(function(t){t._k=t.kw.map(norm);t._n=norm
 var STOPQ={};'عايز عايزه اعمل اعمله ازاي اقدر محتاج احتاج اي ايه في من علي على عن بدل زي لي ده دي دا بتاع بتاعي ان اللي الي مع او كده بسهوله بسرعه ملفات ملف لو بتاعتي عندي انا ممكن يعني حاجه حاجات'.split(' ').forEach(function(w){STOPQ[w]=1});
 var VERB={},NOUN={};
 [['اصغر صغر اضغط ضغط تصغير','compress ضغط تصغير'],['ادمج اجمع دمج','merge دمج'],['اقسم قسم فصل افصل تقسيم','split تقسيم'],['احول حول تحويل اغير','convert تحويل'],['اقرا اقراء قراءه افتح اشوف','reader viewer قراءه'],['استخرج اطلع استخراج','extract استخراج'],['اكبر كبر تكبير','upscale تكبير'],['اشيل ازل احذف ازاله','remove ازاله'],['اصور تصوير','screenshot record تصوير'],['سجل اسجل تسجيل','record تسجيل'],['فرغ افرغ تفريغ','transcribe تفريغ'],['ترجم اترجم ترجمه','translate ترجمه'],['احمي احميه حمايه','protect security حمايه'],['شفر اشفر تشفير','encrypt تشفير'],['راقب اراقب مراقبه','monitor مراقبه'],['ابني ابنيه بناء','build بناء'],['اعدل عدل تعديل','edit تعديل'],['ارسم رسم','draw رسم'],['انسخ نسخ','backup نسخ'],['حلل تحليل','analytics تحليل'],['ولد اولد توليد','generate توليد'],['احجب حجب','block حظر'],['اكتب','write editor كتابه'],['ادير','manage ادارة']].forEach(function(p){p[0].split(' ').forEach(function(a){VERB[a]=(VERB[a]||'')+' '+p[1]})});
-[['فوتوشوب','photo edit gimp صور تعديل'],['جوجل فوتو','photos gallery backup صور'],['اكسل','excel spreadsheet csv data بيانات'],['ورد','word docx'],['هاكرز هاكر اختراق','security attack protect حمايه امان'],['سيرفر سيرفري','server سيرفر'],['فواتير فاتوره','invoices فواتير محاسبه'],['عملاء','crm customers عملاء'],['مبيعات','sales crm مبيعات'],['خريطه خرايط','maps خرائط'],['لعبه العاب','game games العاب'],['مجسم','3d ثلاثي مجسمات'],['طباعه','printing طباعه'],['بطاقات','flashcards بطاقات'],['مذاكره ذاكر','study مذاكره'],['كتب','books ebook كتب'],['شهاده','certificate ssl https شهاده'],['لوحه','dashboard لوحه'],['ثغرات ثغره','vulnerability scanner ثغرات فحص'],['سحابه','cloud storage سحابه'],['ملاحظات','notes ملاحظات'],['مدير','manager ادارة مدير'],['شات بوت','chatbot شات بوت'],['فيديوهات','video فيديو'],['صور صوري','image photo صور'],['كلمات سر','password كلمات سر']].forEach(function(p){p[0].split(' ').forEach(function(a){NOUN[a]=(NOUN[a]||'')+' '+p[1]})});
+[['فوتوشوب','photo edit gimp صور تعديل'],['حاويات حاويه','docker container containers kubernetes'],['مونتاج','video editor editing مونتاج'],['طابعه طابعات','printer printing 3d slicer'],['تقارير تقرير','reports bi dashboard analytics'],['علاقات','crm customers'],['جماعي فريق','team chat collaboration'],['نزل انزل تنزيل تحميل حمل','download downloader تحميل'],['استبيان استبيانات','survey form forms'],['فورم نموذج','form forms survey'],['ايميل ايميلات بريد','email mail newsletter smtp'],['حجز مواعيد مواعيد','booking scheduling calendar appointments'],['بودكاست','podcast audio'],['كانبان مهام','kanban tasks project management todo'],['استضافه استضيف','hosting self-hosted deploy paas'],['العاب قديمه','emulator retro games'],['محاكي','emulator'],['مقالات','articles read-later bookmarks'],['بعدين','later read-later'],['محاسبه','accounting invoicing erp'],['اسعار','price tracker monitor'],['عرض تقديمي بوربوينت سلايدات','presentation slides slideshow'],['بوستر اعلان','poster design graphic'],['استوديو','studio'],['موسيقي اغاني','music audio player'],['خرايط','maps'],['كاميرات كاميرا','camera cctv surveillance'],['تكرار مكرر','duplicate duplicates dedupe'],['تنضيف نضف نضيف تنظيف','clean cleaner cleanup'],['ويندوز','windows'],['لينكس','linux'],['ماك','macos mac'],['ادمن','admin dashboard'],['تعلم اتعلم','learning course tutorial'],['متجر','shop store ecommerce'],['دفع','payments billing'],['اشعارات','notifications alerts push'],['بث','streaming broadcast live'],['لايف','live streaming'],['شاشه','screen recorder'],['تيرمنال','terminal shell cli'],['اوامر','commands cli'],['جيت','git version control'],['api','api rest'],['مزامنه زامن','sync synchronization'],['خصوصيه','privacy'],['اعلانات','ads adblock'],['ترجمه','translation translate'],['ocr','ocr text extraction'],['اندرويد','android'],['ايفون','ios iphone'],['جوجل فوتو','photos gallery backup صور'],['اكسل','excel spreadsheet csv data بيانات'],['ورد','word docx'],['هاكرز هاكر اختراق','security attack protect حمايه امان'],['سيرفر سيرفري','server سيرفر'],['فواتير فاتوره','invoices فواتير محاسبه'],['عملاء','crm customers عملاء'],['مبيعات','sales crm مبيعات'],['خريطه خرايط','maps خرائط'],['لعبه العاب','game games العاب'],['مجسم','3d ثلاثي مجسمات'],['طباعه','printing طباعه'],['بطاقات','flashcards بطاقات'],['مذاكره ذاكر','study مذاكره'],['كتب','books ebook كتب'],['شهاده','certificate ssl https شهاده'],['لوحه','dashboard لوحه'],['ثغرات ثغره','vulnerability scanner ثغرات فحص'],['سحابه','cloud storage سحابه'],['ملاحظات','notes ملاحظات'],['مدير','manager ادارة مدير'],['شات بوت','chatbot شات بوت'],['فيديوهات','video فيديو'],['صور صوري','image photo صور'],['كلمات سر','password كلمات سر']].forEach(function(p){p[0].split(' ').forEach(function(a){NOUN[a]=(NOUN[a]||'')+' '+p[1]})});
 var GENN={};[['فيديو','video'],['صوت','audio'],['صور','image photo'],['صوره','image photo'],['تصميم','design'],['برمجه','programming developer code'],['مبرمج مبرمجين','developer programming'],['ذكاء اصطناعي','ai'],['امان','security'],['مستندات مستند','document'],['موقع مواقع','website web'],['تطبيق تطبيقات','app'],['قاعده قواعد','database sql'],['بيانات','data database'],['شبكه','network'],['موبايل','mobile android ios'],['اندرويد','android'],['ايفون','ios iphone'],['بوت','bot'],['كود اكواد','code'],['ملاحظه','notes'],['شرح','docs']].forEach(function(p){p[0].split(' ').forEach(function(a){GENN[a]=(GENN[a]||'')+' '+p[1]})});
 var WEAK={};'حجم بيانات تطبيق موقع ويب برنامج اداه ادوات سريع مجاني مجانيه'.split(' ').forEach(function(w){WEAK[w]=1});
 function qtokens(raw,norm,strip,toks){
@@ -1032,7 +1032,6 @@ function qtokens(raw,norm,strip,toks){
   });
   return list;
 }
-
 function wt(k){var n=DB.tools.length,df=DF[strip(k)]||1,w=0.5+1.5*Math.log(n/df)/Math.log(n);return /^[<$]|[:()]/.test(k)?w*2:w}
 function fmt(n){if(!n)return '';return '⭐ '+(n>=10000?Math.round(n/1000)+'k':n>=1000?(Math.round(n/100)/10)+'k':n)}
 var SORT='rel';
@@ -1041,17 +1040,18 @@ function score(raw){
   DB.tools.forEach(function(t){
     var s=0,why=[];
     if(q.indexOf(t._n)>-1&&t._n.length>2){s+=6;why.push(t.name)}
+    var tb=L.map(function(){return 0}),tw=L.map(function(){return -1});
     t._k.forEach(function(k,i){
-      var kk=strip(k),w=wt(k),best=0;
-      L.forEach(function(p){var x=p[0],m=p[1],sc=0;
+      var kk=strip(k),w=wt(k);
+      L.forEach(function(p,j){var x=p[0],m=p[1],sc=0;
         if(x===kk||x===k)sc=3;
         else if(k.length>=4&&x.length>=4&&q.indexOf(k)>-1&&m===1)sc=k.indexOf(' ')>0?2.55*k.split(' ').length:2.5;
         else if(kk.length>=4&&x.length>=4&&(x.indexOf(kk)===0||kk.indexOf(x)===0))sc=1.5;
-        sc*=m;if(sc>best)best=sc});
-      if(best>0){s+=best*w;if(why.indexOf(t.kw[i])<0)why.push(t.kw[i])}
+        sc*=m*w;if(sc>tb[j]){tb[j]=sc;tw[j]=i}});
     });
+    tb.forEach(function(v,j){if(v>0){s+=v;var kw=t.kw[tw[j]];if(why.indexOf(kw)<0)why.push(kw)}});
     L.forEach(function(p){if(p[0].length>3&&t._d.indexOf(p[0])>-1)s+=.6*p[1]});
-    if(s>0){if(t.stars)s+=Math.min(1.4,0.35*Math.log10(Math.max(1,t.stars/1000)));if(!t.auto)s+=0.8;out.push({t:t,s:s,why:why})}
+    if(s>0){if(t.stars)s+=Math.min(1.8,0.45*Math.log10(Math.max(1,t.stars/1000)));if(!t.auto)s+=1.0;out.push({t:t,s:s,why:why})}
   });
   out.sort(function(a,b){return b.s-a.s});
   return out;
