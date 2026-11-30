@@ -7,5 +7,11 @@
  "qbittorrent/qBittorrent": "GPL-2.0",
  "transmission/transmission": "GPL-2.0",
  "ImageMagick/ImageMagick": "ImageMagick",
- "oven-sh/bun": "MIT"
+ "oven-sh/bun": "MIT",
+ "qarmin/czkawka": "MIT",
+ "JetBrains/kotlin": "Apache-2.0",
+ "NickeManarin/ScreenToGif": "MS-PL",
+ "dolphin-emu/dolphin": "GPL-2.0",
+ "pi-hole/pi-hole": "EUPL-1.2",
+ "OpenVPN/openvpn": "GPL-2.0"
 }
