@@ -127,6 +127,7 @@ summary b{color:var(--gold)}
 ol{margin:0;padding:0 18px 0 0;font-size:13px;line-height:2;color:#CFC4AE}
 code{direction:ltr;unicode-bidi:embed;background:rgba(255,255,255,.08);padding:1px 6px;border-radius:6px;font-size:12px}
 footer{color:#8A8170;font-size:11.5px;line-height:1.8;text-align:center;margin-top:18px}
+.srt{display:flex;gap:8px;margin-bottom:10px}.srt button{font-family:inherit;font-size:12.5px;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:#CFC4AE;cursor:pointer}.srt button.on{border-color:rgba(233,185,73,.55);background:rgba(233,185,73,.12);color:#E9B949}.st{font-size:12px;color:#E9B949;margin-inline-start:10px;font-weight:700;font-family:inherit}
 .sharebtn{margin-top:10px;padding:7px 16px;border-radius:999px;border:1px solid rgba(233,185,73,.45);background:rgba(233,185,73,.10);color:#E9B949;font-family:inherit;font-size:12px;cursor:pointer}
 .sharebtn:hover{background:rgba(233,185,73,.18)}
 </style>
@@ -1008,31 +1009,66 @@ function toks(s){return norm(s).split(/[^a-z0-9\u0621-\u064A.#+<?$_-]+/).filter(
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 var DF={};
 function prep(){DF={};DB.tools.forEach(function(t){t._k=t.kw.map(norm);t._n=norm(t.name);t._d=toks(t.desc).map(strip).filter(function(w){return w.length>3});var seen={};t._k.forEach(function(k){k=strip(k);if(!seen[k]){seen[k]=1;DF[k]=(DF[k]||0)+1}})})}
+var STOPQ={};'عايز عايزه اعمل اعمله ازاي اقدر محتاج احتاج اي ايه في من علي على عن بدل زي لي ده دي دا بتاع بتاعي ان اللي الي مع او كده بسهوله بسرعه ملفات ملف لو بتاعتي عندي انا ممكن يعني حاجه حاجات'.split(' ').forEach(function(w){STOPQ[w]=1});
+var VERB={},NOUN={};
+[['اصغر صغر اضغط ضغط تصغير','compress ضغط تصغير'],['ادمج اجمع دمج','merge دمج'],['اقسم قسم فصل افصل تقسيم','split تقسيم'],['احول حول تحويل اغير','convert تحويل'],['اقرا اقراء قراءه افتح اشوف','reader viewer قراءه'],['استخرج اطلع استخراج','extract استخراج'],['اكبر كبر تكبير','upscale تكبير'],['اشيل ازل احذف ازاله','remove ازاله'],['اصور تصوير','screenshot record تصوير'],['سجل اسجل تسجيل','record تسجيل'],['فرغ افرغ تفريغ','transcribe تفريغ'],['ترجم اترجم ترجمه','translate ترجمه'],['احمي احميه حمايه','protect security حمايه'],['شفر اشفر تشفير','encrypt تشفير'],['راقب اراقب مراقبه','monitor مراقبه'],['ابني ابنيه بناء','build بناء'],['اعدل عدل تعديل','edit تعديل'],['ارسم رسم','draw رسم'],['انسخ نسخ','backup نسخ'],['حلل تحليل','analytics تحليل'],['ولد اولد توليد','generate توليد'],['احجب حجب','block حظر'],['اكتب','write editor كتابه'],['ادير','manage ادارة']].forEach(function(p){p[0].split(' ').forEach(function(a){VERB[a]=(VERB[a]||'')+' '+p[1]})});
+[['فوتوشوب','photo edit gimp صور تعديل'],['جوجل فوتو','photos gallery backup صور'],['اكسل','excel spreadsheet csv data بيانات'],['ورد','word docx'],['هاكرز هاكر اختراق','security attack protect حمايه امان'],['سيرفر سيرفري','server سيرفر'],['فواتير فاتوره','invoices فواتير محاسبه'],['عملاء','crm customers عملاء'],['مبيعات','sales crm مبيعات'],['خريطه خرايط','maps خرائط'],['لعبه العاب','game games العاب'],['مجسم','3d ثلاثي مجسمات'],['طباعه','printing طباعه'],['بطاقات','flashcards بطاقات'],['مذاكره ذاكر','study مذاكره'],['كتب','books ebook كتب'],['شهاده','certificate ssl https شهاده'],['لوحه','dashboard لوحه'],['ثغرات ثغره','vulnerability scanner ثغرات فحص'],['سحابه','cloud storage سحابه'],['ملاحظات','notes ملاحظات'],['مدير','manager ادارة مدير'],['شات بوت','chatbot شات بوت'],['فيديوهات','video فيديو'],['صور صوري','image photo صور'],['كلمات سر','password كلمات سر']].forEach(function(p){p[0].split(' ').forEach(function(a){NOUN[a]=(NOUN[a]||'')+' '+p[1]})});
+var GENN={};[['فيديو','video'],['صوت','audio'],['صور','image photo'],['صوره','image photo'],['تصميم','design'],['برمجه','programming developer code'],['مبرمج مبرمجين','developer programming'],['ذكاء اصطناعي','ai'],['امان','security'],['مستندات مستند','document'],['موقع مواقع','website web'],['تطبيق تطبيقات','app'],['قاعده قواعد','database sql'],['بيانات','data database'],['شبكه','network'],['موبايل','mobile android ios'],['اندرويد','android'],['ايفون','ios iphone'],['بوت','bot'],['كود اكواد','code'],['ملاحظه','notes'],['شرح','docs']].forEach(function(p){p[0].split(' ').forEach(function(a){GENN[a]=(GENN[a]||'')+' '+p[1]})});
+var WEAK={};'حجم بيانات تطبيق موقع ويب برنامج اداه ادوات سريع مجاني مجانيه'.split(' ').forEach(function(w){WEAK[w]=1});
+function qtokens(raw,norm,strip,toks){
+  var base=toks(raw).filter(function(w){return !STOPQ[w]}),out={},list=[];
+  function add(w,wt){w=strip(w);if(!w||STOPQ[w])return;if(out[w]===undefined){out[w]=list.length;list.push([w,wt])}else if(list[out[w]][1]<wt)list[out[w]][1]=wt}
+  base.forEach(function(w){
+    add(w,WEAK[strip(w)]?0.35:1);
+    var forms=[];
+    if(w.length>=5){if(/[يه]$/.test(w))forms.push(w.slice(0,-1));if(/^[لبكف]/.test(w))forms.push(w.slice(1))}
+    if(w.length>=6&&/^[لبكف]/.test(w)&&/[يه]$/.test(w))forms.push(w.slice(1,-1));
+    forms.forEach(function(f){add(f,0.85)});
+    [w].concat(forms).forEach(function(f){
+      var v=VERB[f];if(v)v.split(' ').filter(Boolean).forEach(function(x){add(norm(x),0.4)});
+      var n=NOUN[f];if(n)n.split(' ').filter(Boolean).forEach(function(x){add(norm(x),0.9)});
+      var g=GENN[f];if(g)g.split(' ').filter(Boolean).forEach(function(x){add(norm(x),0.45)});
+    });
+  });
+  return list;
+}
+
 function wt(k){var n=DB.tools.length,df=DF[strip(k)]||1,w=0.5+1.5*Math.log(n/df)/Math.log(n);return /^[<$]|[:()]/.test(k)?w*2:w}
-function run(){
-  var raw=document.getElementById('q').value,q=norm(raw),res=document.getElementById('res');
-  if(!q.trim()){res.innerHTML='<div class="empty">اكتب احتياجك الأول.</div>';return}
-  var qt=toks(raw).map(strip),out=[];
+function fmt(n){if(!n)return '';return '⭐ '+(n>=10000?Math.round(n/1000)+'k':n>=1000?(Math.round(n/100)/10)+'k':n)}
+var SORT='rel';
+function score(raw){
+  var q=norm(raw),L=qtokens(raw,norm,strip,toks),out=[];
   DB.tools.forEach(function(t){
     var s=0,why=[];
     if(q.indexOf(t._n)>-1&&t._n.length>2){s+=6;why.push(t.name)}
     t._k.forEach(function(k,i){
-      var kk=strip(k),hit=false;
-      var w=wt(k);
-      if(qt.indexOf(kk)>-1||qt.indexOf(k)>-1){s+=3*w;hit=true}
-      else if(k.length>=4&&q.indexOf(k)>-1){s+=2.5*w;hit=true}
-      else if(kk.length>=4&&qt.some(function(w){return w.length>=4&&(w.indexOf(kk)===0||kk.indexOf(w)===0)})){s+=1.5*w;hit=true}
-      if(hit&&why.indexOf(t.kw[i])<0)why.push(t.kw[i])
+      var kk=strip(k),w=wt(k),best=0;
+      L.forEach(function(p){var x=p[0],m=p[1],sc=0;
+        if(x===kk||x===k)sc=3;
+        else if(k.length>=4&&x.length>=4&&q.indexOf(k)>-1&&m===1)sc=k.indexOf(' ')>0?2.55*k.split(' ').length:2.5;
+        else if(kk.length>=4&&x.length>=4&&(x.indexOf(kk)===0||kk.indexOf(x)===0))sc=1.5;
+        sc*=m;if(sc>best)best=sc});
+      if(best>0){s+=best*w;if(why.indexOf(t.kw[i])<0)why.push(t.kw[i])}
     });
-    qt.forEach(function(w){if(w.length>3&&t._d.indexOf(w)>-1){s+=.6}});
-    if(s>0)out.push({t:t,s:s,why:why})
+    L.forEach(function(p){if(p[0].length>3&&t._d.indexOf(p[0])>-1)s+=.6*p[1]});
+    if(s>0){if(t.stars)s+=Math.min(1.4,0.35*Math.log10(Math.max(1,t.stars/1000)));if(!t.auto)s+=0.8;out.push({t:t,s:s,why:why})}
   });
   out.sort(function(a,b){return b.s-a.s});
-  out=out.slice(0,4);
-  if(!out.length){res.innerHTML='<div class="empty">ملقيتش أداة مناسبة بالكلمات دي. جرّب توصف اللي عايزه بكلمات تانية، أو شوف القائمة تحت. ولو الأداة مش موجودة تقدر <a href="'+REPO+'/issues" style="color:var(--gold)">تضيفها</a>.</div>';return}
-  res.innerHTML=out.map(function(r,i){var t=r.t;
-    return '<div class="rc'+(i==0?' best':'')+'">'+(i==0?'<span class="badge">الأنسب</span>':'')+'<h3 dir="ltr">'+esc(t.name)+'</h3><p>'+esc(t.desc)+'</p>'+(r.why.length?'<div class="why">اتطابق على: <b dir="auto">'+r.why.slice(0,5).map(esc).join(' · ')+'</b></div>':'')+'<a class="src" href="https://github.com/'+esc(t.repo)+'" target="_blank" rel="noopener nofollow">GitHub ↗</a></div>'}).join('')
+  return out;
 }
+function run(){
+  var raw=document.getElementById('q').value,res=document.getElementById('res');
+  if(!norm(raw).trim()){res.innerHTML='<div class="empty">اكتب احتياجك الأول.</div>';return}
+  var all=score(raw),out;
+  if(SORT==='stars'&&all.length){var top=all[0].s;out=all.filter(function(r){return r.s>=top*0.45}).slice(0,10).sort(function(a,b){return (b.t.stars||0)-(a.t.stars||0)}).slice(0,6)}
+  else out=all.slice(0,4);
+  if(!out.length){res.innerHTML='<div class="empty">ملقيتش أداة مناسبة بالكلمات دي. جرّب توصف اللي عايزه بكلمات تانية، أو شوف القائمة تحت. ولو الأداة مش موجودة تقدر <a href="'+REPO+'/issues" style="color:var(--gold)">تضيفها</a>.</div>';return}
+  var bar='<div class="srt"><button type="button" data-s="rel"'+(SORT==='rel'?' class="on"':'')+'>الأنسب</button><button type="button" data-s="stars"'+(SORT==='stars'?' class="on"':'')+'>الأعلى نجوم ⭐</button></div>';
+  res.innerHTML=bar+out.map(function(r,i){var t=r.t;
+    return '<div class="rc'+(i==0?' best':'')+'">'+(i==0?'<span class="badge">'+(SORT==='stars'?'الأعلى نجوم':'الأنسب')+'</span>':'')+'<h3 dir="ltr">'+esc(t.name)+(t.stars?'<span class="st">'+fmt(t.stars)+'</span>':'')+'</h3><p>'+esc(t.desc)+'</p>'+(r.why.length?'<div class="why">اتطابق على: <b dir="auto">'+r.why.slice(0,5).map(esc).join(' · ')+'</b></div>':'')+'<a class="src" href="https://github.com/'+esc(t.repo)+'" target="_blank" rel="noopener nofollow">GitHub ↗</a></div>'}).join('');
+  [].forEach.call(res.querySelectorAll('.srt button'),function(b){b.onclick=function(){SORT=b.getAttribute('data-s');run()}})
+}
+
 function build(){
   var labels={};DB.categories.forEach(function(c){labels[c.id]=c.label});
   document.getElementById('cnt').textContent=DB.tools.length;
