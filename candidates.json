@@ -18,8 +18,8 @@
    ],
    "cat": "ai",
    "found": "2026-11-29",
-   "status": "pending",
-   "note": "needs a closer look"
+   "status": "approved",
+   "reviewed": "2026-11-30"
   },
   {
    "repo": "NousResearch/hermes-agent",
@@ -81,8 +81,8 @@
    ],
    "cat": "ai",
    "found": "2026-11-29",
-   "status": "pending",
-   "note": "needs a closer look"
+   "status": "approved",
+   "reviewed": "2026-11-30"
   },
   {
    "repo": "twbs/bootstrap",
