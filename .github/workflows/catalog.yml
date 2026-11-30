@@ -5,6 +5,10 @@ on:
     paths:
       - "catalog/seed.json"
       - "catalog/seed2.json"
+      - "catalog/seed3.json"
+      - "catalog/allow.json"
+      - "catalog/remove.json"
+      - "catalog/overrides.json"
       - "catalog/validate.py"
       - "catalog/autoadd.py"
   schedule:
@@ -27,6 +31,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Validate and merge
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
