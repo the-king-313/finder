@@ -100,6 +100,19 @@ def main():
         item["lic"] = spdx
         item["checked"] = str(today)
         db["tools"].append(item); known.add(repo.lower()); added.append(repo)
+    # keep star counts fresh: update the oldest-checked entries (and any without stars) every run
+    stale = sorted(db["tools"], key=lambda t: (1 if t.get("stars") else 0, t.get("stars_at", "")))[:600]
+    refreshed = 0
+    for t in stale:
+        try:
+            g = api(t["repo"])
+            t["stars"] = g["stargazers_count"]; t["stars_at"] = str(today)
+            if not t.get("lic"):
+                t["lic"] = (g.get("license") or {}).get("spdx_id") or ""
+            refreshed += 1
+        except Exception:
+            pass
+    print("stars refreshed", refreshed)
     json.dump(db, open("tools.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     os.makedirs("catalog", exist_ok=True)
     json.dump(rejected, open("catalog/rejected.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
