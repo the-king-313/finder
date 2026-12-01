@@ -203,6 +203,101 @@
    "found": "2026-11-30",
    "status": "approved",
    "reviewed": "2026-12-01"
+  },
+  {
+   "repo": "KeygraphHQ/shannon",
+   "name": "shannon",
+   "stars": 52532,
+   "license": "AGPL-3.0",
+   "desc_en": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+   "topics": [
+    "ai-penetration-testing",
+    "ai-security",
+    "api-security",
+    "appsec",
+    "ci-cd",
+    "cybersecurity",
+    "devsecops",
+    "ethical-hacking"
+   ],
+   "cat": "sec",
+   "found": "2026-12-01",
+   "status": "pending"
+  },
+  {
+   "repo": "Predidit/Kazumi",
+   "name": "Kazumi",
+   "stars": 44858,
+   "license": "GPL-3.0",
+   "desc_en": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+   "topics": [
+    "android",
+    "cross-platform",
+    "danmaku",
+    "flutter",
+    "ios",
+    "linux-desktop",
+    "macos",
+    "windows"
+   ],
+   "cat": "apps",
+   "found": "2026-12-01",
+   "status": "pending"
+  },
+  {
+   "repo": "cjpais/Handy",
+   "name": "Handy",
+   "stars": 40979,
+   "license": "MIT",
+   "desc_en": "A free, open source, and extensible speech-to-text application that works completely offline.",
+   "topics": [
+    "accessibility",
+    "cross-platform",
+    "speech-to-text",
+    "tauri-v2"
+   ],
+   "cat": "apps",
+   "found": "2026-12-01",
+   "status": "pending"
+  },
+  {
+   "repo": "halo-dev/halo",
+   "name": "halo",
+   "stars": 40456,
+   "license": "GPL-3.0",
+   "desc_en": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
+   "topics": [
+    "blog",
+    "blog-engine",
+    "cms",
+    "content-management-system",
+    "halo",
+    "halocms",
+    "website-builder"
+   ],
+   "cat": "web",
+   "found": "2026-12-01",
+   "status": "pending"
+  },
+  {
+   "repo": "Kong/insomnia",
+   "name": "insomnia",
+   "stars": 40203,
+   "license": "Apache-2.0",
+   "desc_en": "The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage.",
+   "topics": [
+    "api",
+    "api-client",
+    "api-design",
+    "curl",
+    "electron-app",
+    "graphql",
+    "grpc",
+    "http-client"
+   ],
+   "cat": "dev",
+   "found": "2026-12-01",
+   "status": "pending"
   }
  ]
 }
