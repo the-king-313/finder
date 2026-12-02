@@ -303,6 +303,103 @@
    "found": "2026-12-01",
    "status": "approved",
    "reviewed": "2026-12-02"
+  },
+  {
+   "repo": "airbnb/lottie-android",
+   "name": "lottie-android",
+   "stars": 35790,
+   "license": "Apache-2.0",
+   "desc_en": "Render After Effects animations natively on Android and iOS, Web, and React Native",
+   "topics": [
+    "after-effects",
+    "airbnb",
+    "android",
+    "animation",
+    "lottie"
+   ],
+   "cat": "motion",
+   "found": "2026-12-02",
+   "status": "pending"
+  },
+  {
+   "repo": "vxcontrol/pentagi",
+   "name": "pentagi",
+   "stars": 35478,
+   "license": "MIT",
+   "desc_en": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks",
+   "topics": [
+    "ai-agents",
+    "ai-security-tool",
+    "anthropic",
+    "autonomous-agents",
+    "golang",
+    "gpt",
+    "graphql",
+    "multi-agent-system"
+   ],
+   "cat": "sec",
+   "found": "2026-12-02",
+   "status": "pending"
+  },
+  {
+   "repo": "conductor-oss/conductor",
+   "name": "conductor",
+   "stars": 32535,
+   "license": "Apache-2.0",
+   "desc_en": "Conductor is an event driven agentic workflow engine providing durable and highly resilient execution engine for applications and AI Agents",
+   "topics": [
+    "distributed-systems",
+    "durable-execution",
+    "grpc",
+    "java",
+    "javascript",
+    "microservice-orchestration",
+    "orchestration-engine",
+    "orchestrator"
+   ],
+   "cat": "ai",
+   "found": "2026-12-02",
+   "status": "pending"
+  },
+  {
+   "repo": "AvaloniaUI/Avalonia",
+   "name": "Avalonia",
+   "stars": 31909,
+   "license": "MIT",
+   "desc_en": "Develop Desktop, Embedded, Mobile and WebAssembly apps with C# and XAML. The future of .NET UI",
+   "topics": [
+    "android",
+    "app-framework",
+    "avalonia",
+    "avaloniaui",
+    "browser",
+    "c-sharp",
+    "cross-platform",
+    "csharp"
+   ],
+   "cat": "apps",
+   "found": "2026-12-02",
+   "status": "pending"
+  },
+  {
+   "repo": "alchaincyf/huashu-design",
+   "name": "huashu-design",
+   "stars": 31465,
+   "license": "MIT",
+   "desc_en": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
+   "topics": [
+    "agent-skills",
+    "ai-design",
+    "animation",
+    "claude-code",
+    "claude-code-skills",
+    "claude-skills",
+    "codex",
+    "cursor"
+   ],
+   "cat": "motion",
+   "found": "2026-12-02",
+   "status": "pending"
   }
  ]
 }
