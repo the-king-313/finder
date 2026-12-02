@@ -222,7 +222,8 @@
    ],
    "cat": "sec",
    "found": "2026-12-01",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-02"
   },
   {
    "repo": "Predidit/Kazumi",
@@ -242,7 +243,8 @@
    ],
    "cat": "apps",
    "found": "2026-12-01",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-02"
   },
   {
    "repo": "cjpais/Handy",
@@ -258,7 +260,8 @@
    ],
    "cat": "apps",
    "found": "2026-12-01",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-02"
   },
   {
    "repo": "halo-dev/halo",
@@ -277,7 +280,8 @@
    ],
    "cat": "web",
    "found": "2026-12-01",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-02"
   },
   {
    "repo": "Kong/insomnia",
@@ -297,7 +301,8 @@
    ],
    "cat": "dev",
    "found": "2026-12-01",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-02"
   }
  ]
 }
