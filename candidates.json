@@ -319,7 +319,8 @@
    ],
    "cat": "motion",
    "found": "2026-12-02",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-03"
   },
   {
    "repo": "vxcontrol/pentagi",
@@ -339,7 +340,8 @@
    ],
    "cat": "sec",
    "found": "2026-12-02",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-03"
   },
   {
    "repo": "conductor-oss/conductor",
@@ -359,7 +361,8 @@
    ],
    "cat": "ai",
    "found": "2026-12-02",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-03"
   },
   {
    "repo": "AvaloniaUI/Avalonia",
@@ -379,7 +382,8 @@
    ],
    "cat": "apps",
    "found": "2026-12-02",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-03"
   },
   {
    "repo": "alchaincyf/huashu-design",
@@ -399,7 +403,8 @@
    ],
    "cat": "motion",
    "found": "2026-12-02",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-03"
   }
  ]
 }
