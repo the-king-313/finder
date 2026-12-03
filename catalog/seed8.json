@@ -1,0 +1,84 @@
+{
+ "new_categories": [],
+ "tools": [
+  {
+   "name": "lottie-android",
+   "repo": "airbnb/lottie-android",
+   "cat": "motion",
+   "desc": "مكتبة من Airbnb بتعرض أنيميشن After Effects أصيلة جوه تطبيقات أندرويد وiOS والويب وReact Native.",
+   "kw": [
+    "lottie",
+    "animation",
+    "after-effects",
+    "انيميشن",
+    "موشن",
+    "اندرويد",
+    "تطبيقات"
+   ]
+  },
+  {
+   "name": "pentagi",
+   "repo": "vxcontrol/pentagi",
+   "cat": "sec",
+   "desc": "نظام وكلاء ذكاء اصطناعي مستقل بالكامل بينفذ مهام اختبار اختراق معقدة من غير تدخل.",
+   "kw": [
+    "pentagi",
+    "pentest",
+    "ai-agents",
+    "اختراق",
+    "امان",
+    "وكلاء",
+    "ذكاء",
+    "اصطناعي"
+   ]
+  },
+  {
+   "name": "conductor",
+   "repo": "conductor-oss/conductor",
+   "cat": "ai",
+   "desc": "محرك سير عمل بالأحداث بيدير تنفيذ متين وعالي التحمل للتطبيقات ووكلاء الذكاء الاصطناعي.",
+   "kw": [
+    "conductor",
+    "workflow",
+    "orchestration",
+    "سير",
+    "عمل",
+    "وكلاء",
+    "تنسيق",
+    "اوتوماتيك"
+   ]
+  },
+  {
+   "name": "Avalonia",
+   "repo": "AvaloniaUI/Avalonia",
+   "cat": "apps",
+   "desc": "إطار عمل .NET لبناء تطبيقات سطح مكتب وموبايل وويب أصلية بـ C# وXAML لكل الأنظمة.",
+   "kw": [
+    "avalonia",
+    "dotnet",
+    "csharp",
+    "xaml",
+    "تطبيقات",
+    "سطح",
+    "مكتب",
+    "واجهات"
+   ]
+  },
+  {
+   "name": "huashu-design",
+   "repo": "alchaincyf/huashu-design",
+   "cat": "motion",
+   "desc": "مهارة تصميم للوكلاء: تكتب جملة واحدة وترجعلك تصميمات جاهزة للتسليم، من صفحات الويب ونماذج التطبيقات للعروض القابلة للتعديل والرسوم المتحركة، مع مكتبة 92 ستايل.",
+   "kw": [
+    "huashu",
+    "design",
+    "agent-skills",
+    "تصميم",
+    "مهارات",
+    "وكلاء",
+    "جرافيك",
+    "موشن"
+   ]
+  }
+ ]
+}
