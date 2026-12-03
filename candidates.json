@@ -405,6 +405,103 @@
    "found": "2026-12-02",
    "status": "approved",
    "reviewed": "2026-12-03"
+  },
+  {
+   "repo": "op7418/guizang-ppt-skill",
+   "name": "guizang-ppt-skill",
+   "stars": 30806,
+   "license": "AGPL-3.0",
+   "desc_en": "AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, image prompts, social covers, and a WebGL/low-power presentation runtime.",
+   "topics": [
+    "ai-agent",
+    "claude-code",
+    "codex",
+    "html-deck",
+    "image-generation",
+    "ppt",
+    "presentation",
+    "skill"
+   ],
+   "cat": "ai",
+   "found": "2026-12-03",
+   "status": "pending"
+  },
+  {
+   "repo": "ATH-MaaS/Pixelle-Video",
+   "name": "Pixelle-Video",
+   "stars": 30686,
+   "license": "Apache-2.0",
+   "desc_en": "🚀 AI 全自动短视频引擎 | AI Fully Automated Short Video Engine",
+   "topics": [
+    "aigc",
+    "comfyui",
+    "image-generation",
+    "tts",
+    "video-generation"
+   ],
+   "cat": "ai",
+   "found": "2026-12-03",
+   "status": "pending"
+  },
+  {
+   "repo": "airbnb/lottie-ios",
+   "name": "lottie-ios",
+   "stars": 26970,
+   "license": "Apache-2.0",
+   "desc_en": "An iOS library to natively render After Effects vector animations",
+   "topics": [
+    "animation",
+    "bodymovin",
+    "custom-transitions",
+    "ios",
+    "ios-animation",
+    "ios-transition",
+    "keyframes",
+    "swift"
+   ],
+   "cat": "motion",
+   "found": "2026-12-03",
+   "status": "pending"
+  },
+  {
+   "repo": "OpenAPITools/openapi-generator",
+   "name": "openapi-generator",
+   "stars": 26891,
+   "license": "Apache-2.0",
+   "desc_en": "OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Spec (v2, v3)",
+   "topics": [
+    "api",
+    "api-client",
+    "api-server",
+    "generator",
+    "hacktoberfest",
+    "openapi",
+    "openapi-generator",
+    "openapi3"
+   ],
+   "cat": "dev",
+   "found": "2026-12-03",
+   "status": "pending"
+  },
+  {
+   "repo": "smicallef/spiderfoot",
+   "name": "spiderfoot",
+   "stars": 25209,
+   "license": "MIT",
+   "desc_en": "SpiderFoot automates OSINT for threat intelligence and mapping your attack surface.",
+   "topics": [
+    "attacksurface",
+    "cti",
+    "cybersecurity",
+    "footprinting",
+    "hacking",
+    "information-gathering",
+    "information-security",
+    "infosec"
+   ],
+   "cat": "sec",
+   "found": "2026-12-03",
+   "status": "pending"
   }
  ]
 }
