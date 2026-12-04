@@ -1,0 +1,83 @@
+{
+ "new_categories": [],
+ "tools": [
+  {
+   "name": "guizang-ppt-skill",
+   "repo": "op7418/guizang-ppt-skill",
+   "cat": "ai",
+   "desc": "مهارة وكيل ذكاء اصطناعي بتولّد عروض تقديمية HTML مصقولة بتصميمات مجلات وسويسرية، مع برومبتات صور وأغلفة سوشيال.",
+   "kw": [
+    "ppt",
+    "slides",
+    "agent-skill",
+    "عروض",
+    "تقديمية",
+    "تصميم",
+    "وكيل",
+    "مهارة"
+   ]
+  },
+  {
+   "name": "Pixelle-Video",
+   "repo": "ATH-MaaS/Pixelle-Video",
+   "cat": "ai",
+   "desc": "محرك فيديوهات قصيرة بالذكاء الاصطناعي بيشتغل أوتوماتيك بالكامل من الفكرة للناتج النهائي.",
+   "kw": [
+    "video",
+    "aigc",
+    "tts",
+    "فيديو",
+    "قصير",
+    "ذكاء",
+    "اصطناعي",
+    "اوتوماتيك"
+   ]
+  },
+  {
+   "name": "lottie-ios",
+   "repo": "airbnb/lottie-ios",
+   "cat": "motion",
+   "desc": "مكتبة iOS من Airbnb بتعرض أنيميشن After Effects المتجه أصيلة جوه تطبيقات آيفون.",
+   "kw": [
+    "lottie",
+    "ios",
+    "animation",
+    "انيميشن",
+    "موشن",
+    "ايفون",
+    "سويفت"
+   ]
+  },
+  {
+   "name": "openapi-generator",
+   "repo": "OpenAPITools/openapi-generator",
+   "cat": "dev",
+   "desc": "بيولّد مكتبات عملاء API وأكواد سيرفر ووثائق من ملف OpenAPI لأكثر من 50 لغة وإطار.",
+   "kw": [
+    "openapi",
+    "sdk",
+    "generator",
+    "واجهات",
+    "برمجة",
+    "توليد",
+    "كود",
+    "api"
+   ]
+  },
+  {
+   "name": "spiderfoot",
+   "repo": "smicallef/spiderfoot",
+   "cat": "sec",
+   "desc": "أداة OSINT بتجمع معلومات الاستخبارات عن التهديدات وترسم سطح الهجوم أوتوماتيك من أكثر من 200 مصدر.",
+   "kw": [
+    "spiderfoot",
+    "osint",
+    "threat-intel",
+    "استخبارات",
+    "معلومات",
+    "امان",
+    "بحث"
+   ]
+  }
+ ]
+}
