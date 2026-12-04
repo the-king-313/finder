@@ -424,7 +424,8 @@
    ],
    "cat": "ai",
    "found": "2026-12-03",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-04"
   },
   {
    "repo": "ATH-MaaS/Pixelle-Video",
@@ -441,7 +442,8 @@
    ],
    "cat": "ai",
    "found": "2026-12-03",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-04"
   },
   {
    "repo": "airbnb/lottie-ios",
@@ -461,7 +463,8 @@
    ],
    "cat": "motion",
    "found": "2026-12-03",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-04"
   },
   {
    "repo": "OpenAPITools/openapi-generator",
@@ -481,7 +484,8 @@
    ],
    "cat": "dev",
    "found": "2026-12-03",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-04"
   },
   {
    "repo": "smicallef/spiderfoot",
@@ -501,7 +505,8 @@
    ],
    "cat": "sec",
    "found": "2026-12-03",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-04"
   }
  ]
 }
