@@ -507,6 +507,106 @@
    "found": "2026-12-03",
    "status": "approved",
    "reviewed": "2026-12-04"
+  },
+  {
+   "repo": "ayangweb/BongoCat",
+   "name": "BongoCat",
+   "stars": 25038,
+   "license": "Apache-2.0",
+   "desc_en": "🐱 BongoCat — A cross-platform interactive desktop pet that brings fun to your desktop!",
+   "topics": [
+    "bongo-cat",
+    "bongocat",
+    "cross-platform",
+    "desktop-app",
+    "desktop-pet",
+    "linux",
+    "macos",
+    "pet"
+   ],
+   "cat": "apps",
+   "found": "2026-12-04",
+   "status": "pending"
+  },
+  {
+   "repo": "temporalio/temporal",
+   "name": "temporal",
+   "stars": 24873,
+   "license": "MIT",
+   "desc_en": "Temporal service",
+   "topics": [
+    "cronjob-scheduler",
+    "distributed-cron",
+    "distributed-systems",
+    "durable-execution",
+    "golang",
+    "microservice-framework",
+    "microservice-orchestration",
+    "microservices-architecture"
+   ],
+   "cat": "ai",
+   "found": "2026-12-04",
+   "status": "pending"
+  },
+  {
+   "repo": "qeeqbox/social-analyzer",
+   "name": "social-analyzer",
+   "stars": 24666,
+   "license": "AGPL-3.0",
+   "desc_en": "API, CLI, and Web App for analyzing and finding a person's profile in 1000 social media \\ websites",
+   "topics": [
+    "analysis",
+    "analyzer",
+    "cli",
+    "information-gathering",
+    "javascript",
+    "nodejs",
+    "nodejs-cli",
+    "osint"
+   ],
+   "cat": "sec",
+   "found": "2026-12-04",
+   "status": "pending"
+  },
+  {
+   "repo": "HBAI-Ltd/Toonflow-app",
+   "name": "Toonflow-app",
+   "stars": 23651,
+   "license": "MIT",
+   "desc_en": "短剧、漫剧制作工具 Toonflow：开源 AI 视频创作平台，集成剧本创作、智能分镜、角色与场景资产管理、图像生成和视频生成。融合无限画布、AI Agent 与可视化工作流，支持本地部署、自选模型、跨平台客户端、MCP 与插件扩展。Open-source AI short drama and motion comic creation tool with an infinite canvas, AI agents, storyboarding, image and video generation. Self-hosted and extensible, with a canvas-based approach similar to LibTV and TapNow.",
+   "topics": [
+    "ai-agents",
+    "ai-comic",
+    "ai-content-creation",
+    "ai-filmmaking",
+    "ai-short-drama",
+    "generative-ai",
+    "image-generation",
+    "image-to-video"
+   ],
+   "cat": "ai",
+   "found": "2026-12-04",
+   "status": "pending"
+  },
+  {
+   "repo": "CodeEditApp/CodeEdit",
+   "name": "CodeEdit",
+   "stars": 23149,
+   "license": "MIT",
+   "desc_en": "📝 CodeEdit App for macOS – Elevate your code editing experience. Open source, free forever.",
+   "topics": [
+    "app",
+    "appkit",
+    "apple",
+    "code",
+    "code-edit",
+    "code-editor",
+    "editor",
+    "ide"
+   ],
+   "cat": "dev",
+   "found": "2026-12-04",
+   "status": "pending"
   }
  ]
 }
