@@ -44,11 +44,13 @@ jobs:
         run: python3 -c "import json;d=json.load(open('tools.json'));assert len(d['tools'])>=47"
       - name: Build static pages
         run: python3 scripts/build_static.py
+      - name: Build category pages
+        run: python3 scripts/build_categories.py
       - name: Commit
         run: |
           git config user.name "finder-bot"
           git config user.email "finder-bot@users.noreply.github.com"
-          git add tools.json catalog/rejected.json index.html catalog.html sitemap.xml
+          git add tools.json catalog/rejected.json index.html catalog.html sitemap.xml c
           git diff --cached --quiet || git commit -m "تحديث الكتالوج بعد الفحص"
           git pull --rebase
           git push
