@@ -1,0 +1,16 @@
+# Free Supabase projects pause after 7 days with no activity.
+# This reads the public vote totals twice a week so the rating backend stays awake.
+name: supabase-keepalive
+on:
+  schedule:
+    - cron: "17 6 * * 1,4"
+  workflow_dispatch:
+permissions: {}
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          curl -fsS -X POST "https://oiaybgkliooxmyssfjve.supabase.co/rest/v1/rpc/get_counts" \
+            -H "apikey: sb_publishable_IIQzguWhUa3QLYderHgEcw_Y0uNTGV3" \
+            -H "Content-Type: application/json" -d '{}' | head -c 300
