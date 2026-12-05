@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://oiaybgkliooxmyssfjve.supabase.co; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="index, follow">
 <title>Finder — لاقي أنسب أداة مفتوحة المصدر ومجانية بالعربي</title>
@@ -130,6 +130,10 @@ footer{color:#8A8170;font-size:11.5px;line-height:1.8;text-align:center;margin-t
 .srt{display:flex;gap:8px;margin-bottom:10px}.srt button{font-family:inherit;font-size:12.5px;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);color:#CFC4AE;cursor:pointer}.srt button.on{border-color:rgba(233,185,73,.55);background:rgba(233,185,73,.12);color:#E9B949}.st{font-size:12px;color:#E9B949;margin-inline-start:10px;font-weight:700;font-family:inherit}
 .sharebtn{margin-top:10px;padding:7px 16px;border-radius:999px;border:1px solid rgba(233,185,73,.45);background:rgba(233,185,73,.10);color:#E9B949;font-family:inherit;font-size:12px;cursor:pointer}
 .sharebtn:hover{background:rgba(233,185,73,.18)}
+.vt{font-family:inherit;font-size:12.5px;padding:7px 14px;border-radius:999px;border:1px solid rgba(233,185,73,.45);background:rgba(233,185,73,.08);color:#E9B949;cursor:pointer;margin-top:8px}
+.vt:hover{background:rgba(233,185,73,.18)}.vt.on{background:#E9B949;color:#0B0A08;font-weight:800}.vt:disabled{opacity:.5;cursor:default}
+.vt.big{font-size:15px;padding:10px 22px;margin-top:6px}.vt .n{margin-inline-start:6px;opacity:.9}
+.rhint{font-size:11px;color:#8A8170;margin-top:8px;line-height:1.7}
 </style>
 </head>
 <body>
@@ -158,7 +162,12 @@ footer{color:#8A8170;font-size:11.5px;line-height:1.8;text-align:center;margin-t
 <li>ضيف: الاسم، رابط الريبو، القسم، وصف سطر، وكلمات مفتاحية بالعربي والإنجليزي.</li>
 <li>ابعت Pull Request. الأداة لازم تكون مفتوحة المصدر برخصة واضحة.</li>
 </ol></div>
-<footer>مفيش إعلانات ولا تتبّع ولا تسجيل<br>الكود والقائمة مفتوحين للجميع<br><a href="https://the-king-313.github.io/tools/" style="color:var(--gold)">Tools: أدوات هتحتاجها في شغلك</a><br><button id="share" class="sharebtn" type="button">شارك الموقع</button></footer>
+<div class="note rate" id="siteRate" style="margin-top:22px;text-align:center">
+<b>الموقع ده فادك؟</b>
+<button type="button" class="vt big" data-t="site" disabled>👍 فادني <span class="n"></span></button>
+<div class="rhint">العدد تقريبي: بنحسب صوت واحد لكل متصفح، من غير تسجيل ولا بيانات شخصية.</div>
+</div>
+<footer>مفيش إعلانات ولا تسجيل. التقييم بيحفظ رقم عشوائي في متصفحك بس<br>الكود والقائمة مفتوحين للجميع<br><a href="https://the-king-313.github.io/tools/" style="color:var(--gold)">Tools: أدوات هتحتاجها في شغلك</a><br><button id="share" class="sharebtn" type="button">شارك الموقع</button></footer>
 </main>
 <script id="data" type="application/json">{
  "categories": [
@@ -1066,7 +1075,8 @@ function run(){
   if(!out.length){res.innerHTML='<div class="empty">ملقيتش أداة مناسبة بالكلمات دي. جرّب توصف اللي عايزه بكلمات تانية، أو شوف القائمة تحت. ولو الأداة مش موجودة تقدر <a href="'+REPO+'/issues" style="color:var(--gold)">تضيفها</a>.</div>';return}
   var bar='<div class="srt"><button type="button" data-s="rel"'+(SORT==='rel'?' class="on"':'')+'>الأنسب</button><button type="button" data-s="stars"'+(SORT==='stars'?' class="on"':'')+'>أعلى تقييم</button></div>';
   res.innerHTML=bar+out.map(function(r,i){var t=r.t;
-    return '<div class="rc'+(i==0?' best':'')+'">'+(i==0?'<span class="badge">'+(SORT==='stars'?'الأعلى نجوم':'الأنسب')+'</span>':'')+'<h3 dir="ltr">'+esc(t.name)+(t.stars?'<span class="st">'+fmt(t.stars)+'</span>':'')+'</h3><p>'+esc(t.desc)+'</p>'+(r.why.length?'<div class="why">اتطابق على: <b dir="auto">'+r.why.slice(0,5).map(esc).join(' · ')+'</b></div>':'')+'<a class="src" href="https://github.com/'+esc(t.repo)+'" target="_blank" rel="noopener nofollow">GitHub ↗</a></div>'}).join('');
+    return '<div class="rc'+(i==0?' best':'')+'">'+(i==0?'<span class="badge">'+(SORT==='stars'?'الأعلى نجوم':'الأنسب')+'</span>':'')+'<h3 dir="ltr">'+esc(t.name)+(t.stars?'<span class="st">'+fmt(t.stars)+'</span>':'')+'</h3><p>'+esc(t.desc)+'</p>'+(r.why.length?'<div class="why">اتطابق على: <b dir="auto">'+r.why.slice(0,5).map(esc).join(' · ')+'</b></div>':'')+'<a class="src" href="https://github.com/'+esc(t.repo)+'" target="_blank" rel="noopener nofollow">GitHub ↗</a> <button type="button" class="vt" data-t="'+esc(String(t.repo).toLowerCase())+'" disabled>👍 مفيدة <span class="n"></span></button></div>'}).join('');
+  if(window.FinderRate)FinderRate.paint(res);
   [].forEach.call(res.querySelectorAll('.srt button'),function(b){b.onclick=function(){SORT=b.getAttribute('data-s');run()}})
 }
 
@@ -1100,6 +1110,42 @@ if(location.hash.indexOf('#q=')===0){document.getElementById('q').value=decodeUR
     if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(function(){btn.textContent='اتنسخ اللينك ✓';reset()}).catch(function(){btn.textContent=url;reset()});return}
     btn.textContent=url;
   });
+})();
+</script>
+<script>
+/* Finder ratings: anonymous "useful" votes stored in Supabase (public publishable key only).
+   One vote per browser per item. The count is approximate, not verified people. */
+(function(){
+var URL_='https://oiaybgkliooxmyssfjve.supabase.co',KEY='sb_publishable_IIQzguWhUa3QLYderHgEcw_Y0uNTGV3';
+var counts={},ready=false,voted={};
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+var voter=ls('finder_voter');
+if(!voter||!/^[0-9a-f-]{36}$/.test(voter)){voter=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():null;if(voter)ls('finder_voter',voter)}
+try{(JSON.parse(ls('finder_voted')||'[]')).forEach(function(t){voted[t]=1})}catch(e){}
+function call(fn,body){return fetch(URL_+'/rest/v1/rpc/'+fn,{method:'POST',headers:{'apikey':KEY,'Content-Type':'application/json'},body:JSON.stringify(body||{})}).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){return t?JSON.parse(t):null})}
+function key(t){return String(t).toLowerCase()}
+function paint(root){
+  [].forEach.call((root||document).querySelectorAll('.vt'),function(b){
+    var t=key(b.getAttribute('data-t')),n=counts[t]||0,s=b.querySelector('.n');
+    b.classList.toggle('on',!!voted[t]);
+    b.disabled=!ready||!voter;
+    if(s)s.textContent=ready?(n>0?'· '+n:''):'';
+    if(b.getAttribute('data-t')!=='site')b.firstChild.nodeValue=voted[t]?'👍 فادتني ':'👍 مفيدة ';
+  });
+}
+function load(){return call('get_counts').then(function(rows){counts={};(rows||[]).forEach(function(r){counts[r.target]=Number(r.n)});ready=true;paint()}).catch(function(){ready=false;paint()})}
+document.addEventListener('click',function(e){
+  var b=e.target.closest&&e.target.closest('.vt');if(!b||b.disabled||!voter)return;
+  var t=key(b.getAttribute('data-t')),on=!voted[t];
+  b.disabled=true;
+  call(on?'cast_vote':'remove_vote',{p_target:t,p_voter:voter}).then(function(){
+    if(on){voted[t]=1}else{delete voted[t]}
+    ls('finder_voted',JSON.stringify(Object.keys(voted)));
+    return load();
+  }).catch(function(){b.disabled=false;var h=document.querySelector('.rhint');if(h)h.textContent='مقدرناش نسجل التقييم دلوقتي. جرّب كمان شوية.'});
+});
+window.FinderRate={paint:paint};
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){paint();load()});else{paint();load()}
 })();
 </script>
 </body>
