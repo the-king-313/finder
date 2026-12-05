@@ -526,7 +526,8 @@
    ],
    "cat": "apps",
    "found": "2026-12-04",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-05"
   },
   {
    "repo": "temporalio/temporal",
@@ -546,7 +547,8 @@
    ],
    "cat": "ai",
    "found": "2026-12-04",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-05"
   },
   {
    "repo": "qeeqbox/social-analyzer",
@@ -566,7 +568,8 @@
    ],
    "cat": "sec",
    "found": "2026-12-04",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-05"
   },
   {
    "repo": "HBAI-Ltd/Toonflow-app",
@@ -586,7 +589,8 @@
    ],
    "cat": "ai",
    "found": "2026-12-04",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-05"
   },
   {
    "repo": "CodeEditApp/CodeEdit",
@@ -606,7 +610,8 @@
    ],
    "cat": "dev",
    "found": "2026-12-04",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-05"
   },
   {
    "repo": "zhouxiaoka/autoclip",
