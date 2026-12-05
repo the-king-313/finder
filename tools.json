@@ -91597,6 +91597,30 @@
    "lic": "MIT",
    "checked": "2026-12-05",
    "auto": true
+  },
+  {
+   "name": "Orkas",
+   "repo": "Orkas-AI/Orkas",
+   "cat": "ai",
+   "desc": "برنامج مكتبي مفتوح المصدر على جهازك: تكتب هدفك فيحوّله لمهام وينسّق وكلاء ذكاء اصطناعي متخصصين، ويتصل بـClaude Code وCodex. للماك والويندوز.",
+   "kw": [
+    "agents",
+    "multi-agent",
+    "automation",
+    "workflow",
+    "desktop",
+    "claude code",
+    "codex",
+    "وكلاء",
+    "ذكاء اصطناعي",
+    "اتمتة",
+    "مهام",
+    "مساعد",
+    "برنامج مكتبي"
+   ],
+   "stars": 7693,
+   "stars_at": "2026-12-05",
+   "lic": "MIT"
   }
  ]
 }
