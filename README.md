@@ -8,7 +8,7 @@ Full catalogue on one page: https://the-king-313.github.io/finder/catalog.html (
 
 <img width="600" height="900" alt="Finder search demo" src="https://github.com/user-attachments/assets/75f61877-c4e5-45a7-9d93-b391caddce47" />
 
-Free, open source, no sign-up, no ads, no tracking. Everything runs in your browser.
+Free, open source, no sign-up, no ads. Search runs in your browser. Optional "useful" votes are stored anonymously (a random browser id, no name or email) in Supabase.
 
 ---
 
