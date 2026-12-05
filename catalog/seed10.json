@@ -1,0 +1,67 @@
+{
+ "new_categories": [],
+ "tools": [
+  {
+   "name": "BongoCat",
+   "repo": "ayangweb/BongoCat",
+   "cat": "apps",
+   "desc": "قطة سطح مكتب تفاعلية بتعزف معاك وانت بتكتب، بتشتغل على ويندوز وماك ولينكس.",
+   "kw": [
+    "bongocat",
+    "desktop-pet",
+    "قط",
+    "سطح",
+    "مكتب",
+    "لطيف",
+    "تفاعلي"
+   ]
+  },
+  {
+   "name": "temporal",
+   "repo": "temporalio/temporal",
+   "cat": "ai",
+   "desc": "منصة تنفيذ متين للمهام وسير العمل الموزع: بتضمن إن الكود يكمّل حتى لو السيرفرات وقعت.",
+   "kw": [
+    "temporal",
+    "workflow",
+    "durable-execution",
+    "سير",
+    "عمل",
+    "موزع",
+    "مهام",
+    "جدولة"
+   ]
+  },
+  {
+   "name": "social-analyzer",
+   "repo": "qeeqbox/social-analyzer",
+   "cat": "sec",
+   "desc": "أداة OSINT بتحلل وتلاقي حسابات أي شخص في حوالي 1000 موقع تواصل، بواجهة ويب وسطر أوامر وAPI.",
+   "kw": [
+    "osint",
+    "social-media",
+    "analyzer",
+    "بحث",
+    "حسابات",
+    "تواصل",
+    "استخبارات"
+   ]
+  },
+  {
+   "name": "Toonflow-app",
+   "repo": "HBAI-Ltd/Toonflow-app",
+   "cat": "ai",
+   "desc": "منصة مفتوحة المصدر لصناعة الدراما القصيرة والكوميكس بالذكاء الاصطناعي: سيناريو وستوري بورد وتوليد صور وفيديو بسير عمل مرئي.",
+   "kw": [
+    "toonflow",
+    "ai-video",
+    "comic",
+    "فيديو",
+    "كوميكس",
+    "ذكاء",
+    "اصطناعي",
+    "صناعة"
+   ]
+  }
+ ]
+  }
