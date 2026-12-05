@@ -17,9 +17,22 @@ esc = lambda s: html.escape(str(s), quote=True)
 today = datetime.date.today().isoformat()
 
 
+def fmt(n):
+    if not n:
+        return ""
+    n = int(n)
+    if n >= 10000:
+        return "\u2b50 %dk" % int(n / 1000 + 0.5)
+    if n >= 1000:
+        return "\u2b50 %.1fk" % (int(n / 100 + 0.5) / 10)
+    return "\u2b50 %d" % n
+
+
 def item(t, kw=False):
-    h = '<li><a dir="ltr" href="https://github.com/%s" rel="noopener nofollow">%s</a> %s' % (
-        esc(t["repo"]), esc(t["name"]), esc(t["desc"]))
+    st = t.get("stars")
+    star = ' <span class="st">%s</span>' % fmt(st) if st else ""
+    h = '<li><a dir="ltr" href="https://github.com/%s" rel="noopener nofollow">%s</a>%s %s' % (
+        esc(t["repo"]), esc(t["name"]), star, esc(t["desc"]))
     if kw and t.get("kw"):
         h += ' <small dir="auto">(%s)</small>' % esc(" ، ".join(t["kw"]))
     return h + "</li>"
@@ -43,7 +56,7 @@ page = """<!doctype html>
 <title>كل الأدوات المفتوحة المصدر والمجانية (%d أداة) | Finder</title>
 <link rel="canonical" href="%scatalog.html">
 <meta name="description" content="قائمة كاملة بـ %d أداة مفتوحة المصدر ومجانية مقسمة حسب القسم، بوصف بالعربي وكلمات مفتاحية بالعربي والإنجليزي.">
-<style>body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;margin:0 auto;padding:16px;max-width:820px;line-height:1.7;background:#0f1115;color:#e8e8ea}a{color:#d9b25f}h1{font-size:1.5rem}h2{font-size:1.2rem;margin-top:2rem;border-bottom:1px solid #333}ul{padding-inline-start:1.2rem}li{margin:.35rem 0}small{color:#9a9aa3}</style>
+<style>body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;margin:0 auto;padding:16px;max-width:820px;line-height:1.7;background:#0f1115;color:#e8e8ea}a{color:#d9b25f}h1{font-size:1.5rem}h2{font-size:1.2rem;margin-top:2rem;border-bottom:1px solid #333}ul{padding-inline-start:1.2rem}li{margin:.35rem 0}small{color:#9a9aa3}.st{font-size:12px;color:#E9B949;margin-inline-start:6px;font-weight:700;white-space:nowrap}</style>
 </head>
 <body>
 <p><a href="./">← Finder: دوّر على أنسب أداة</a></p>

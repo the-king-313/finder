@@ -1064,7 +1064,7 @@ function run(){
   if(SORT==='stars'&&all.length){var top=all[0].s;out=all.filter(function(r){return r.s>=top*0.45}).slice(0,10).sort(function(a,b){return (b.t.stars||0)-(a.t.stars||0)}).slice(0,6)}
   else out=all.slice(0,4);
   if(!out.length){res.innerHTML='<div class="empty">ملقيتش أداة مناسبة بالكلمات دي. جرّب توصف اللي عايزه بكلمات تانية، أو شوف القائمة تحت. ولو الأداة مش موجودة تقدر <a href="'+REPO+'/issues" style="color:var(--gold)">تضيفها</a>.</div>';return}
-  var bar='<div class="srt"><button type="button" data-s="rel"'+(SORT==='rel'?' class="on"':'')+'>الأنسب</button><button type="button" data-s="stars"'+(SORT==='stars'?' class="on"':'')+'>الأعلى نجوم ⭐</button></div>';
+  var bar='<div class="srt"><button type="button" data-s="rel"'+(SORT==='rel'?' class="on"':'')+'>الأنسب</button><button type="button" data-s="stars"'+(SORT==='stars'?' class="on"':'')+'>أعلى تقييم</button></div>';
   res.innerHTML=bar+out.map(function(r,i){var t=r.t;
     return '<div class="rc'+(i==0?' best':'')+'">'+(i==0?'<span class="badge">'+(SORT==='stars'?'الأعلى نجوم':'الأنسب')+'</span>':'')+'<h3 dir="ltr">'+esc(t.name)+(t.stars?'<span class="st">'+fmt(t.stars)+'</span>':'')+'</h3><p>'+esc(t.desc)+'</p>'+(r.why.length?'<div class="why">اتطابق على: <b dir="auto">'+r.why.slice(0,5).map(esc).join(' · ')+'</b></div>':'')+'<a class="src" href="https://github.com/'+esc(t.repo)+'" target="_blank" rel="noopener nofollow">GitHub ↗</a></div>'}).join('');
   [].forEach.call(res.querySelectorAll('.srt button'),function(b){b.onclick=function(){SORT=b.getAttribute('data-s');run()}})
@@ -1076,7 +1076,7 @@ function build(){
   document.getElementById('cat').innerHTML=DB.categories.map(function(c){
     var l=DB.tools.filter(function(t){return t.cat===c.id});
     return '<details data-c="'+esc(c.id)+'"><summary>'+esc(c.label)+' <b>'+l.length+'</b></summary><div class="lst"></div></details>'}).join('');
-  [].forEach.call(document.querySelectorAll('#cat details'),function(dt){dt.addEventListener('toggle',function(){var box=dt.querySelector('.lst');if(!dt.open||box.childNodes.length)return;var id=dt.getAttribute('data-c');box.innerHTML=DB.tools.filter(function(t){return t.cat===id}).map(function(t){return '<div class="it"><a dir="ltr" href="https://github.com/'+esc(t.repo)+'" target="_blank" rel="noopener nofollow">'+esc(t.name)+'</a>'+esc(t.desc)+'</div>'}).join('')})});
+  [].forEach.call(document.querySelectorAll('#cat details'),function(dt){dt.addEventListener('toggle',function(){var box=dt.querySelector('.lst');if(!dt.open||box.childNodes.length)return;var id=dt.getAttribute('data-c');box.innerHTML=DB.tools.filter(function(t){return t.cat===id}).map(function(t){return '<div class="it"><a dir="ltr" href="https://github.com/'+esc(t.repo)+'" target="_blank" rel="noopener nofollow">'+esc(t.name)+'</a>'+(t.stars?'<span class="st">'+fmt(t.stars)+'</span> ':'')+esc(t.desc)+'</div>'}).join('')})});
   var ex=['عايز أحول فيديو لـ mp4 وأصغّر حجمه','أعمل تطبيق أندرويد','أفحص موقعي من الثغرات','أفرّغ صوت لنص','أعمل لوجو'];
   document.getElementById('ex').innerHTML=ex.map(function(e){return '<button type="button">'+esc(e)+'</button>'}).join('');
   [].forEach.call(document.querySelectorAll('#ex button'),function(b){b.onclick=function(){document.getElementById('q').value=b.textContent;run()}});
@@ -1104,4 +1104,3 @@ if(location.hash.indexOf('#q=')===0){document.getElementById('q').value=decodeUR
 </script>
 </body>
 </html>
-
