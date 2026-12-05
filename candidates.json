@@ -607,6 +607,106 @@
    "cat": "dev",
    "found": "2026-12-04",
    "status": "pending"
+  },
+  {
+   "repo": "zhouxiaoka/autoclip",
+   "name": "autoclip",
+   "stars": 22183,
+   "license": "MIT",
+   "desc_en": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+   "topics": [
+    "ai-agent",
+    "ai-video-editor",
+    "claude-code",
+    "content-repurposing",
+    "desktop-app",
+    "douyin",
+    "instagram-reels",
+    "local-first"
+   ],
+   "cat": "apps",
+   "found": "2026-12-05",
+   "status": "pending"
+  },
+  {
+   "repo": "bee-san/RustScan",
+   "name": "RustScan",
+   "stars": 20887,
+   "license": "GPL-3.0",
+   "desc_en": "🤖 The Modern Port Scanner 🤖",
+   "topics": [
+    "docker",
+    "hacking",
+    "hacktoberfest",
+    "networking",
+    "nmap",
+    "pentesting",
+    "port",
+    "rust"
+   ],
+   "cat": "sec",
+   "found": "2026-12-05",
+   "status": "pending"
+  },
+  {
+   "repo": "amir1376/ab-download-manager",
+   "name": "ab-download-manager",
+   "stars": 19723,
+   "license": "Apache-2.0",
+   "desc_en": "A Download Manager that speeds up your downloads",
+   "topics": [
+    "chrome",
+    "compose",
+    "compose-desktop",
+    "compose-multiplatform",
+    "desktop",
+    "desktop-app",
+    "download",
+    "download-manager"
+   ],
+   "cat": "apps",
+   "found": "2026-12-05",
+   "status": "pending"
+  },
+  {
+   "repo": "baidu/amis",
+   "name": "amis",
+   "stars": 18892,
+   "license": "Apache-2.0",
+   "desc_en": "前端低代码框架，通过 JSON 配置就能生成各种页面。",
+   "topics": [
+    "admin",
+    "frontend",
+    "frontend-framework",
+    "json",
+    "low-code",
+    "low-code-development-platform",
+    "lowcode",
+    "no-code"
+   ],
+   "cat": "web",
+   "found": "2026-12-05",
+   "status": "pending"
+  },
+  {
+   "repo": "playcanvas/engine",
+   "name": "engine",
+   "stars": 17429,
+   "license": "MIT",
+   "desc_en": "Open-source web graphics engine built on WebGPU and WebGL2",
+   "topics": [
+    "3d-gaussian-splatting",
+    "3dgs",
+    "game-development",
+    "game-engine",
+    "gamedev",
+    "gaussian-splatting",
+    "gltf",
+    "hacktoberfest"
+   ],
+   "cat": "apps",
+   "found": "2026-12-05",
+   "status": "pending"
   }
  ]
 }
