@@ -1,0 +1,163 @@
+{
+ "new_categories": [],
+ "tools": [
+  {
+   "name": "AutoClip",
+   "repo": "zhouxiaoka/autoclip",
+   "cat": "motion",
+   "desc": "بديل مفتوح المصدر لـ OpusClip: بيقص الفيديوهات الطويلة لمقاطع قصيرة بالذكاء الاصطناعي، وبيشتغل محلي من غير اشتراكات.",
+   "kw": [
+    "autoclip",
+    "opusclip",
+    "ai",
+    "video",
+    "فيديو",
+    "قص",
+    "مقاطع",
+    "ذكاء",
+    "اصطناعي",
+    "محلي"
+   ]
+  },
+  {
+   "name": "RustScan",
+   "repo": "bee-san/RustScan",
+   "cat": "sec",
+   "desc": "ماسح بورتات حديث وسريع جدًا مكتوب بـ Rust، بيشتغل جنب Nmap.",
+   "kw": [
+    "rustscan",
+    "nmap",
+    "port",
+    "rust",
+    "بورتات",
+    "مسح",
+    "شبكات",
+    "اختراق"
+   ]
+  },
+  {
+   "name": "AB Download Manager",
+   "repo": "amir1376/ab-download-manager",
+   "cat": "apps",
+   "desc": "مدير تحميلات بيسرّع تنزيل الملفات، بواجهة حديثة وتكامل مع المتصفح.",
+   "kw": [
+    "download",
+    "manager",
+    "تحميل",
+    "تنزيل",
+    "ملفات",
+    "مدير",
+    "تسريع"
+   ]
+  },
+  {
+   "name": "amis",
+   "repo": "baidu/amis",
+   "cat": "web",
+   "desc": "إطار لوكود من Baidu: بتبني صفحات ولوحات تحكم كاملة بإعدادات JSON بس، من غير ما تكتب فرونت إند.",
+   "kw": [
+    "amis",
+    "baidu",
+    "lowcode",
+    "json",
+    "لوكود",
+    "صفحات",
+    "لوحة",
+    "تحكم"
+   ]
+  },
+  {
+   "name": "PlayCanvas",
+   "repo": "playcanvas/engine",
+   "cat": "apps",
+   "desc": "محرك جرافيكس مفتوح المصدر للويب مبني على WebGPU و WebGL2، مناسب للألعاب وتجارب 3D التفاعلية.",
+   "kw": [
+    "playcanvas",
+    "webgpu",
+    "webgl",
+    "game",
+    "engine",
+    "العاب",
+    "محرك",
+    "جرافيك",
+    "3d"
+   ]
+  },
+  {
+   "name": "rea-video",
+   "repo": "JuneYaooo/rea-video",
+   "cat": "motion",
+   "desc": "أداة بتحلل أي فيديو لقطة بلقطة، مصور أو متولد بالذكاء الاصطناعي، وتشرح إزاي تعمل واحد زيه.",
+   "kw": [
+    "video",
+    "ai",
+    "فيديو",
+    "تحليل",
+    "لقطات",
+    "تقليد",
+    "هندسه",
+    "عكسيه"
+   ]
+  },
+  {
+   "name": "OpenCreator",
+   "repo": "krillinai/OpenCreator",
+   "cat": "motion",
+   "desc": "مساحة عمل مفتوحة المصدر لصناع المحتوى: ترجمة ودبلجة فيديوهات لأكتر من 120 لغة.",
+   "kw": [
+    "opencreator",
+    "dubbing",
+    "دبلجه",
+    "ترجمه",
+    "فيديو",
+    "لغات",
+    "محتوى"
+   ]
+  },
+  {
+   "name": "m3e-canvas",
+   "repo": "lnkiai/m3e-canvas",
+   "cat": "design",
+   "desc": "ارسم شاشات Material 3 Expressive في المتصفح وحوّلها لبرومبتات جاهزة لأدوات الـ vibe coding.",
+   "kw": [
+    "material3",
+    "design",
+    "تصميم",
+    "شاشات",
+    "ماتيريال",
+    "برومبت",
+    "واجهات"
+   ]
+  },
+  {
+   "name": "EffectCraft",
+   "repo": "storytold/effectcraft",
+   "cat": "motion",
+   "desc": "أداة موشن جرافيك وتركيب مفتوحة المصدر مكتوبة من الصفر بلغة Rust.",
+   "kw": [
+    "effectcraft",
+    "motion",
+    "rust",
+    "موشن",
+    "جرافيك",
+    "تركيب",
+    "مؤثرات"
+   ]
+  },
+  {
+   "name": "huashu-art-motion",
+   "repo": "alchaincyf/huashu-art-motion",
+   "cat": "motion",
+   "desc": "سكيل بيحوّل الصور لأنيميشن فني بالكود: 35 ستايل فني و9 أساليب سرد.",
+   "kw": [
+    "animation",
+    "art",
+    "انيميشن",
+    "فن",
+    "تحريك",
+    "صور",
+    "ستايل"
+   ]
+  }
+ ]
+}
