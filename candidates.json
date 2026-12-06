@@ -631,7 +631,8 @@
    ],
    "cat": "apps",
    "found": "2026-12-05",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-06"
   },
   {
    "repo": "bee-san/RustScan",
@@ -651,7 +652,8 @@
    ],
    "cat": "sec",
    "found": "2026-12-05",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-06"
   },
   {
    "repo": "amir1376/ab-download-manager",
@@ -671,7 +673,8 @@
    ],
    "cat": "apps",
    "found": "2026-12-05",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-06"
   },
   {
    "repo": "baidu/amis",
@@ -691,7 +694,8 @@
    ],
    "cat": "web",
    "found": "2026-12-05",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-06"
   },
   {
    "repo": "playcanvas/engine",
@@ -711,7 +715,8 @@
    ],
    "cat": "apps",
    "found": "2026-12-05",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-06"
   },
   {
    "repo": "JuneYaooo/rea-video",
@@ -731,7 +736,8 @@
    ],
    "cat": "motion",
    "found": "2026-12-06",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-06"
   },
   {
    "repo": "krillinai/OpenCreator",
@@ -751,7 +757,8 @@
    ],
    "cat": "motion",
    "found": "2026-12-06",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-06"
   },
   {
    "repo": "lnkiai/m3e-canvas",
@@ -771,7 +778,8 @@
    ],
    "cat": "design",
    "found": "2026-12-06",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-06"
   },
   {
    "repo": "storytold/effectcraft",
@@ -788,7 +796,8 @@
    ],
    "cat": "motion",
    "found": "2026-12-06",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-06"
   },
   {
    "repo": "alchaincyf/huashu-art-motion",
@@ -808,7 +817,8 @@
    ],
    "cat": "motion",
    "found": "2026-12-06",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-06"
   }
  ]
 }
