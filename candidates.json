@@ -712,6 +712,103 @@
    "cat": "apps",
    "found": "2026-12-05",
    "status": "pending"
+  },
+  {
+   "repo": "JuneYaooo/rea-video",
+   "name": "rea-video",
+   "stars": 16533,
+   "license": "Apache-2.0",
+   "desc_en": "Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 VIDEO.md 格式输出。",
+   "topics": [
+    "agent-skills",
+    "ai-video",
+    "aigc-detection",
+    "claude-code",
+    "codex",
+    "ffmpeg",
+    "prompt-engineering",
+    "remotion"
+   ],
+   "cat": "motion",
+   "found": "2026-12-06",
+   "status": "pending"
+  },
+  {
+   "repo": "krillinai/OpenCreator",
+   "name": "OpenCreator",
+   "stars": 14844,
+   "license": "Apache-2.0",
+   "desc_en": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.",
+   "topics": [
+    "agent-skills",
+    "codex-cli",
+    "deskop-app",
+    "dubbing",
+    "image-generation",
+    "localization",
+    "skills",
+    "tts"
+   ],
+   "cat": "motion",
+   "found": "2026-12-06",
+   "status": "pending"
+  },
+  {
+   "repo": "lnkiai/m3e-canvas",
+   "name": "m3e-canvas",
+   "stars": 11102,
+   "license": "MIT",
+   "desc_en": "Sketch Material 3 Expressive screens in the browser and turn them into vibe-coding prompts.",
+   "topics": [
+    "design-tool",
+    "material-3-expressive",
+    "material-design",
+    "material3",
+    "nextjs",
+    "prompt",
+    "react",
+    "vibe-coding"
+   ],
+   "cat": "design",
+   "found": "2026-12-06",
+   "status": "pending"
+  },
+  {
+   "repo": "storytold/effectcraft",
+   "name": "effectcraft",
+   "stars": 9587,
+   "license": "Apache-2.0",
+   "desc_en": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust",
+   "topics": [
+    "art",
+    "compositing",
+    "compositing-software",
+    "motion-graphics",
+    "rust"
+   ],
+   "cat": "motion",
+   "found": "2026-12-06",
+   "status": "pending"
+  },
+  {
+   "repo": "alchaincyf/huashu-art-motion",
+   "name": "huashu-art-motion",
+   "stars": 8315,
+   "license": "MIT",
+   "desc_en": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
+   "topics": [
+    "agent-skills",
+    "animation",
+    "claude-code",
+    "claude-code-skills",
+    "claude-skills",
+    "codex",
+    "explainer-video",
+    "generative-art"
+   ],
+   "cat": "motion",
+   "found": "2026-12-06",
+   "status": "pending"
   }
  ]
 }
