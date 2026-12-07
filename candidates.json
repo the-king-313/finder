@@ -838,7 +838,8 @@
    ],
    "cat": "design",
    "found": "2026-12-07",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-07"
   },
   {
    "repo": "xushengfeng/eSearch",
@@ -858,7 +859,8 @@
    ],
    "cat": "motion",
    "found": "2026-12-07",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-07"
   },
   {
    "repo": "lintsinghua/DeepAudit",
@@ -878,7 +880,8 @@
    ],
    "cat": "sec",
    "found": "2026-12-07",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-07"
   },
   {
    "repo": "Anil-matcha/AI-Youtube-Shorts-Generator",
@@ -898,7 +901,8 @@
    ],
    "cat": "motion",
    "found": "2026-12-07",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-07"
   },
   {
    "repo": "ly525/luban-h5",
@@ -918,7 +922,8 @@
    ],
    "cat": "design",
    "found": "2026-12-07",
-   "status": "pending"
+   "status": "rejected",
+   "reviewed": "2026-12-07"
   }
  ]
 }
