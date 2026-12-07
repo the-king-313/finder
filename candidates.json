@@ -819,6 +819,106 @@
    "found": "2026-12-06",
    "status": "approved",
    "reviewed": "2026-12-06"
+  },
+  {
+   "repo": "1j01/jspaint",
+   "name": "jspaint",
+   "stars": 7942,
+   "license": "MIT",
+   "desc_en": "🎨 Classic MS Paint, ＲＥＶＩＶＥＤ + ✨Extras",
+   "topics": [
+    "app",
+    "canvas",
+    "drawing",
+    "editor",
+    "html5",
+    "image",
+    "image-editing",
+    "image-editor"
+   ],
+   "cat": "design",
+   "found": "2026-12-07",
+   "status": "pending"
+  },
+  {
+   "repo": "xushengfeng/eSearch",
+   "name": "eSearch",
+   "stars": 7588,
+   "license": "GPL-3.0",
+   "desc_en": "截屏 离线OCR 搜索翻译 以图搜图 贴图 录屏 万向滚动截屏 屏幕翻译   Screenshot  Offline OCR   Search   Translate   Search for picture   Paste the picture on the screen   Screen recorder   Omnidirectional scrolling screenshot   Screen translator  支持Windows Linux macOS",
+   "topics": [
+    "clipboard",
+    "color-picker",
+    "cross-platform",
+    "electron",
+    "image-editing",
+    "image-editor",
+    "linux",
+    "live-text"
+   ],
+   "cat": "motion",
+   "found": "2026-12-07",
+   "status": "pending"
+  },
+  {
+   "repo": "lintsinghua/DeepAudit",
+   "name": "DeepAudit",
+   "stars": 7407,
+   "license": "AGPL-3.0",
+   "desc_en": "DeepAudit：人人拥有的 AI 黑客战队，让漏洞挖掘触手可及。小白一键部署运行，自主协作审计 + 自动化沙箱 PoC 验证。支持 Ollama 私有部署 ，一键生成报告。支持中转站。​让安全不再昂贵，让审计不再复杂。Your AI hacker squad, putting vulnerability hunting within everyone's reach. One-click deployment for beginners, autonomous multi-agent auditing, and automated sandbox PoC verification. ",
+   "topics": [
+    "ai",
+    "bug-detection",
+    "code-audit",
+    "code-quality",
+    "code-review",
+    "developer-tools",
+    "devsecops",
+    "google-gemini"
+   ],
+   "cat": "sec",
+   "found": "2026-12-07",
+   "status": "pending"
+  },
+  {
+   "repo": "Anil-matcha/AI-Youtube-Shorts-Generator",
+   "name": "AI-Youtube-Shorts-Generator",
+   "stars": 6732,
+   "license": "MIT",
+   "desc_en": "Open-source alternative to Opus Clip, Vidyo.ai, Klap & SubMagic. Turn long-form YouTube videos into viral 9:16 shorts using LLM highlight detection, Whisper transcription, and auto vertical cropping — free, no watermarks, no per-clip credits.",
+   "topics": [
+    "2short-ai-alternative",
+    "ai-clip-generator",
+    "ai-clipping",
+    "auto-clip",
+    "auto-crop",
+    "highlight-detection",
+    "klap-alternative",
+    "llm"
+   ],
+   "cat": "motion",
+   "found": "2026-12-07",
+   "status": "pending"
+  },
+  {
+   "repo": "ly525/luban-h5",
+   "name": "luban-h5",
+   "stars": 6250,
+   "license": "GPL-3.0",
+   "desc_en": "[WIP]en: web design tool || mobile page builder/editor || mini webflow for mobile page. zh: 类似易企秀的H5制作、建站工具、可视化搭建系统.",
+   "topics": [
+    "ant-design",
+    "design-tool",
+    "editor",
+    "h5",
+    "mobile-page-maker",
+    "page-builder",
+    "page-editor",
+    "page-generator"
+   ],
+   "cat": "design",
+   "found": "2026-12-07",
+   "status": "pending"
   }
  ]
 }
