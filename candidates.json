@@ -945,6 +945,106 @@
    "found": "2026-12-08",
    "status": "approved",
    "reviewed": "2026-12-08"
+  },
+  {
+   "repo": "awarexone/Agentic-Bug-Hunter",
+   "name": "Agentic-Bug-Hunter",
+   "stars": 6239,
+   "license": "MIT",
+   "desc_en": "AI-powered bug bounty hunting toolkit that works with or without subscription.",
+   "topics": [
+    "agentic-ai",
+    "ai-security",
+    "appsec",
+    "bug-bounty",
+    "bugcrowd",
+    "claude-ai",
+    "claude-code",
+    "ethical-hacking"
+   ],
+   "cat": "sec",
+   "found": "2026-12-09",
+   "status": "pending"
+  },
+  {
+   "repo": "OWASP/Nettacker",
+   "name": "Nettacker",
+   "stars": 5792,
+   "license": "Apache-2.0",
+   "desc_en": "Automated Penetration Testing Framework - Open-Source Vulnerability Scanner - Vulnerability Management",
+   "topics": [
+    "automation",
+    "bruteforce",
+    "cve",
+    "hacking-tools",
+    "information-gathering",
+    "network-security",
+    "owasp",
+    "penetration-testing"
+   ],
+   "cat": "sec",
+   "found": "2026-12-09",
+   "status": "pending"
+  },
+  {
+   "repo": "zan8in/afrog",
+   "name": "afrog",
+   "stars": 4503,
+   "license": "MIT",
+   "desc_en": "A Security Tool for Bug Bounty, Pentest and Red Teaming.",
+   "topics": [
+    "afrog",
+    "bug-bounty",
+    "penetration-testing",
+    "pentest",
+    "poc",
+    "red-teaming",
+    "vulnerability-scanner",
+    "vulnerability-scanning-tools"
+   ],
+   "cat": "sec",
+   "found": "2026-12-09",
+   "status": "pending"
+  },
+  {
+   "repo": "evyatarmeged/Raccoon",
+   "name": "Raccoon",
+   "stars": 4085,
+   "license": "MIT",
+   "desc_en": "A high performance offensive security tool for reconnaissance and vulnerability scanning",
+   "topics": [
+    "enumeration",
+    "fuzzing",
+    "hacking",
+    "hacking-tool",
+    "information-gathering",
+    "offensive-security",
+    "osint",
+    "pentest-tool"
+   ],
+   "cat": "sec",
+   "found": "2026-12-09",
+   "status": "pending"
+  },
+  {
+   "repo": "e-m-b-a/emba",
+   "name": "emba",
+   "stars": 3801,
+   "license": "GPL-3.0",
+   "desc_en": "EMBA - The firmware security analyzer",
+   "topics": [
+    "artificial-intelligence",
+    "binary-analysis",
+    "embedded-linux",
+    "embedded-systems",
+    "firmware",
+    "firmware-analysis",
+    "firmware-tools",
+    "hacking"
+   ],
+   "cat": "sec",
+   "found": "2026-12-09",
+   "status": "pending"
   }
  ]
 }
