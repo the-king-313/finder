@@ -8,6 +8,11 @@
 <meta name="robots" content="index, follow">
 <title>Finder — لاقي أنسب أداة مفتوحة المصدر ومجانية بالعربي</title>
 <link rel="canonical" href="https://the-king-313.github.io/finder/">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0B0A08">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Finder">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_AR">
 <meta property="og:title" content="Finder — اكتب احتياجك وهنقولك أنسب أداة مفتوحة المصدر">
@@ -1149,5 +1154,6 @@ window.FinderRate={paint:paint};
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){paint();load()});else{paint();load()}
 })();
 </script>
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("service-worker.js").catch(function(){})})}</script>
 </body>
 </html>
