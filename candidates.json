@@ -964,7 +964,8 @@
    ],
    "cat": "sec",
    "found": "2026-12-09",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-10"
   },
   {
    "repo": "OWASP/Nettacker",
@@ -984,7 +985,8 @@
    ],
    "cat": "sec",
    "found": "2026-12-09",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-10"
   },
   {
    "repo": "zan8in/afrog",
@@ -1004,7 +1006,8 @@
    ],
    "cat": "sec",
    "found": "2026-12-09",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-10"
   },
   {
    "repo": "evyatarmeged/Raccoon",
@@ -1024,7 +1027,8 @@
    ],
    "cat": "sec",
    "found": "2026-12-09",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-10"
   },
   {
    "repo": "e-m-b-a/emba",
@@ -1044,7 +1048,8 @@
    ],
    "cat": "sec",
    "found": "2026-12-09",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2026-12-10"
   }
  ]
 }
