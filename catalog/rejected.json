@@ -1,162 +1,162 @@
 {
  "python/cpython": {
   "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "redis/redis": {
   "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "pocketbase/pocketbase": {
   "reason": "archived",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "metabase/metabase": {
   "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "nocodb/nocodb": {
   "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "FlowiseAI/Flowise": {
   "reason": "archived",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "crowdsec/crowdsec": {
   "reason": "api error 404",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "wazuh/wazuh": {
   "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "jeremylong/DependencyCheck": {
   "reason": "archived",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "Kiwix/kiwix-desktop": {
   "reason": "stars below 3000",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "calibre-ebook/calibre": {
   "reason": "api error 404",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "obsidianmd/obsidian-releases": {
   "reason": "licence not clearly open source: none",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "outline/outline": {
   "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "OpenStreetMap/openstreetmap-website": {
   "reason": "stars below 3000",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "vuejs/vue": {
   "reason": "no activity for 18 months",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "prestashop/PrestaShop": {
   "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "minetest/minetest": {
   "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "kodi/xbmc": {
   "reason": "api error 404",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "akaunting/akaunting": {
   "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "InvoiceShelf/InvoiceShelf": {
   "reason": "stars below 3000",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "vaultwarden/vaultwarden": {
   "reason": "api error 404",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "lazygit/lazygit": {
   "reason": "api error 404",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "httpie/cli": {
   "reason": "no activity for 18 months",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "sqlite/sqlite": {
   "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "elastic/elasticsearch": {
   "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "meilisearch/meilisearch": {
   "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "flutter/devtools": {
   "reason": "stars below 3000",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "Significant-Gravitas/AutoGPT": {
   "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "coqui-ai/TTS": {
   "reason": "no activity for 18 months",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "SigmaHQ/sigma": {
   "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "bitwarden/server": {
   "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "ClamAV/clamav": {
   "reason": "api error 404",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "TheHive-Project/TheHive": {
   "reason": "archived",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "soimort/translate-shell": {
   "reason": "no activity for 18 months",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "stenzek/duckstation": {
   "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "wulkano/Kap": {
   "reason": "no activity for 18 months",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "phw/peek": {
   "reason": "archived",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "filebrowser/filebrowser": {
   "reason": "archived",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "renpy/renpy": {
   "reason": "licence not clearly open source: none",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  },
  "teableio/teable": {
   "reason": "licence not clearly open source: NOASSERTION",
-  "day": "2026-12-10"
+  "day": "2026-12-11"
  }
 }
