@@ -1,1 +1,4 @@
-["CloakHQ/CloakBrowser"]
+[
+ "CloakHQ/CloakBrowser",
+ "phacility/phabricator"
+]
