@@ -1071,6 +1071,26 @@
    "found": "2026-12-10",
    "status": "approved",
    "reviewed": "2026-12-11"
+  },
+  {
+   "repo": "alchaincyf/huashu-motion",
+   "name": "huashu-motion",
+   "stars": 3649,
+   "license": "MIT",
+   "desc_en": "让你的agent一键直出商业级产品宣传片：会作曲，能指着画面改。Commercial-grade launch films by your coding agent — point at the frame to change it.",
+   "topics": [
+    "agent-skills",
+    "animation",
+    "claude-code",
+    "claude-code-skills",
+    "claude-skills",
+    "codex",
+    "explainer-video",
+    "gsap"
+   ],
+   "cat": "motion",
+   "found": "2026-12-13",
+   "status": "pending"
   }
  ]
 }
