@@ -1092,6 +1092,25 @@
    "found": "2026-12-13",
    "status": "approved",
    "reviewed": "2026-12-14"
+  },
+  {
+   "repo": "helloianneo/ian-xiaohei-illustrations",
+   "name": "ian-xiaohei-illustrations",
+   "stars": 13560,
+   "license": "MIT",
+   "desc_en": "中文小黑怪诞正文配图生成 Skill | 16:9 白底手绘 | 少量红橙蓝批注 | Codex Skill",
+   "topics": [
+    "ai-agent",
+    "chinese",
+    "codex-skill",
+    "handdrawn",
+    "illustration",
+    "image-generation",
+    "xiaohei"
+   ],
+   "cat": "ai",
+   "found": "2026-12-16",
+   "status": "pending"
   }
  ]
 }
