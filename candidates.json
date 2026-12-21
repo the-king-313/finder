@@ -1133,6 +1133,46 @@
    "found": "2026-12-19",
    "status": "approved",
    "reviewed": "2026-12-19"
+  },
+  {
+   "repo": "doorlessai/explainer-video",
+   "name": "explainer-video",
+   "stars": 4634,
+   "license": "MIT",
+   "desc_en": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+   "topics": [
+    "agent-skills",
+    "claude-code",
+    "claude-skills",
+    "code-animation",
+    "codex",
+    "codex-skill",
+    "cursor",
+    "data-visualization"
+   ],
+   "cat": "motion",
+   "found": "2026-12-21",
+   "status": "pending"
+  },
+  {
+   "repo": "open-web-security/open-suite",
+   "name": "open-suite",
+   "stars": 3266,
+   "license": "AGPL-3.0",
+   "desc_en": "Free and open-source web security testing suite: intercepting proxy, Repeater, Intruder, Collaborator and a built-in ZAP scanner. Linux, macOS and Windows. AGPL-3.0.",
+   "topics": [
+    "application-security",
+    "appsec",
+    "bug-bounty",
+    "burp-alternative",
+    "dast",
+    "http-proxy",
+    "infosec",
+    "intercepting-proxy"
+   ],
+   "cat": "sec",
+   "found": "2026-12-21",
+   "status": "pending"
   }
  ]
 }
