@@ -1,0 +1,33 @@
+{
+ "new_categories": [],
+ "tools": [
+  {
+   "name": "explainer-video",
+   "repo": "doorlessai/explainer-video",
+   "cat": "motion",
+   "desc": "مهارة لوكلاء البرمجة بتعمل فيديوهات شرح بأسلوب قنوات يوتيوب المشهورة زي Vox وKurzgesagt و3Blue1Brown بكود Three.js وCanvas، من غير أي تكلفة توليد فيديو بالذكاء الاصطناعي.",
+   "kw": [
+    "فيديو",
+    "انيميشن",
+    "موشن",
+    "شرح",
+    "threejs",
+    "مهارة"
+   ]
+  },
+  {
+   "name": "open-suite",
+   "repo": "open-web-security/open-suite",
+   "cat": "sec",
+   "desc": "سويت مفتوحة المصدر لاختبار أمان المواقع: بروكسي بيعترض الطلبات، وأدوات زي Repeater وIntruder وCollaborator، وسكانر ZAP جوه البرنامج، وشغالة على لينكس وماك وويندوز.",
+   "kw": [
+    "امان",
+    "اختبار اختراق",
+    "بروكسي",
+    "zap",
+    "bug bounty",
+    "ثغرات"
+   ]
+  }
+ ]
+}
