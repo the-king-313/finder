@@ -1196,6 +1196,22 @@
    "found": "2026-12-23",
    "status": "approved",
    "reviewed": "2026-12-24"
+  },
+  {
+   "repo": "OpenTalker/video-retalking",
+   "name": "video-retalking",
+   "stars": 7306,
+   "license": "Apache-2.0",
+   "desc_en": "[SIGGRAPH Asia 2022] VideoReTalking: Audio-based Lip Synchronization for Talking Head Video Editing In the Wild",
+   "topics": [
+    "lip-synchronization",
+    "siggraph-asia-2022",
+    "talking-head-videos",
+    "video-editing"
+   ],
+   "cat": "motion",
+   "found": "2026-12-24",
+   "status": "pending"
   }
  ]
 }
