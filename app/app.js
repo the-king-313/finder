@@ -9,57 +9,78 @@ function norm(s){return (s||'').toLowerCase().replace(/[\u064B-\u0652\u0640]/g,'
 function strip(w){return w.replace(/^(وال|بال|لل|ال|و)(?=.{3,})/,'')}
 function toks(s){return norm(s).split(/[^a-z0-9\u0621-\u064A.#+<?$_-]+/).filter(Boolean)}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-var DF={};
-function prep(){DF={};DB.tools.forEach(function(t){t._k=t.kw.map(norm);t._n=norm(t.name);t._d=toks(t.desc).map(strip).filter(function(w){return w.length>3});var seen={};t._k.forEach(function(k){k=strip(k);if(!seen[k]){seen[k]=1;DF[k]=(DF[k]||0)+1}})})}
-var STOPQ={};'عايز عايزه اعمل اعمله ازاي اقدر محتاج احتاج اي ايه في من علي على عن بدل زي لي ده دي دا بتاع بتاعي ان اللي الي مع او كده بسهوله بسرعه ملفات ملف لو بتاعتي عندي انا ممكن يعني حاجه حاجات'.split(' ').forEach(function(w){STOPQ[w]=1});
+function stem(w){
+  if(!w||w.length<4)return w;
+  if(/(ss|sh|ch|x|z)es$/.test(w))return w.slice(0,-2);
+  if(/ies$/.test(w)&&w.length>4)return w.slice(0,-3)+'y';
+  if(/s$/.test(w)&&!/ss$/.test(w))return w.slice(0,-1);
+  if(/ions$/.test(w)&&w.length>5)return w.slice(0,-4);
+  if(/ion$/.test(w)&&w.length>5)return w.slice(0,-3);
+  if(/ing$/.test(w)&&w.length>6)return w.slice(0,-3);
+  if(/ed$/.test(w)&&w.length>5)return w.slice(0,-2);
+  if(/er$/.test(w)&&w.length>5)return w.slice(0,-2);
+  return w;
+}
+var DF={},DF2={};
+var CATEN={motion:'video audio motion montage podcast',web:'website web site cms',apps:'app apps game games mobile android',design:'design image images photo picture ui ux',dev:'code programming developer database dev',ai:'ai automation artificial intelligence',sec:'security password privacy protect',docs:'document documents pdf notes office ocr',mcp:'mcp server',skills:'skill skills agent'};
+var ALIAS={'excalidraw/excalidraw':['design','ui','تصميم']};
+function prep(){DF={};DF2={};DB.tools.forEach(function(t){t._k=t.kw.map(norm);t._ks=t._k.map(function(k){return stem(strip(k))});t._n=norm(t.name);t._d=toks(t.desc).map(strip).filter(function(w){return w.length>3});t._ds=t._d.map(stem);t._cat={};String(CATEN[t.cat]||'').split(' ').filter(Boolean).forEach(function(w){t._cat[stem(norm(w))]=1});var al=ALIAS[String(t.repo).toLowerCase()];if(al){al.forEach(function(w){t._k.push(norm(w));t._ks.push(stem(norm(w)))})}
+  var seen={},seen2={};t._k.forEach(function(k,i){k=strip(k);if(!seen[k]){seen[k]=1;DF[k]=(DF[k]||0)+1}var st=t._ks[i];if(st&&!seen2[st]){seen2[st]=1;DF2[st]=(DF2[st]||0)+1}})})}
+var STOPQ={};'عايز عايزه عاوز عاوزة اعمل اعمله ازاي اقدر محتاج احتاج محتاجه محتاجة اي ايه في من علي على عن بدل زي لي ده دي دا بتاع بتاعي ان اللي الي مع او كده بسهوله بسرعه ملفات ملف لو بتاعتي عندي انا ممكن يعني حاجه حاجات بدي بدها بحاجة ما غير تقل كمان قوي اوي شويه نفس حبتين tool tools اداه ادوات أداة أدوات برنامج programs software app apps'.split(' ').forEach(function(w){STOPQ[w]=1});
 var VERB={},NOUN={};
-[['اصغر صغر اضغط ضغط تصغير','compress ضغط تصغير'],['ادمج اجمع دمج','merge دمج'],['اقسم قسم فصل افصل تقسيم','split تقسيم'],['احول حول تحويل اغير','convert تحويل'],['اقرا اقراء قراءه افتح اشوف','reader viewer قراءه'],['استخرج اطلع استخراج','extract استخراج'],['اكبر كبر تكبير','upscale تكبير'],['اشيل ازل احذف ازاله','remove ازاله'],['اصور تصوير','screenshot record تصوير'],['سجل اسجل تسجيل','record تسجيل'],['فرغ افرغ تفريغ','transcribe تفريغ'],['ترجم اترجم ترجمه','translate ترجمه'],['احمي احميه حمايه','protect security حمايه'],['شفر اشفر تشفير','encrypt تشفير'],['راقب اراقب مراقبه','monitor مراقبه'],['ابني ابنيه بناء','build بناء'],['اعدل عدل تعديل','edit تعديل'],['ارسم رسم','draw رسم'],['انسخ نسخ','backup نسخ'],['حلل تحليل','analytics تحليل'],['ولد اولد توليد','generate توليد'],['احجب حجب','block حظر'],['اكتب','write editor كتابه'],['ادير','manage ادارة']].forEach(function(p){p[0].split(' ').forEach(function(a){VERB[a]=(VERB[a]||'')+' '+p[1]})});
-[['فوتوشوب','photo edit gimp صور تعديل'],['حاويات حاويه','docker container containers kubernetes'],['مونتاج','video editor editing مونتاج'],['طابعه طابعات','printer printing 3d slicer'],['تقارير تقرير','reports bi dashboard analytics'],['علاقات','crm customers'],['جماعي فريق','team chat collaboration'],['نزل انزل تنزيل تحميل حمل','download downloader تحميل'],['استبيان استبيانات','survey form forms'],['فورم نموذج','form forms survey'],['ايميل ايميلات بريد','email mail newsletter smtp'],['حجز مواعيد مواعيد','booking scheduling calendar appointments'],['بودكاست','podcast audio'],['كانبان مهام','kanban tasks project management todo'],['استضافه استضيف','hosting self-hosted deploy paas'],['العاب قديمه','emulator retro games'],['محاكي','emulator'],['مقالات','articles read-later bookmarks'],['بعدين','later read-later'],['محاسبه','accounting invoicing erp'],['اسعار','price tracker monitor'],['عرض تقديمي بوربوينت سلايدات','presentation slides slideshow'],['بوستر اعلان','poster design graphic'],['استوديو','studio'],['موسيقي اغاني','music audio player'],['خرايط','maps'],['كاميرات كاميرا','camera cctv surveillance'],['تكرار مكرر','duplicate duplicates dedupe'],['تنضيف نضف نضيف تنظيف','clean cleaner cleanup'],['ويندوز','windows'],['لينكس','linux'],['ماك','macos mac'],['ادمن','admin dashboard'],['تعلم اتعلم','learning course tutorial'],['متجر','shop store ecommerce'],['دفع','payments billing'],['اشعارات','notifications alerts push'],['بث','streaming broadcast live'],['لايف','live streaming'],['شاشه','screen recorder'],['تيرمنال','terminal shell cli'],['اوامر','commands cli'],['جيت','git version control'],['api','api rest'],['مزامنه زامن','sync synchronization'],['خصوصيه','privacy'],['اعلانات','ads adblock'],['ترجمه','translation translate'],['ocr','ocr text extraction'],['اندرويد','android'],['ايفون','ios iphone'],['جوجل فوتو','photos gallery backup صور'],['اكسل','excel spreadsheet csv data بيانات'],['ورد','word docx'],['هاكرز هاكر اختراق','security attack protect حمايه امان'],['سيرفر سيرفري','server سيرفر'],['فواتير فاتوره','invoices فواتير محاسبه'],['عملاء','crm customers عملاء'],['مبيعات','sales crm مبيعات'],['خريطه خرايط','maps خرائط'],['لعبه العاب','game games العاب'],['مجسم','3d ثلاثي مجسمات'],['طباعه','printing طباعه'],['بطاقات','flashcards بطاقات'],['مذاكره ذاكر','study مذاكره'],['كتب','books ebook كتب'],['شهاده','certificate ssl https شهاده'],['لوحه','dashboard لوحه'],['ثغرات ثغره','vulnerability scanner ثغرات فحص'],['سحابه','cloud storage سحابه'],['ملاحظات','notes ملاحظات'],['مدير','manager ادارة مدير'],['شات بوت','chatbot شات بوت'],['فيديوهات','video فيديو'],['صور صوري','image photo صور'],['كلمات سر','password كلمات سر']].forEach(function(p){p[0].split(' ').forEach(function(a){NOUN[a]=(NOUN[a]||'')+' '+p[1]})});
+[['اصغر صغر اضغط ضغط تصغير','compress ضغط تصغير'],['ادمج اجمع دمج','merge دمج'],['اقسم قسم فصل افصل تقسيم','split تقسيم'],['احول حول تحويل اغير','convert تحويل'],['اقرا اقراء قراءه افتح يفتح تفتح بفتح اشوف','reader viewer pdf قراءه'],['استخرج اطلع استخراج','extract استخراج'],['اكبر كبر تكبير','upscale تكبير'],['اشيل ازل احذف ازاله','remove ازاله'],['اصور تصوير','screenshot record تصوير'],['سجل اسجل تسجيل','record تسجيل'],['فرغ افرغ تفريغ','transcribe تفريغ'],['ترجم اترجم ترجمه','translate ترجمه'],['احمي احميه حمايه','protect security حمايه'],['شفر اشفر تشفير','encrypt تشفير'],['راقب اراقب مراقبه','monitor مراقبه'],['ابني ابنيه بناء','build بناء'],['اعدل عدل تعديل','edit تعديل'],['ارسم رسم','draw رسم'],['انسخ نسخ','backup نسخ'],['حلل تحليل','analytics تحليل'],['ولد اولد توليد','generate توليد'],['احجب حجب','block حظر'],['اكتب','write editor كتابه'],['ادير','manage ادارة'],['قص اقص تقص قطع تقطيع','cut trim']].forEach(function(p){p[0].split(' ').forEach(function(a){VERB[a]=(VERB[a]||'')+' '+p[1]})});
+[['فوتوشوب','photo edit gimp صور تعديل'],['حاويات حاويه','docker container containers kubernetes'],['مونتاج','video editor editing مونتاج'],['طابعه طابعات','printer printing 3d slicer'],['تقارير تقرير','reports bi dashboard analytics'],['علاقات','crm customers'],['جماعي فريق','team chat collaboration'],['نزل انزل تنزيل تحميل حمل','download downloader تحميل'],['استبيان استبيانات','survey form forms'],['فورم نموذج','form forms survey'],['ايميل ايميلات بريد','email mail newsletter smtp'],['حجز مواعيد مواعيد','booking scheduling calendar appointments'],['بودكاست','podcast audio'],['كانبان مهام','kanban tasks project management todo'],['استضافه استضيف','hosting self-hosted deploy paas'],['العاب قديمه','emulator retro games'],['محاكي','emulator'],['مقالات','articles read-later bookmarks'],['بعدين','later read-later'],['محاسبه','accounting invoicing erp'],['اسعار','price tracker monitor'],['عرض تقديمي بوربوينت سلايدات بريزنتيشن برزنتيشن بريزينتيشن','presentation slides slideshow'],['بوستر اعلان','poster design graphic'],['استوديو','studio'],['موسيقي اغاني','music audio player'],['خرايط','maps'],['كاميرات كاميرا','camera cctv surveillance'],['تكرار مكرر','duplicate duplicates dedupe'],['تنضيف نضف نضيف تنظيف','clean cleaner cleanup'],['ويندوز','windows'],['لينكس','linux'],['ماك','macos mac'],['ادمن','admin dashboard'],['تعلم اتعلم','learning course tutorial'],['متجر','shop store ecommerce'],['دفع','payments billing'],['اشعارات','notifications alerts push'],['بث','streaming broadcast live'],['لايف','live streaming'],['شاشه','screen recorder'],['تيرمنال','terminal shell cli'],['اوامر','commands cli'],['جيت','git version control'],['api','api rest'],['مزامنه زامن','sync synchronization'],['خصوصيه','privacy'],['اعلانات','ads adblock'],['ترجمه','translation translate'],['ocr','ocr text extraction'],['اندرويد','android'],['ايفون','ios iphone'],['جوجل فوتو','photos gallery backup صور'],['اكسل','excel spreadsheet csv data بيانات'],['ورد','word docx'],['هاكرز هاكر اختراق','security attack protect حمايه امان'],['سيرفر سيرفري','server سيرفر'],['فواتير فاتوره','invoices فواتير محاسبه'],['عملاء','crm customers عملاء'],['مبيعات','sales crm مبيعات'],['خريطه خرايط','maps خرائط'],['لعبه العاب','game games العاب'],['مجسم','3d ثلاثي مجسمات'],['طباعه','printing طباعه'],['بطاقات','flashcards بطاقات'],['مذاكره ذاكر','study مذاكره'],['كتب','books ebook كتب'],['شهاده','certificate ssl https شهاده'],['لوحه','dashboard لوحه'],['ثغرات ثغره','vulnerability scanner ثغرات فحص'],['سحابه','cloud storage سحابه'],['ملاحظات','notes ملاحظات'],['مدير','manager ادارة مدير'],['شات بوت','chatbot شات بوت'],['فيديوهات','video فيديو'],['صور صوري','image photo صور'],['كلمات سر','password كلمات سر'],['باسورد باسوورد','password'],['سي في سيره','resume cv'],['تصميم تصميمات','design ui ux'],['تحويل صيغه','convert converter'],['ضغط','compress zip'],['محرر','editor ide'],['يكتب يكتبلي اكتب اكتبلي كتب كتابه','write editor code'],['مكتوب لمكتوب نص','transcribe transcription speech subtitle']].forEach(function(p){p[0].split(' ').forEach(function(a){NOUN[a]=(NOUN[a]||'')+' '+p[1]})});
 var GENN={};[['فيديو','video'],['صوت','audio'],['صور','image photo'],['صوره','image photo'],['تصميم','design'],['برمجه','programming developer code'],['مبرمج مبرمجين','developer programming'],['ذكاء اصطناعي','ai'],['امان','security'],['مستندات مستند','document'],['موقع مواقع','website web'],['تطبيق تطبيقات','app'],['قاعده قواعد','database sql'],['بيانات','data database'],['شبكه','network'],['موبايل','mobile android ios'],['اندرويد','android'],['ايفون','ios iphone'],['بوت','bot'],['كود اكواد','code'],['ملاحظه','notes'],['شرح','docs']].forEach(function(p){p[0].split(' ').forEach(function(a){GENN[a]=(GENN[a]||'')+' '+p[1]})});
-var WEAK={};'حجم بيانات تطبيق موقع ويب برنامج اداه ادوات سريع مجاني مجانيه'.split(' ').forEach(function(w){WEAK[w]=1});
+var WEAK={};'حجم بيانات تطبيق موقع ويب برنامج اداه ادوات سريع مجاني مجانيه tool tools app apps software program programs free best online site website service services utility utilities thing things stuff'.split(' ').forEach(function(w){WEAK[w]=1});
 function qtokens(raw,norm,strip,toks){
   var base=toks(raw).filter(function(w){return !STOPQ[w]}),out={},list=[];
   function add(w,wt){w=strip(w);if(!w||STOPQ[w])return;if(out[w]===undefined){out[w]=list.length;list.push([w,wt])}else if(list[out[w]][1]<wt)list[out[w]][1]=wt}
+  function look(w,map,wt){var v=map[w];if(v)v.split(' ').filter(Boolean).forEach(function(x){add(norm(x),wt)})}
   base.forEach(function(w){
     add(w,WEAK[strip(w)]?0.35:1);
     var forms=[];
     if(w.length>=5){if(/[يه]$/.test(w))forms.push(w.slice(0,-1));if(/^[لبكف]/.test(w))forms.push(w.slice(1))}
     if(w.length>=6&&/^[لبكف]/.test(w)&&/[يه]$/.test(w))forms.push(w.slice(1,-1));
-    forms.forEach(function(f){add(f,0.85)});
-    [w].concat(forms).forEach(function(f){
-      var v=VERB[f];if(v)v.split(' ').filter(Boolean).forEach(function(x){add(norm(x),0.4)});
-      var n=NOUN[f];if(n)n.split(' ').filter(Boolean).forEach(function(x){add(norm(x),0.9)});
-      var g=GENN[f];if(g)g.split(' ').filter(Boolean).forEach(function(x){add(norm(x),0.45)});
-    });
+    if(w.length>=5&&/^[بيتنه]/.test(w))forms.push(w.slice(1));
+    if(w.length>=6&&/^بت/.test(w))forms.push(w.slice(2));
+    if(w.length>=6&&/^بي/.test(w))forms.push(w.slice(2));
+    forms.forEach(function(f){if(DF[f]!==undefined)add(f,0.85)});
+    [w].concat(forms).forEach(function(f){look(f,VERB,0.6);look(f,NOUN,1);look(f,GENN,0.45)});
   });
   return list;
 }
-function wt(k){var n=DB.tools.length,df=DF[strip(k)]||1,w=0.5+1.5*Math.log(n/df)/Math.log(n);return /^[<$]|[:()]/.test(k)?w*2:w}
+function wt(tok){var n=DB.tools.length,st=stem(strip(tok)),df=DF2[st]||DF[strip(tok)]||1,dfx=Math.max(1,Math.min(df,n-1)),w=0.5+1.5*Math.log(n/dfx)/Math.log(n);return /^[<$]|[:()]/.test(tok)?w*2:w}
 function fmt(n){if(!n)return '';return '⭐ '+(n>=10000?Math.round(n/1000)+'k':n>=1000?(Math.round(n/100)/10)+'k':n)}
 var SORT='rel';
 function score(raw){
   var q=norm(raw),L=qtokens(raw,norm,strip,toks),out=[];
+  var qw=q.split(/[^a-z0-9\u0621-\u064A.#+]+/).filter(Boolean);
   DB.tools.forEach(function(t){
     var s=0,why=[];
-    if(q.indexOf(t._n)>-1&&t._n.length>2){s+=6;why.push(t.name)}
+    if(t._n.length>2){
+      if(qw.indexOf(t._n)>-1){s+=4*wt(t._n);why.push(t.name)}
+      else if(t._n.length>6&&q.indexOf(t._n)>-1){s+=0.8;why.push(t.name)}
+    }
     var tb=L.map(function(){return 0}),tw=L.map(function(){return -1});
     t._k.forEach(function(k,i){
-      var kk=strip(k),w=wt(k);
-      L.forEach(function(p,j){var x=p[0],m=p[1],sc=0;
-        if(x===kk||x===k)sc=3;
-        else if(k.length>=4&&x.length>=4&&q.indexOf(k)>-1&&m===1)sc=k.indexOf(' ')>0?2.55*k.split(' ').length:2.5;
-        else if(kk.length>=4&&x.length>=4&&(x.indexOf(kk)===0||kk.indexOf(x)===0))sc=1.5;
+      var kk=strip(k),ks=t._ks[i];
+      L.forEach(function(p,j){
+        var x=p[0],m=p[1],w=wt(x),sc=0;
+        if(x===kk||x===k||ks===stem(x))sc=3;
+        else if(kk.indexOf(' ')>0&&q.indexOf(kk)>-1)sc=2.6*kk.split(' ').length;
+        else if(kk.length>=4&&x.length>=4&&(x.indexOf(kk)===0||kk.indexOf(x)===0))sc=1.6;
         sc*=m*w;if(sc>tb[j]){tb[j]=sc;tw[j]=i}});
     });
-    tb.forEach(function(v,j){if(v>0){s+=v;var kw=t.kw[tw[j]];if(why.indexOf(kw)<0)why.push(kw)}});
-    L.forEach(function(p){if(p[0].length>3&&t._d.indexOf(p[0])>-1)s+=.6*p[1]});
-    if(s>0){if(t.stars)s+=Math.min(1.8,0.45*Math.log10(Math.max(1,t.stars/1000)));if(!t.auto)s+=1.0;out.push({t:t,s:s,why:why})}
+    var used={};
+    tb.forEach(function(v,j){if(v>0&&tw[j]>=0&&!used[tw[j]]){used[tw[j]]=1;s+=v;var kw=t.kw[tw[j]];if(why.indexOf(kw)<0)why.push(kw)}});
+    L.forEach(function(p){var x=p[0];if(x.length>3&&(t._d.indexOf(x)>-1||t._ds.indexOf(stem(x))>-1))s+=.25*p[1]});
+    L.forEach(function(p){if(p[1]>=0.9&&p[0].length>3&&t._cat[stem(p[0])])s+=0.8});
+    if(s>0){if(t.stars)s+=Math.min(1.2,0.5*Math.log10(Math.max(1,t.stars/1000)));if(!t.auto)s+=0.6;out.push({t:t,s:s,why:why})}
   });
   out.sort(function(a,b){return b.s-a.s});
   return out;
 }
 
-/* ================= الواجهة ================= */
 var DATA_URL = '../tools.json';
 var SITE = '../';
 var loaded = false, failed = false, lastQuery = '';
