@@ -56,7 +56,7 @@ page = """<!doctype html>
 <title>كل الأدوات المفتوحة المصدر والمجانية (%d أداة) | Finder</title>
 <link rel="canonical" href="%scatalog.html">
 <meta name="description" content="قائمة كاملة بـ %d أداة مفتوحة المصدر ومجانية مقسمة حسب القسم، بوصف بالعربي وكلمات مفتاحية بالعربي والإنجليزي.">
-<style>body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;margin:0 auto;padding:16px;max-width:820px;line-height:1.7;background:#0f1115;color:#e8e8ea}a{color:#d9b25f}h1{font-size:1.5rem}h2{font-size:1.2rem;margin-top:2rem;border-bottom:1px solid #333}ul{padding-inline-start:1.2rem}li{margin:.35rem 0}small{color:#9a9aa3}.st{font-size:12px;color:#E9B949;margin-inline-start:6px;font-weight:700;white-space:nowrap}</style>
+<style>body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;margin:0 auto;padding:16px;max-width:820px;line-height:1.7;background:#0f1115;color:#e8e8ea}a{color:#d9b25f}h1{font-size:1.5rem}h2{font-size:1.2rem;margin-top:2rem;border-bottom:1px solid #333}ul{padding-inline-start:1.2rem}li{margin:.35rem 0;overflow-wrap:anywhere;word-break:break-word}small{color:#9a9aa3}.st{font-size:12px;color:#E9B949;margin-inline-start:6px;font-weight:700;white-space:nowrap}</style>
 </head>
 <body>
 <p><a href="./">← Finder: دوّر على أنسب أداة</a></p>
