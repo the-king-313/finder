@@ -10292,11 +10292,11 @@
     "مونتاج",
     "تقصير"
    ],
-   "stars": 47638,
+   "stars": 47774,
    "lic": "GPL-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27",
+   "stars_at": "2026-12-30",
    "ar": true
   },
   {
@@ -10318,11 +10318,11 @@
     "موبايل",
     "فيديو"
    ],
-   "stars": 41649,
+   "stars": 41711,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27",
+   "stars_at": "2026-12-30",
    "ar": true
   },
   {
@@ -10344,11 +10344,11 @@
     "library",
     "written"
    ],
-   "stars": 31921,
+   "stars": 31925,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "jitsi-meet",
@@ -10371,11 +10371,11 @@
     "meeting",
     "zoom"
    ],
-   "stars": 30513,
+   "stars": 30525,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27",
+   "stars_at": "2026-12-30",
    "ar": true
   },
   {
@@ -10404,11 +10404,11 @@
     "server",
     "supporting"
    ],
-   "stars": 29543,
+   "stars": 29548,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "invidious",
@@ -10427,11 +10427,11 @@
     "alternative",
     "front"
    ],
-   "stars": 26464,
+   "stars": 26481,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "FreeTube",
@@ -10447,11 +10447,11 @@
     "youtube",
     "خصوصية"
    ],
-   "stars": 22805,
+   "stars": 22830,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "livekit",
@@ -10474,11 +10474,11 @@
     "connecting",
     "humans"
    ],
-   "stars": 22887,
+   "stars": 22930,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "GSYVideoPlayer",
@@ -10504,11 +10504,11 @@
     "page",
     "size"
    ],
-   "stars": 21524,
+   "stars": 21529,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "vhs",
@@ -10530,11 +10530,11 @@
     "home",
     "recorder"
    ],
-   "stars": 21675,
+   "stars": 21709,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "filmcraft",
@@ -10556,11 +10556,11 @@
     "scratch",
     "pure"
    ],
-   "stars": 20385,
+   "stars": 20527,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ffmpeg.wasm",
@@ -10580,11 +10580,11 @@
     "powered",
     "webassembly"
    ],
-   "stars": 18123,
+   "stars": 18133,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "webrtc",
@@ -10604,11 +10604,11 @@
     "pure",
     "implementation"
    ],
-   "stars": 17001,
+   "stars": 17005,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "DPlayer",
@@ -10628,11 +10628,11 @@
     "lovely",
     "html"
    ],
-   "stars": 16581,
+   "stars": 16584,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "PeerTube",
@@ -10652,11 +10652,11 @@
     "directly",
     "browser"
    ],
-   "stars": 15482,
+   "stars": 15490,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "agents",
@@ -10674,11 +10674,11 @@
     "building",
     "realtime"
    ],
-   "stars": 16065,
+   "stars": 16122,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "moviepy",
@@ -10696,11 +10696,11 @@
     "video-processing",
     "editing"
    ],
-   "stars": 15443,
+   "stars": 15459,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "filament",
@@ -10726,11 +10726,11 @@
     "business",
     "software"
    ],
-   "stars": 32790,
+   "stars": 32814,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "wagtail",
@@ -10754,11 +10754,11 @@
     "user",
     "experience"
    ],
-   "stars": 20983,
+   "stars": 21009,
    "lic": "BSD-3-Clause",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "decap-cms",
@@ -10787,11 +10787,11 @@
     "formerly",
     "netlify"
    ],
-   "stars": 19517,
+   "stars": 19519,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "emdash",
@@ -10812,11 +10812,11 @@
     "successor",
     "wordpress"
    ],
-   "stars": 15007,
+   "stars": 15040,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "frappe",
@@ -10846,11 +10846,11 @@
     "applications",
     "python"
    ],
-   "stars": 11307,
+   "stars": 11327,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "keystone",
@@ -10874,11 +10874,11 @@
     "headless",
     "node"
    ],
-   "stars": 10012,
+   "stars": 10013,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Instatic",
@@ -10906,11 +10906,11 @@
     "hosted",
     "visual"
    ],
-   "stars": 9237,
+   "stars": 9238,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "builder",
@@ -10945,7 +10945,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27",
+   "stars_at": "2026-12-30",
    "ar": true
   },
   {
@@ -10971,11 +10971,11 @@
     "application",
     "framework"
    ],
-   "stars": 8250,
+   "stars": 8254,
    "lic": "BSD-3-Clause",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Publii",
@@ -11008,11 +11008,11 @@
     "privacy",
     "focused"
    ],
-   "stars": 7449,
+   "stars": 7454,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "plasmic",
@@ -11042,11 +11042,11 @@
     "content",
     "integrate"
    ],
-   "stars": 7213,
+   "stars": 7214,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "sanity",
@@ -11074,11 +11074,11 @@
     "powered",
     "structured"
    ],
-   "stars": 6438,
+   "stars": 6439,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ponzu",
@@ -11112,11 +11112,11 @@
     "encrypt",
     "http"
    ],
-   "stars": 5754,
+   "stars": 5753,
    "lic": "BSD-3-Clause",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "qor",
@@ -11147,7 +11147,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Umbraco-CMS",
@@ -11173,11 +11173,11 @@
     "delightful",
     "digital"
    ],
-   "stars": 5318,
+   "stars": 5319,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "mediacms",
@@ -11204,11 +11204,11 @@
     "featured",
     "video"
    ],
-   "stars": 5220,
+   "stars": 5223,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "joomla-cms",
@@ -11234,11 +11234,11 @@
     "management",
     "system"
    ],
-   "stars": 5182,
+   "stars": 5183,
    "lic": "GPL-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "pagescms",
@@ -11271,11 +11271,11 @@
     "migration",
     "integration"
    ],
-   "stars": 4411,
+   "stars": 4422,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "GEOFlow",
@@ -42512,11 +42512,11 @@
     "اكواد",
     "data"
    ],
-   "stars": 25212,
+   "stars": 25242,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "rxdb",
@@ -42543,11 +42543,11 @@
     "replicates",
     "existing"
    ],
-   "stars": 23470,
+   "stars": 23474,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "neon",
@@ -42569,11 +42569,11 @@
     "offer",
     "autoscaling"
    ],
-   "stars": 23571,
+   "stars": 23590,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "chartdb",
@@ -42601,11 +42601,11 @@
     "single",
     "query"
    ],
-   "stars": 23260,
+   "stars": 23268,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "xerj",
@@ -42638,11 +42638,11 @@
     "binary",
     "indexes"
    ],
-   "stars": 28022,
+   "stars": 28080,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "lowdb",
@@ -42662,11 +42662,11 @@
     "قاعدة",
     "بيانات"
    ],
-   "stars": 22572,
+   "stars": 22570,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "dgraph",
@@ -42688,11 +42688,11 @@
     "time",
     "cases"
    ],
-   "stars": 21871,
+   "stars": 21868,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "sonic",
@@ -42718,11 +42718,11 @@
     "elasticsearch",
     "runs"
    ],
-   "stars": 21415,
+   "stars": 21424,
    "lic": "MPL-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "shardingsphere",
@@ -42750,11 +42750,11 @@
     "security",
     "across"
    ],
-   "stars": 20855,
+   "stars": 20858,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "DB-GPT",
@@ -42781,11 +42781,11 @@
     "controlled",
     "data"
    ],
-   "stars": 20457,
+   "stars": 20466,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "VictoriaMetrics",
@@ -42813,11 +42813,11 @@
     "time",
     "series"
    ],
-   "stars": 18433,
+   "stars": 18448,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "rqlite",
@@ -42844,11 +42844,11 @@
     "keep",
     "data"
    ],
-   "stars": 18037,
+   "stars": 18045,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "pouchdb",
@@ -42866,11 +42866,11 @@
     "pocket",
     "sized"
    ],
-   "stars": 17630,
+   "stars": 17632,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "questdb",
@@ -42894,11 +42894,11 @@
     "time",
     "series"
    ],
-   "stars": 17620,
+   "stars": 17624,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "neo4j",
@@ -42918,11 +42918,11 @@
     "graphs",
     "everyone"
    ],
-   "stars": 17638,
+   "stars": 17636,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "libsql",
@@ -42942,11 +42942,11 @@
     "both",
     "contributions"
    ],
-   "stars": 17513,
+   "stars": 17522,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "mcp-toolbox",
@@ -42972,11 +42972,11 @@
     "databases",
     "server"
    ],
-   "stars": 17369,
+   "stars": 17382,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "realm-swift",
@@ -43001,11 +43001,11 @@
     "data",
     "sqlite"
    ],
-   "stars": 16610,
+   "stars": 16607,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "pglite",
@@ -43025,11 +43025,11 @@
     "reactive",
     "bindings"
    ],
-   "stars": 16486,
+   "stars": 16496,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "doris",
@@ -43055,11 +43055,11 @@
     "hybrid",
     "search"
    ],
-   "stars": 16360,
+   "stars": 16378,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "badger",
@@ -43079,11 +43079,11 @@
     "بيانات",
     "value"
    ],
-   "stars": 15907,
+   "stars": 15909,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "efcore",
@@ -43110,11 +43110,11 @@
     "queries",
     "change"
    ],
-   "stars": 14828,
+   "stars": 14833,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Dexie.js",
@@ -43134,11 +43134,11 @@
     "minimalistic",
     "wrapper"
    ],
-   "stars": 14728,
+   "stars": 14729,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "kysely",
@@ -43163,11 +43163,11 @@
     "query",
     "builder"
    ],
-   "stars": 14453,
+   "stars": 14457,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "gel",
@@ -43193,11 +43193,11 @@
     "auth",
     "solutions"
    ],
-   "stars": 14188,
+   "stars": 14183,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "pgcli",
@@ -43217,11 +43217,11 @@
     "syntax",
     "highlighting"
    ],
-   "stars": 13458,
+   "stars": 13461,
    "lic": "BSD-3-Clause",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "debezium",
@@ -43248,11 +43248,11 @@
     "issues",
     "https"
    ],
-   "stars": 13454,
+   "stars": 13461,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "citus",
@@ -43273,11 +43273,11 @@
     "distributed",
     "extension"
    ],
-   "stars": 12900,
+   "stars": 12906,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "zookeeper",
@@ -43297,11 +43297,11 @@
     "قاعدة",
     "بيانات"
    ],
-   "stars": 12856,
+   "stars": 12859,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "encore",
@@ -43326,11 +43326,11 @@
     "orchestration",
     "local"
    ],
-   "stars": 12879,
+   "stars": 12892,
    "lic": "MPL-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "manticoresearch",
@@ -43357,11 +43357,11 @@
     "hybrid",
     "real"
    ],
-   "stars": 12139,
+   "stars": 12141,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "mycli",
@@ -43392,7 +43392,7 @@
    "lic": "BSD-3-Clause",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "WatermelonDB",
@@ -43416,11 +43416,11 @@
     "native",
     "apps"
    ],
-   "stars": 11803,
+   "stars": 11805,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "realm-java",
@@ -43447,7 +43447,7 @@
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "FerretDB",
@@ -43473,7 +43473,7 @@
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "dtm",
@@ -43503,7 +43503,7 @@
    "lic": "BSD-3-Clause",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "q",
@@ -43532,11 +43532,11 @@
     "sqlite",
     "databases"
    ],
-   "stars": 10364,
+   "stars": 10365,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "flyway",
@@ -43561,11 +43561,11 @@
     "migrations",
     "made"
    ],
-   "stars": 10265,
+   "stars": 10266,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "usql",
@@ -43590,11 +43590,11 @@
     "interface",
     "databases"
    ],
-   "stars": 10215,
+   "stars": 10221,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "node-mongodb-native",
@@ -43614,11 +43614,11 @@
     "node",
     "driver"
    ],
-   "stars": 10180,
+   "stars": 10179,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "cassandra",
@@ -43639,11 +43639,11 @@
     "fault",
     "tolerance"
    ],
-   "stars": 10208,
+   "stars": 10210,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "sea-orm",
@@ -43664,11 +43664,11 @@
     "بيانات",
     "relational"
    ],
-   "stars": 10052,
+   "stars": 10061,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "tile38",
@@ -43694,7 +43694,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "dbal",
@@ -43717,11 +43717,11 @@
     "abstraction",
     "layer"
    ],
-   "stars": 9701,
+   "stars": 9702,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "FinanceDatabase",
@@ -43745,11 +43745,11 @@
     "funds",
     "indices"
    ],
-   "stars": 9783,
+   "stars": 9793,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "cloudnative-pg",
@@ -43778,11 +43778,11 @@
     "operator",
     "postgresql"
    ],
-   "stars": 9780,
+   "stars": 9784,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "databend",
@@ -43810,11 +43810,11 @@
     "python",
     "sandbox"
    ],
-   "stars": 9543,
+   "stars": 9546,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "LiteDB",
@@ -43835,11 +43835,11 @@
     "data",
     "file"
    ],
-   "stars": 9499,
+   "stars": 9500,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "risingwave",
@@ -43867,11 +43867,11 @@
     "transform",
     "serve"
    ],
-   "stars": 9480,
+   "stars": 9484,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "nhost",
@@ -43898,11 +43898,11 @@
     "فيو",
     "alternative"
    ],
-   "stars": 9419,
+   "stars": 9422,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "mikro-orm",
@@ -43930,11 +43930,11 @@
     "identity",
     "patterns"
    ],
-   "stars": 9299,
+   "stars": 9300,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "sled",
@@ -43958,11 +43958,11 @@
     "embedded",
     "databases"
    ],
-   "stars": 9209,
+   "stars": 9210,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Yearning",
@@ -43992,11 +43992,11 @@
     "platform",
     "postgresql"
    ],
-   "stars": 8998,
+   "stars": 8999,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "orbitdb",
@@ -44018,11 +44018,11 @@
     "peer",
     "databases"
    ],
-   "stars": 8830,
+   "stars": 8831,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "postgres",
@@ -44044,11 +44044,11 @@
     "full",
     "featured"
    ],
-   "stars": 8784,
+   "stars": 8785,
    "lic": "Unlicense",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "GRDB.swift",
@@ -44073,11 +44073,11 @@
     "application",
     "development"
    ],
-   "stars": 8796,
+   "stars": 8794,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "blog",
@@ -44104,11 +44104,11 @@
     "depth",
     "https"
    ],
-   "stars": 8628,
+   "stars": 8627,
    "lic": "GPL-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "mongo-go-driver",
@@ -44127,11 +44127,11 @@
     "بيانات",
     "official"
    ],
-   "stars": 8542,
+   "stars": 8541,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "react-native-mmkv",
@@ -44164,7 +44164,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "dejavu",
@@ -44196,7 +44196,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "shardingsphere-elasticjob",
@@ -44218,11 +44218,11 @@
     "distributed",
     "scheduled"
    ],
-   "stars": 8191,
+   "stars": 8193,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "tinydb",
@@ -44244,11 +44244,11 @@
     "optimized",
     "happiness"
    ],
-   "stars": 7595,
+   "stars": 7592,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "dbmate",
@@ -44274,11 +44274,11 @@
     "agnostic",
     "migration"
    ],
-   "stars": 7611,
+   "stars": 7615,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "better-sqlite3",
@@ -44302,7 +44302,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "toydb",
@@ -44323,11 +44323,11 @@
     "educational",
     "project"
    ],
-   "stars": 7317,
+   "stars": 7320,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "spicedb",
@@ -44356,11 +44356,11 @@
     "querying",
     "fine"
    ],
-   "stars": 7303,
+   "stars": 7307,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "couchdb",
@@ -44389,7 +44389,7 @@
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "firebase-ios-sdk",
@@ -44416,11 +44416,11 @@
     "apple",
     "development"
    ],
-   "stars": 7020,
+   "stars": 7025,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ibis",
@@ -44444,11 +44444,11 @@
     "dataframe",
     "library"
    ],
-   "stars": 6721,
+   "stars": 6725,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "zeppelin",
@@ -44475,11 +44475,11 @@
     "analytics",
     "collaborative"
    ],
-   "stars": 6676,
+   "stars": 6677,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "TablePro",
@@ -44504,11 +44504,11 @@
     "iphone",
     "ipad"
    ],
-   "stars": 6691,
+   "stars": 6703,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "harlequin",
@@ -44538,7 +44538,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "hibernate-orm",
@@ -44565,7 +44565,7 @@
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "helix-db",
@@ -44596,11 +44596,11 @@
     "full",
     "text"
    ],
-   "stars": 6411,
+   "stars": 6416,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "pgrust",
@@ -44620,11 +44620,11 @@
     "faster",
     "clickhouse"
    ],
-   "stars": 6960,
+   "stars": 6976,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "pinot",
@@ -44651,11 +44651,11 @@
     "latency",
     "vector"
    ],
-   "stars": 6189,
+   "stars": 6190,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "laravel-backup",
@@ -44678,11 +44678,11 @@
     "سيرفرات",
     "package"
    ],
-   "stars": 6035,
+   "stars": 6037,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "pg",
@@ -44709,7 +44709,7 @@
    "lic": "BSD-2-Clause",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "miragejs",
@@ -44738,7 +44738,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "superduper",
@@ -44770,7 +44770,7 @@
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "cloudbeaver",
@@ -44789,11 +44789,11 @@
     "بيانات",
     "manager"
    ],
-   "stars": 5282,
+   "stars": 5285,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "bustub",
@@ -44811,11 +44811,11 @@
     "system",
     "educational"
    ],
-   "stars": 5206,
+   "stars": 5218,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "bun",
@@ -44836,11 +44836,11 @@
     "بيانات",
     "first"
    ],
-   "stars": 5024,
+   "stars": 5026,
    "lic": "BSD-2-Clause",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "nautilus_trader",
@@ -44868,11 +44868,11 @@
     "deterministic",
     "event"
    ],
-   "stars": 32884,
+   "stars": 32983,
    "lic": "LGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "pytorch-lightning",
@@ -44902,11 +44902,11 @@
     "code",
     "changes"
    ],
-   "stars": 31565,
+   "stars": 31561,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Resume-Matcher",
@@ -44934,11 +44934,11 @@
     "locally",
     "llms"
    ],
-   "stars": 29736,
+   "stars": 29776,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "xgboost",
@@ -44961,11 +44961,11 @@
     "boosting",
     "library"
    ],
-   "stars": 29255,
+   "stars": 29259,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "mlflow",
@@ -44991,11 +44991,11 @@
     "enables",
     "teams"
    ],
-   "stars": 30576,
+   "stars": 30894,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "fastai",
@@ -45018,11 +45018,11 @@
     "learning",
     "library"
    ],
-   "stars": 28298,
+   "stars": 28304,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "shap",
@@ -45049,11 +45049,11 @@
     "learning",
     "model"
    ],
-   "stars": 25951,
+   "stars": 25965,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "handson-ml",
@@ -45083,7 +45083,7 @@
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "homemade-machine-learning",
@@ -45108,11 +45108,11 @@
     "algorithms",
     "interactive"
    ],
-   "stars": 24874,
+   "stars": 24875,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "deepface",
@@ -45140,11 +45140,11 @@
     "gender",
     "emotion"
    ],
-   "stars": 23833,
+   "stars": 23842,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "video2x",
@@ -45172,11 +45172,11 @@
     "interpolation",
     "framework"
    ],
-   "stars": 23309,
+   "stars": 23343,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "machine-learning-for-trading",
@@ -45207,11 +45207,11 @@
     "sourcing",
     "live"
    ],
-   "stars": 22750,
+   "stars": 22821,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "onnx",
@@ -45236,11 +45236,11 @@
     "learning",
     "interoperability"
    ],
-   "stars": 21882,
+   "stars": 21896,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "rasa",
@@ -45272,11 +45272,11 @@
     "conversations",
     "dialogue"
    ],
-   "stars": 21423,
+   "stars": 21424,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Auto-claude-code-research-in-sleep",
@@ -45307,11 +45307,11 @@
     "only",
     "skills"
    ],
-   "stars": 21376,
+   "stars": 21493,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "pytorch-deep-learning",
@@ -45334,11 +45334,11 @@
     "mastery",
     "course"
    ],
-   "stars": 19614,
+   "stars": 19623,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "tfjs",
@@ -45365,11 +45365,11 @@
     "deploying",
     "models"
    ],
-   "stars": 19154,
+   "stars": 19155,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "LightGBM",
@@ -45394,11 +45394,11 @@
     "boosting",
     "mart"
    ],
-   "stars": 19128,
+   "stars": 19142,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "DocsGPT",
@@ -45430,11 +45430,11 @@
     "agent",
     "builder"
    ],
-   "stars": 18430,
+   "stars": 18445,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "vision",
@@ -45454,11 +45454,11 @@
     "specific",
     "computer"
    ],
-   "stars": 18089,
+   "stars": 18093,
    "lic": "BSD-3-Clause",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "argo-workflows",
@@ -45482,11 +45482,11 @@
     "engine",
     "kubernetes"
    ],
-   "stars": 17181,
+   "stars": 17186,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "MNN",
@@ -45517,11 +45517,11 @@
     "alibaba",
     "powering"
    ],
-   "stars": 16859,
+   "stars": 16881,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "gensim",
@@ -45551,7 +45551,7 @@
    "lic": "LGPL-2.1",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "burn",
@@ -45579,11 +45579,11 @@
     "learning",
     "framework"
    ],
-   "stars": 16518,
+   "stars": 16527,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ggml",
@@ -45600,11 +45600,11 @@
     "machine",
     "learning"
    ],
-   "stars": 16453,
+   "stars": 16468,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "kubeflow",
@@ -45630,11 +45630,11 @@
     "native",
     "platform"
    ],
-   "stars": 16025,
+   "stars": 16029,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "optuna",
@@ -45654,11 +45654,11 @@
     "optimization",
     "framework"
    ],
-   "stars": 15308,
+   "stars": 15318,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ChatterBot",
@@ -45685,11 +45685,11 @@
     "creating",
     "chat"
    ],
-   "stars": 14528,
+   "stars": 14532,
    "lic": "BSD-3-Clause",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "dlib",
@@ -45721,7 +45721,7 @@
    "lic": "BSL-1.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "stable-baselines3",
@@ -45747,11 +45747,11 @@
     "reinforcement",
     "learning"
    ],
-   "stars": 14160,
+   "stars": 14173,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "tvm",
@@ -45775,11 +45775,11 @@
     "learning",
     "framework"
    ],
-   "stars": 13998,
+   "stars": 14002,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "speech-to-speech",
@@ -45803,11 +45803,11 @@
     "agents",
     "models"
    ],
-   "stars": 14020,
+   "stars": 14029,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "fg-data-profiling",
@@ -45837,11 +45837,11 @@
     "exploratory",
     "analysis"
    ],
-   "stars": 13775,
+   "stars": 13781,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "pytorch-grad-cam",
@@ -45870,11 +45870,11 @@
     "cnns",
     "transformers"
    ],
-   "stars": 13030,
+   "stars": 13028,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "kimi-k3-in-c",
@@ -45906,11 +45906,11 @@
     "portable",
     "blas"
    ],
-   "stars": 13733,
+   "stars": 13783,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "cleanlab",
@@ -45938,11 +45938,11 @@
     "package",
     "quality"
    ],
-   "stars": 11798,
+   "stars": 11802,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "wandb",
@@ -45973,11 +45973,11 @@
     "tune",
     "models"
    ],
-   "stars": 11406,
+   "stars": 11402,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "MLAlgorithms",
@@ -46002,11 +46002,11 @@
     "algorithms",
     "implementations"
    ],
-   "stars": 11186,
+   "stars": 11190,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "amazon-sagemaker-examples",
@@ -46037,11 +46037,11 @@
     "deploy",
     "machine"
    ],
-   "stars": 11040,
+   "stars": 11042,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Soup",
@@ -46075,11 +46075,11 @@
     "trains",
     "model"
    ],
-   "stars": 11398,
+   "stars": 11445,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "skypilot",
@@ -46106,11 +46106,11 @@
     "turns",
     "fragmented"
    ],
-   "stars": 11014,
+   "stars": 11024,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "autogluon",
@@ -46136,11 +46136,11 @@
     "lines",
     "code"
    ],
-   "stars": 10888,
+   "stars": 10894,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "doccano",
@@ -46170,7 +46170,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "metaflow",
@@ -46199,11 +46199,11 @@
     "deploy",
     "systems"
    ],
-   "stars": 10423,
+   "stars": 10437,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "techniques",
@@ -46229,11 +46229,11 @@
     "aerial",
     "imagery"
    ],
-   "stars": 10329,
+   "stars": 10330,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "TradingAgents",
@@ -46257,12 +46257,12 @@
     "اصطناعي",
     "trading"
    ],
-   "stars": 127514,
+   "stars": 127914,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "caveman",
@@ -46284,12 +46284,12 @@
     "بروكسي",
     "token"
    ],
-   "stars": 128964,
+   "stars": 129508,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "paperclip",
@@ -46310,12 +46310,12 @@
     "تنظيم",
     "agent"
    ],
-   "stars": 124662,
+   "stars": 125433,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "headroom",
@@ -46335,12 +46335,12 @@
     "سجلات",
     "rag"
    ],
-   "stars": 82651,
+   "stars": 82782,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "LlamaFactory",
@@ -46362,12 +46362,12 @@
     "اصطناعي",
     "llm"
    ],
-   "stars": 76719,
+   "stars": 76751,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "humanizer",
@@ -46388,12 +46388,12 @@
     "اصطناعي",
     "تنقيح"
    ],
-   "stars": 84803,
+   "stars": 85843,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "system_prompts_leaks",
@@ -46417,12 +46417,12 @@
     "جيميناي",
     "اطلاع"
    ],
-   "stars": 75406,
+   "stars": 75634,
    "lic": "CC0-1.0",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "MetaGPT",
@@ -46443,12 +46443,12 @@
     "تطوير",
     "تلقائي"
    ],
-   "stars": 71871,
+   "stars": 71890,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "mem0",
@@ -46468,12 +46468,12 @@
     "محادثات",
     "memory"
    ],
-   "stars": 71029,
+   "stars": 71158,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "context7",
@@ -46494,12 +46494,12 @@
     "برمجه",
     "احدث"
    ],
-   "stars": 67006,
+   "stars": 67144,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "mempalace",
@@ -46517,12 +46517,12 @@
     "وكيل",
     "memory"
    ],
-   "stars": 61157,
+   "stars": 61191,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "cherry-studio",
@@ -46546,12 +46546,12 @@
     "بي",
     "تي"
    ],
-   "stars": 54848,
+   "stars": 54967,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "llama_index",
@@ -46574,12 +46574,12 @@
     "اصطناعي",
     "اسال"
    ],
-   "stars": 53406,
+   "stars": 53415,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "CowAgent",
@@ -46598,12 +46598,12 @@
     "وكيل",
     "مهام"
    ],
-   "stars": 48530,
+   "stars": 48600,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "AstrBot",
@@ -46625,12 +46625,12 @@
     "تلقائي",
     "مساعد"
    ],
-   "stars": 48878,
+   "stars": 49005,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "milvus",
@@ -46651,12 +46651,12 @@
     "اصطناعي",
     "vector"
    ],
-   "stars": 46958,
+   "stars": 46971,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "langgraph",
@@ -46676,12 +46676,12 @@
     "لانجشين",
     "agent"
    ],
-   "stars": 46853,
+   "stars": 46996,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "airllm",
@@ -46703,12 +46703,12 @@
     "شاشه",
     "ذاكره"
    ],
-   "stars": 44652,
+   "stars": 44710,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "magpie",
@@ -46729,12 +46729,12 @@
     "ذكاء",
     "اصطناعي"
    ],
-   "stars": 52666,
+   "stars": 53506,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "openhuman",
@@ -46752,12 +46752,12 @@
     "توفير",
     "مهام"
    ],
-   "stars": 43346,
+   "stars": 43389,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "LightRAG",
@@ -46778,12 +46778,12 @@
     "قاعده",
     "معرفه"
    ],
-   "stars": 41334,
+   "stars": 41374,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "PageIndex",
@@ -46802,12 +46802,12 @@
     "اصطناعي",
     "اسال"
    ],
-   "stars": 41429,
+   "stars": 41446,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "oh-my-pi",
@@ -46825,12 +46825,12 @@
     "محرر",
     "وكيل"
    ],
-   "stars": 42060,
+   "stars": 42236,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ChatTTS",
@@ -46851,12 +46851,12 @@
     "tts",
     "قراءه"
    ],
-   "stars": 40228,
+   "stars": 40231,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "llmfit",
@@ -46876,12 +46876,12 @@
     "محلي",
     "مواصفات"
    ],
-   "stars": 42012,
+   "stars": 42136,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "langextract",
@@ -46901,12 +46901,12 @@
     "ذكاء",
     "اصطناعي"
    ],
-   "stars": 39796,
+   "stars": 40123,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Vibe-Trading",
@@ -46924,12 +46924,12 @@
     "ذكاء",
     "اصطناعي"
    ],
-   "stars": 44090,
+   "stars": 44921,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "sglang",
@@ -46949,12 +46949,12 @@
     "استنتاج",
     "llm"
    ],
-   "stars": 40235,
+   "stars": 40318,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "CopilotKit",
@@ -46974,12 +46974,12 @@
     "ريأكت",
     "شات"
    ],
-   "stars": 39419,
+   "stars": 39463,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "next-ai-draw-io",
@@ -46997,12 +46997,12 @@
     "اصطناعي",
     "فلوتشارت"
    ],
-   "stars": 37724,
+   "stars": 37764,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "agentscope",
@@ -47020,12 +47020,12 @@
     "بناء",
     "تشغيل"
    ],
-   "stars": 38070,
+   "stars": 38164,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "graphrag",
@@ -47045,12 +47045,12 @@
     "رسم",
     "بياني"
    ],
-   "stars": 37520,
+   "stars": 37577,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "mcp-for-blender",
@@ -47071,11 +47071,11 @@
     "اصطناعي",
     "نمذجه"
    ],
-   "stars": 41716,
+   "stars": 42508,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "SillyTavern",
@@ -47094,12 +47094,12 @@
     "محادثه",
     "واجهه"
    ],
-   "stars": 37171,
+   "stars": 37247,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "AionUi",
@@ -47117,12 +47117,12 @@
     "تطبيق",
     "زميل"
    ],
-   "stars": 35042,
+   "stars": 35086,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "9router",
@@ -47148,11 +47148,11 @@
     "code",
     "cursor"
    ],
-   "stars": 33711,
+   "stars": 33768,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "code-review-graph",
@@ -47181,11 +47181,11 @@
     "persistent",
     "codebase"
    ],
-   "stars": 33302,
+   "stars": 33327,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "openai-agents-python",
@@ -47209,11 +47209,11 @@
     "agent",
     "workflows"
    ],
-   "stars": 31596,
+   "stars": 31672,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "semantic-kernel",
@@ -47237,11 +47237,11 @@
     "quickly",
     "apps"
    ],
-   "stars": 28918,
+   "stars": 28925,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "agenticSeek",
@@ -47270,11 +47270,11 @@
     "enjoy",
     "autonomous"
    ],
-   "stars": 27771,
+   "stars": 27782,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "haystack",
@@ -47303,11 +47303,11 @@
     "ready",
     "applications"
    ],
-   "stars": 27331,
+   "stars": 27348,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "toon",
@@ -47331,11 +47331,11 @@
     "human",
     "readable"
    ],
-   "stars": 25775,
+   "stars": 25787,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "letta",
@@ -47360,11 +47360,11 @@
     "self",
     "improve"
    ],
-   "stars": 25836,
+   "stars": 25871,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "omlx",
@@ -47391,11 +47391,11 @@
     "silicon",
     "managed"
    ],
-   "stars": 26384,
+   "stars": 26578,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "skyvern",
@@ -47419,11 +47419,11 @@
     "automate",
     "workflows"
    ],
-   "stars": 23769,
+   "stars": 23789,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "opik",
@@ -47452,11 +47452,11 @@
     "workflows",
     "comprehensive"
    ],
-   "stars": 23728,
+   "stars": 23744,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "mlc-llm",
@@ -47477,11 +47477,11 @@
     "engine",
     "compilation"
    ],
-   "stars": 23703,
+   "stars": 23735,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "opcode",
@@ -47509,11 +47509,11 @@
     "manage",
     "interactive"
    ],
-   "stars": 22499,
+   "stars": 22496,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "adk-python",
@@ -47542,11 +47542,11 @@
     "deploying",
     "sophisticated"
    ],
-   "stars": 22849,
+   "stars": 22886,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "unilm",
@@ -47577,11 +47577,11 @@
     "tasks",
     "languages"
    ],
-   "stars": 22255,
+   "stars": 22260,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "jcode",
@@ -47613,11 +47613,11 @@
     "rust",
     "heavy"
    ],
-   "stars": 24159,
+   "stars": 24273,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Qwen",
@@ -47643,11 +47643,11 @@
     "language",
     "model"
    ],
-   "stars": 22236,
+   "stars": 22255,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "peft",
@@ -47672,11 +47672,11 @@
     "fine",
     "tuning"
    ],
-   "stars": 22073,
+   "stars": 22087,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "pydantic-ai",
@@ -47703,11 +47703,11 @@
     "generation",
     "embeddings"
    ],
-   "stars": 21959,
+   "stars": 22008,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "DeepResearch",
@@ -47730,11 +47730,11 @@
     "research",
     "leading"
    ],
-   "stars": 20242,
+   "stars": 20244,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "web-llm",
@@ -47761,11 +47761,11 @@
     "inference",
     "engine"
    ],
-   "stars": 19515,
+   "stars": 19528,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "browser-harness",
@@ -47793,11 +47793,11 @@
     "logged",
     "prompt"
    ],
-   "stars": 19592,
+   "stars": 19626,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "a2ui",
@@ -47827,11 +47827,11 @@
     "apps",
     "render"
    ],
-   "stars": 20520,
+   "stars": 20605,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "agent-lightning",
@@ -47853,11 +47853,11 @@
     "light",
     "agents"
    ],
-   "stars": 19338,
+   "stars": 19384,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "WeClone",
@@ -47886,11 +47886,11 @@
     "clones",
     "sound"
    ],
-   "stars": 18504,
+   "stars": 18515,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "parlant",
@@ -47917,11 +47917,11 @@
     "agents",
     "coding"
    ],
-   "stars": 18424,
+   "stars": 18426,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "openfang",
@@ -47945,11 +47945,11 @@
     "operating",
     "system"
    ],
-   "stars": 18289,
+   "stars": 18290,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "generative-ai",
@@ -47975,11 +47975,11 @@
     "cloud",
     "platform"
    ],
-   "stars": 18180,
+   "stars": 18190,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "edict",
@@ -48008,11 +48008,11 @@
     "agents",
     "real"
    ],
-   "stars": 17178,
+   "stars": 17175,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "opensre",
@@ -48041,11 +48041,11 @@
     "agent",
     "reliability"
    ],
-   "stars": 18459,
+   "stars": 18467,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "PentestGPT",
@@ -48070,11 +48070,11 @@
     "large",
     "language"
    ],
-   "stars": 17146,
+   "stars": 17199,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ragas",
@@ -48093,11 +48093,11 @@
     "application",
     "evaluations"
    ],
-   "stars": 16701,
+   "stars": 16726,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "prompt-master",
@@ -48122,11 +48122,11 @@
     "tokens",
     "credits"
    ],
-   "stars": 17487,
+   "stars": 17576,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "unity-mcp",
@@ -48149,10 +48149,10 @@
     "copilot",
     "cursor"
    ],
-   "stars": 17049,
+   "stars": 17202,
    "lic": "MIT",
    "checked": "2026-11-29",
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ms-swift",
@@ -48179,11 +48179,11 @@
     "qwen",
     "internlm"
    ],
-   "stars": 16373,
+   "stars": 16396,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "openui",
@@ -48208,11 +48208,11 @@
     "standard",
     "generative"
    ],
-   "stars": 27120,
+   "stars": 28575,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "RD-Agent",
@@ -48241,11 +48241,11 @@
     "especially",
     "core"
    ],
-   "stars": 15950,
+   "stars": 16002,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "E2B",
@@ -48275,11 +48275,11 @@
     "grade",
     "agents"
    ],
-   "stars": 15388,
+   "stars": 15422,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Prompt-Engineering-Guide",
@@ -48301,12 +48301,12 @@
     "دليل",
     "prompt"
    ],
-   "stars": 81023,
+   "stars": 81093,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "yolov5",
@@ -48333,7 +48333,7 @@
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ColossalAI",
@@ -48353,12 +48353,12 @@
     "تسريع",
     "توفير"
    ],
-   "stars": 41424,
+   "stars": 41426,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "diffusers",
@@ -48379,12 +48379,12 @@
     "ستيبل",
     "ديفيوجن"
    ],
-   "stars": 35200,
+   "stars": 35213,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "label-studio",
@@ -48412,11 +48412,11 @@
     "labeling",
     "standardized"
    ],
-   "stars": 28927,
+   "stars": 28953,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "spleeter",
@@ -48441,11 +48441,11 @@
     "pretrained",
     "models"
    ],
-   "stars": 28589,
+   "stars": 28593,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "deep-learning-for-image-processing",
@@ -48471,11 +48471,11 @@
     "object",
     "detection"
    ],
-   "stars": 26480,
+   "stars": 26484,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "JARVIS",
@@ -48497,11 +48497,11 @@
     "https",
     "arxiv"
    ],
-   "stars": 26007,
+   "stars": 26023,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "pytorch_geometric",
@@ -48522,11 +48522,11 @@
     "network",
     "library"
    ],
-   "stars": 24199,
+   "stars": 24203,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "magika",
@@ -48551,11 +48551,11 @@
     "types",
     "detection"
    ],
-   "stars": 19113,
+   "stars": 19159,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "camel",
@@ -48581,11 +48581,11 @@
     "finding",
     "scaling"
    ],
-   "stars": 18168,
+   "stars": 18177,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "labelme",
@@ -48613,11 +48613,11 @@
     "circle",
     "line"
    ],
-   "stars": 16384,
+   "stars": 16385,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "stable-diffusion-webui-colab",
@@ -48641,11 +48641,11 @@
     "diffusion",
     "webui"
    ],
-   "stars": 15864,
+   "stars": 15868,
    "lic": "Unlicense",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "openface",
@@ -48669,7 +48669,7 @@
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "vosk-api",
@@ -48699,11 +48699,11 @@
     "python",
     "java"
    ],
-   "stars": 15342,
+   "stars": 15346,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "RWKV-LM",
@@ -48731,11 +48731,11 @@
     "trained",
     "transformer"
    ],
-   "stars": 14820,
+   "stars": 14822,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "carla",
@@ -48759,11 +48759,11 @@
     "driving",
     "research"
    ],
-   "stars": 14906,
+   "stars": 14922,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "dgl",
@@ -48789,7 +48789,7 @@
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "YuE",
@@ -48817,11 +48817,11 @@
     "shot",
     "covers"
    ],
-   "stars": 14192,
+   "stars": 14221,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "litgpt",
@@ -48850,11 +48850,11 @@
     "deploy",
     "scale"
    ],
-   "stars": 13803,
+   "stars": 13808,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "TensorRT",
@@ -48874,11 +48874,11 @@
     "deep",
     "learning"
    ],
-   "stars": 13556,
+   "stars": 13562,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "openvino",
@@ -48907,11 +48907,11 @@
     "optimizing",
     "deploying"
    ],
-   "stars": 13944,
+   "stars": 13962,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Time-Series-Library",
@@ -48933,11 +48933,11 @@
     "models",
     "general"
    ],
-   "stars": 13192,
+   "stars": 13196,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "HRM",
@@ -48957,11 +48957,11 @@
     "official",
     "release"
    ],
-   "stars": 12677,
+   "stars": 12676,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "MOSS",
@@ -48985,11 +48985,11 @@
     "fudan",
     "university"
    ],
-   "stars": 12409,
+   "stars": 12413,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "denoising-diffusion-pytorch",
@@ -49015,7 +49015,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "YOLOX",
@@ -49041,11 +49041,11 @@
     "exceeding",
     "yolov"
    ],
-   "stars": 10764,
+   "stars": 10772,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "yolov3",
@@ -49072,11 +49072,11 @@
     "real",
     "time"
    ],
-   "stars": 10659,
+   "stars": 10660,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "pyod",
@@ -49107,11 +49107,11 @@
     "time",
     "series"
    ],
-   "stars": 10146,
+   "stars": 10147,
    "lic": "BSD-2-Clause",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "PySyft",
@@ -49139,11 +49139,11 @@
     "else",
     "server"
    ],
-   "stars": 10073,
+   "stars": 10071,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "espnet",
@@ -49170,11 +49170,11 @@
     "processing",
     "toolkit"
    ],
-   "stars": 10040,
+   "stars": 10039,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "sonnet",
@@ -49199,7 +49199,7 @@
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "models",
@@ -49219,11 +49219,11 @@
     "state",
     "format"
    ],
-   "stars": 9885,
+   "stars": 9887,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "einops",
@@ -49248,11 +49248,11 @@
     "code",
     "others"
    ],
-   "stars": 9659,
+   "stars": 9658,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "darts",
@@ -49280,11 +49280,11 @@
     "detection",
     "time"
    ],
-   "stars": 9640,
+   "stars": 9644,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "oneflow",
@@ -49311,11 +49311,11 @@
     "friendly",
     "scalable"
    ],
-   "stars": 9436,
+   "stars": 9437,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "autokeras",
@@ -49343,7 +49343,7 @@
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "gpt4free",
@@ -49366,12 +49366,12 @@
     "اصطناعي",
     "بديل"
    ],
-   "stars": 67269,
+   "stars": 67284,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "chatbox",
@@ -49392,12 +49392,12 @@
     "برنامج",
     "نماذج"
    ],
-   "stars": 42874,
+   "stars": 42900,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "sim",
@@ -49429,11 +49429,11 @@
     "workflows",
     "builders"
    ],
-   "stars": 30379,
+   "stars": 30398,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "python-telegram-bot",
@@ -49453,11 +49453,11 @@
     "wrapper",
     "refuse"
    ],
-   "stars": 29679,
+   "stars": 29690,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "kotaemon",
@@ -49476,11 +49476,11 @@
     "chatting",
     "documents"
    ],
-   "stars": 25980,
+   "stars": 25979,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "CosyVoice",
@@ -49510,11 +49510,11 @@
     "providing",
     "inference"
    ],
-   "stars": 24987,
+   "stars": 25074,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "coze-studio",
@@ -49541,11 +49541,11 @@
     "creation",
     "debugging"
    ],
-   "stars": 21870,
+   "stars": 21879,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "eliza",
@@ -49567,11 +49567,11 @@
     "operating",
     "system"
    ],
-   "stars": 20012,
+   "stars": 20027,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "leon",
@@ -49597,11 +49597,11 @@
     "قراءة",
     "personal"
    ],
-   "stars": 17799,
+   "stars": 17803,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ChuanhuChatGPT",
@@ -49629,11 +49629,11 @@
     "finetuning",
     "query"
    ],
-   "stars": 15201,
+   "stars": 15199,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "botpress",
@@ -49659,11 +49659,11 @@
     "deploy",
     "agents"
    ],
-   "stars": 15035,
+   "stars": 15042,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "hermes-desktop",
@@ -49686,11 +49686,11 @@
     "companion",
     "agent"
    ],
-   "stars": 14717,
+   "stars": 14726,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "assistant-ui",
@@ -49716,11 +49716,11 @@
     "library",
     "chat"
    ],
-   "stars": 13795,
+   "stars": 13836,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "aichat",
@@ -49754,11 +49754,11 @@
     "access",
     "openai"
    ],
-   "stars": 10676,
+   "stars": 10681,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ChatRWKV",
@@ -49783,7 +49783,7 @@
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "node-telegram-bot-api",
@@ -49802,11 +49802,11 @@
     "بوت",
     "واجهة"
    ],
-   "stars": 9221,
+   "stars": 9222,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "GPTCache",
@@ -49836,11 +49836,11 @@
     "llama",
     "index"
    ],
-   "stars": 8244,
+   "stars": 8246,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "agent-squad",
@@ -49869,11 +49869,11 @@
     "complex",
     "conversations"
    ],
-   "stars": 7823,
+   "stars": 7826,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "InternLM",
@@ -49898,11 +49898,11 @@
     "release",
     "series"
    ],
-   "stars": 7278,
+   "stars": 7277,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "MaiBot",
@@ -49932,11 +49932,11 @@
     "understanding",
     "interacting"
    ],
-   "stars": 7274,
+   "stars": 7286,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "DeepPavlov",
@@ -49971,7 +49971,7 @@
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "aidea",
@@ -50003,7 +50003,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "venom",
@@ -50035,7 +50035,7 @@
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "koishi",
@@ -50058,11 +50058,11 @@
     "made",
     "love"
    ],
-   "stars": 6387,
+   "stars": 6389,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "botman",
@@ -50089,7 +50089,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "chatgpt_telegram_bot",
@@ -50108,11 +50108,11 @@
     "chatgpt",
     "claude"
    ],
-   "stars": 5561,
+   "stars": 5560,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "AnyModelBot",
@@ -50141,11 +50141,11 @@
     "dots",
     "duet"
    ],
-   "stars": 5410,
+   "stars": 5417,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "h2o-llmstudio",
@@ -50175,11 +50175,11 @@
     "documentation",
     "https"
    ],
-   "stars": 5199,
+   "stars": 5200,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "gaianet-node",
@@ -50205,11 +50205,11 @@
     "agent",
     "service"
    ],
-   "stars": 5005,
+   "stars": 5004,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "kelivo",
@@ -50236,11 +50236,11 @@
     "mobile",
     "desktop"
    ],
-   "stars": 5205,
+   "stars": 5243,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "gptme",
@@ -50272,11 +50272,11 @@
     "code",
     "uses"
    ],
-   "stars": 4594,
+   "stars": 4604,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ChatUI",
@@ -50299,11 +50299,11 @@
     "library",
     "conversational"
    ],
-   "stars": 4468,
+   "stars": 4470,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "AdalFlow",
@@ -50335,11 +50335,11 @@
     "optimize",
     "applications"
    ],
-   "stars": 4244,
+   "stars": 4245,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "semantic-router",
@@ -50371,11 +50371,11 @@
     "modal",
     "data"
    ],
-   "stars": 4111,
+   "stars": 4112,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "holmesgpt",
@@ -50406,11 +50406,11 @@
     "sandbox",
     "project"
    ],
-   "stars": 4240,
+   "stars": 4283,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "chatgpt-android",
@@ -50437,7 +50437,7 @@
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Gemini-API",
@@ -50463,11 +50463,11 @@
     "engineered",
     "python"
    ],
-   "stars": 3948,
+   "stars": 3954,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "LLamaSharp",
@@ -50493,11 +50493,11 @@
     "device",
     "efficiently"
    ],
-   "stars": 3838,
+   "stars": 3841,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "deep-chat",
@@ -50524,11 +50524,11 @@
     "customizable",
     "website"
    ],
-   "stars": 3770,
+   "stars": 3772,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "llm-workflow-engine",
@@ -50560,7 +50560,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Telegram.Bot",
@@ -50578,11 +50578,11 @@
     "بوت",
     "client"
    ],
-   "stars": 3654,
+   "stars": 3655,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ai",
@@ -50614,11 +50614,11 @@
     "chat",
     "calling"
    ],
-   "stars": 3451,
+   "stars": 3457,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "errbot",
@@ -50646,11 +50646,11 @@
     "service",
     "bring"
    ],
-   "stars": 3317,
+   "stars": 3318,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "tgpt",
@@ -50678,7 +50678,7 @@
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "telegram-bot-sdk",
@@ -50707,7 +50707,7 @@
    "lic": "BSD-3-Clause",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ockam",
@@ -50738,7 +50738,7 @@
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "cli",
@@ -50765,11 +50765,11 @@
     "oauth",
     "oath"
    ],
-   "stars": 4400,
+   "stars": 4402,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "SEAL",
@@ -50790,7 +50790,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "git-secret",
@@ -50814,11 +50814,11 @@
     "inside",
     "repository"
    ],
-   "stars": 4065,
+   "stars": 4066,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "hawk",
@@ -50842,7 +50842,7 @@
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "fully-homomorphic-encryption",
@@ -50862,11 +50862,11 @@
     "homomorphic",
     "demos"
    ],
-   "stars": 3794,
+   "stars": 3793,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "rage",
@@ -50894,11 +50894,11 @@
     "explicit",
     "keys"
    ],
-   "stars": 3828,
+   "stars": 3839,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "wireguard-install",
@@ -50927,11 +50927,11 @@
     "almalinux",
     "rocky"
    ],
-   "stars": 4093,
+   "stars": 4094,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "rustic",
@@ -50954,11 +50954,11 @@
     "backups",
     "powered"
    ],
-   "stars": 3569,
+   "stars": 3580,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "jasypt-spring-boot",
@@ -50980,11 +50980,11 @@
     "integration",
     "boot"
    ],
-   "stars": 3090,
+   "stars": 3091,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Win11Debloat",
@@ -51006,12 +51006,12 @@
     "بلوتوير",
     "windows"
    ],
-   "stars": 66882,
+   "stars": 67461,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "searxng",
@@ -51032,12 +51032,12 @@
     "بديل",
     "بحث"
    ],
-   "stars": 40876,
+   "stars": 40975,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ungoogled-chromium",
@@ -51058,11 +51058,11 @@
     "sans",
     "integration"
    ],
-   "stars": 28592,
+   "stars": 28614,
    "lic": "BSD-3-Clause",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "OpenLogi",
@@ -51088,11 +51088,11 @@
     "written",
     "rust"
    ],
-   "stars": 27758,
+   "stars": 28051,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "helium",
@@ -51109,11 +51109,11 @@
     "private",
     "honest"
    ],
-   "stars": 24358,
+   "stars": 24470,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "komi-store",
@@ -51140,11 +51140,11 @@
     "browse",
     "discover"
    ],
-   "stars": 27176,
+   "stars": 28314,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Obtainium",
@@ -51165,11 +51165,11 @@
     "updates",
     "straight"
    ],
-   "stars": 23138,
+   "stars": 23277,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "optimizer",
@@ -51190,11 +51190,11 @@
     "finest",
     "windows"
    ],
-   "stars": 19094,
+   "stars": 19148,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "portmaster",
@@ -51219,11 +51219,11 @@
     "mass",
     "surveillance"
    ],
-   "stars": 14560,
+   "stars": 14580,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "LEANN",
@@ -51253,11 +51253,11 @@
     "everything",
     "enjoy"
    ],
-   "stars": 13878,
+   "stars": 13881,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "LibreTube",
@@ -51277,11 +51277,11 @@
     "alternative",
     "frontend"
    ],
-   "stars": 13245,
+   "stars": 13259,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "user.js",
@@ -51305,11 +51305,11 @@
     "user",
     "template"
    ],
-   "stars": 13058,
+   "stars": 13059,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "presidio",
@@ -51338,11 +51338,11 @@
     "data",
     "across"
    ],
-   "stars": 12829,
+   "stars": 12955,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Betterfox",
@@ -51366,11 +51366,11 @@
     "browser",
     "better"
    ],
-   "stars": 11062,
+   "stars": 11067,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Zero",
@@ -51390,11 +51390,11 @@
     "first",
     "puts"
    ],
-   "stars": 10944,
+   "stars": 10948,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "DnsServer",
@@ -51415,11 +51415,11 @@
     "technitium",
     "server"
    ],
-   "stars": 10699,
+   "stars": 10718,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "universal-android-debloater-next-generation",
@@ -51444,11 +51444,11 @@
     "rooted",
     "devices"
    ],
-   "stars": 10946,
+   "stars": 11009,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Piped",
@@ -51473,11 +51473,11 @@
     "efficient",
     "design"
    ],
-   "stars": 10353,
+   "stars": 10352,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "anarlog",
@@ -51502,11 +51502,11 @@
     "meetings",
     "sqlite"
    ],
-   "stars": 14751,
+   "stars": 15396,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "fathom",
@@ -51531,11 +51531,11 @@
     "golang",
     "preact"
    ],
-   "stars": 8038,
+   "stars": 8037,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "PureMac",
@@ -51560,11 +51560,11 @@
     "native",
     "swiftui"
    ],
-   "stars": 8944,
+   "stars": 9034,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "datahaven",
@@ -51589,11 +51589,11 @@
     "storagehub",
     "secured"
    ],
-   "stars": 7856,
+   "stars": 7853,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "bleachbit",
@@ -51616,11 +51616,11 @@
     "windows",
     "linux"
    ],
-   "stars": 7907,
+   "stars": 7937,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27",
+   "stars_at": "2026-12-30",
    "ar": true
   },
   {
@@ -51645,11 +51645,11 @@
     "apps",
     "without"
    ],
-   "stars": 7941,
+   "stars": 7979,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "openpanel",
@@ -51673,11 +51673,11 @@
     "optional",
     "self"
    ],
-   "stars": 7425,
+   "stars": 7441,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "stylus",
@@ -51696,11 +51696,11 @@
     "خصوصية",
     "manager"
    ],
-   "stars": 7095,
+   "stars": 7100,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "nogon",
@@ -51720,11 +51720,11 @@
     "خصوصية",
     "engine"
    ],
-   "stars": 6472,
+   "stars": 6484,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "RemoveMacAI",
@@ -51754,11 +51754,11 @@
     "tweaks",
     "analytics"
    ],
-   "stars": 6992,
+   "stars": 7036,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "privacy.sexy",
@@ -51785,11 +51785,11 @@
     "macos",
     "linux"
    ],
-   "stars": 6237,
+   "stars": 6239,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "dsvpn",
@@ -51811,7 +51811,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "homarr",
@@ -51837,11 +51837,11 @@
     "drop",
     "configuration"
    ],
-   "stars": 5621,
+   "stars": 5640,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "tribler",
@@ -51864,11 +51864,11 @@
     "content",
     "discovery"
    ],
-   "stars": 5375,
+   "stars": 5376,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "nod",
@@ -51900,11 +51900,11 @@
     "calls",
     "cancels"
    ],
-   "stars": 8082,
+   "stars": 8178,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Addon",
@@ -51930,11 +51930,11 @@
     "tracking",
     "elements"
    ],
-   "stars": 5195,
+   "stars": 5197,
    "lic": "LGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "app-privacy-policy-generator",
@@ -51961,11 +51961,11 @@
     "mobile",
     "apps"
    ],
-   "stars": 5040,
+   "stars": 5041,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "anonaddy",
@@ -51981,11 +51981,11 @@
     "anonymous",
     "forwarding"
    ],
-   "stars": 4989,
+   "stars": 4993,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "FairEmail",
@@ -52004,11 +52004,11 @@
     "featured",
     "friendly"
    ],
-   "stars": 4925,
+   "stars": 4933,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "locally-uncensored",
@@ -52041,11 +52041,11 @@
     "generation",
     "coding"
    ],
-   "stars": 10500,
+   "stars": 10697,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Ackee",
@@ -52067,11 +52067,11 @@
     "those",
     "care"
    ],
-   "stars": 4738,
+   "stars": 4740,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "FormFilla",
@@ -52096,11 +52096,11 @@
     "application",
     "forms"
    ],
-   "stars": 4610,
+   "stars": 4609,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "lap",
@@ -52128,11 +52128,11 @@
     "local",
     "libraries"
    ],
-   "stars": 4929,
+   "stars": 4981,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "AdguardBrowserExtension",
@@ -52152,11 +52152,11 @@
     "browser",
     "extension"
    ],
-   "stars": 4634,
+   "stars": 4643,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "kudu",
@@ -52177,11 +52177,11 @@
     "linux",
     "scanner"
    ],
-   "stars": 4756,
+   "stars": 4786,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "zen-desktop",
@@ -52208,11 +52208,11 @@
     "macos",
     "linux"
    ],
-   "stars": 4702,
+   "stars": 4717,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "donutbrowser",
@@ -52235,11 +52235,11 @@
     "anti",
     "detect"
    ],
-   "stars": 5137,
+   "stars": 5173,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "UltimaScraper",
@@ -52263,11 +52263,11 @@
     "updated",
     "regularly"
    ],
-   "stars": 4333,
+   "stars": 4341,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "i2pd",
@@ -52291,11 +52291,11 @@
     "anonymous",
     "internet"
    ],
-   "stars": 4323,
+   "stars": 4329,
    "lic": "BSD-3-Clause",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "browser_extension",
@@ -52321,11 +52321,11 @@
     "alternative",
     "friendly"
    ],
-   "stars": 4132,
+   "stars": 4134,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "redlib",
@@ -52343,11 +52343,11 @@
     "front",
     "reddit"
    ],
-   "stars": 4108,
+   "stars": 4110,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Darkument",
@@ -52373,11 +52373,11 @@
     "native",
     "dark"
    ],
-   "stars": 3962,
+   "stars": 3959,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "LinkStack",
@@ -52404,11 +52404,11 @@
     "profile",
     "page"
    ],
-   "stars": 4003,
+   "stars": 4004,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "yogurt",
@@ -52433,11 +52433,11 @@
     "computer",
     "windows"
    ],
-   "stars": 5397,
+   "stars": 5483,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "OxiCloud",
@@ -52465,11 +52465,11 @@
     "storage",
     "files"
    ],
-   "stars": 3863,
+   "stars": 3867,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "meshbird",
@@ -52493,7 +52493,7 @@
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "differential-privacy",
@@ -52509,11 +52509,11 @@
     "differential",
     "libraries"
    ],
-   "stars": 3385,
+   "stars": 3387,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "wBlock",
@@ -52539,11 +52539,11 @@
     "custom",
     "filter"
    ],
-   "stars": 3501,
+   "stars": 3517,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "blokada",
@@ -52570,7 +52570,7 @@
    "lic": "MPL-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "shynet",
@@ -52606,7 +52606,7 @@
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "willow",
@@ -52638,11 +52638,11 @@
     "home",
     "competitive"
    ],
-   "stars": 3152,
+   "stars": 3153,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "cc-gateway",
@@ -52674,7 +52674,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "winscript",
@@ -52699,11 +52699,11 @@
     "includes",
     "privacy"
    ],
-   "stars": 3179,
+   "stars": 3197,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "davx5-ose",
@@ -52726,11 +52726,11 @@
     "access",
     "online"
    ],
-   "stars": 3131,
+   "stars": 3137,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "OpenNutriTracker",
@@ -52754,11 +52754,11 @@
     "simplicity",
     "privacy"
    ],
-   "stars": 3304,
+   "stars": 3330,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Trail-Sense",
@@ -52782,11 +52782,11 @@
     "wilderness",
     "survival"
    ],
-   "stars": 3140,
+   "stars": 3151,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "onetimesecret",
@@ -52811,11 +52811,11 @@
     "gitlab",
     "development"
    ],
-   "stars": 3016,
+   "stars": 3019,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "vuls",
@@ -52841,11 +52841,11 @@
     "container",
     "wordpress"
    ],
-   "stars": 12407,
+   "stars": 12411,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "osv-scanner",
@@ -52867,11 +52867,11 @@
     "provided",
     "https"
    ],
-   "stars": 11885,
+   "stars": 11906,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "frp",
@@ -52895,12 +52895,12 @@
     "تانل",
     "proxy"
    ],
-   "stars": 111318,
+   "stars": 111352,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "teleport",
@@ -52927,11 +52927,11 @@
     "protect",
     "infrastructure"
    ],
-   "stars": 21229,
+   "stars": 21241,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "crowdsec",
@@ -52962,11 +52962,11 @@
     "crowdsourced",
     "malicious"
    ],
-   "stars": 16363,
+   "stars": 16421,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "rathole",
@@ -52993,11 +52993,11 @@
     "written",
     "rust"
    ],
-   "stars": 14610,
+   "stars": 14619,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "opensnitch",
@@ -53019,11 +53019,11 @@
     "little",
     "snitch"
    ],
-   "stars": 14473,
+   "stars": 14481,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "simplewall",
@@ -53046,11 +53046,11 @@
     "activity",
     "computer"
    ],
-   "stars": 9556,
+   "stars": 9575,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ufw-docker",
@@ -53075,11 +53075,11 @@
     "disabling",
     "iptables"
    ],
-   "stars": 6898,
+   "stars": 6899,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "rethink-app",
@@ -53105,11 +53105,11 @@
     "proxifier",
     "firewall"
    ],
-   "stars": 6196,
+   "stars": 6218,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "pfsense",
@@ -53128,7 +53128,7 @@
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "PCAPdroid",
@@ -53151,11 +53151,11 @@
     "monitor",
     "dumper"
    ],
-   "stars": 5536,
+   "stars": 5559,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "esp_wifi_repeater",
@@ -53177,11 +53177,11 @@
     "functional",
     "wifi"
    ],
-   "stars": 5313,
+   "stars": 5315,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "WindowsSpyBlocker",
@@ -53204,11 +53204,11 @@
     "tracking",
     "windows"
    ],
-   "stars": 5268,
+   "stars": 5270,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "fort",
@@ -53222,11 +53222,11 @@
     "windows",
     "جدار"
    ],
-   "stars": 3890,
+   "stars": 3898,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "afwall",
@@ -53247,7 +53247,7 @@
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "clamav",
@@ -53265,11 +53265,11 @@
     "https",
     "docs"
    ],
-   "stars": 7928,
+   "stars": 7944,
    "lic": "GPL-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Loki",
@@ -53289,11 +53289,11 @@
     "فيروسات",
     "yara"
    ],
-   "stars": 3822,
+   "stars": 3824,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "better-auth",
@@ -53317,11 +53317,11 @@
     "comprehensive",
     "framework"
    ],
-   "stars": 31230,
+   "stars": 31263,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "authelia",
@@ -53353,11 +53353,11 @@
     "openid",
     "certified"
    ],
-   "stars": 30023,
+   "stars": 30062,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "next-auth",
@@ -53380,11 +53380,11 @@
     "ريأكت",
     "واجهة"
    ],
-   "stars": 28387,
+   "stars": 28390,
    "lic": "ISC",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "devise",
@@ -53403,11 +53403,11 @@
     "solution",
     "warden"
    ],
-   "stars": 24335,
+   "stars": 24333,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "casbin",
@@ -53433,11 +53433,11 @@
     "control",
     "models"
    ],
-   "stars": 20567,
+   "stars": 20573,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "open-saas",
@@ -53467,11 +53467,11 @@
     "featured",
     "auth"
    ],
-   "stars": 16655,
+   "stars": 16675,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "zitadel",
@@ -53494,11 +53494,11 @@
     "infrastructure",
     "simplified"
    ],
-   "stars": 15920,
+   "stars": 15934,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "logto",
@@ -53524,11 +53524,11 @@
     "oauth",
     "multi"
    ],
-   "stars": 15091,
+   "stars": 15100,
    "lic": "MPL-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "casdoor",
@@ -53557,11 +53557,11 @@
     "management",
     "gateway"
    ],
-   "stars": 15173,
+   "stars": 15194,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "fastapi_mcp",
@@ -53583,10 +53583,10 @@
     "ام سي بي",
     "سيرفر"
    ],
-   "stars": 12037,
+   "stars": 12039,
    "lic": "MIT",
    "checked": "2026-11-29",
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "jwt-auth",
@@ -53606,11 +53606,11 @@
     "token",
     "lumen"
    ],
-   "stars": 11465,
+   "stars": 11464,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "cas",
@@ -53637,11 +53637,11 @@
     "earthlings",
     "beyond"
    ],
-   "stars": 11427,
+   "stars": 11428,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "django-allauth",
@@ -53672,7 +53672,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "hanko",
@@ -53699,11 +53699,11 @@
     "workos",
     "stytch"
    ],
-   "stars": 9108,
+   "stars": 9107,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "nebular",
@@ -53734,7 +53734,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "omniauth",
@@ -53759,7 +53759,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "deepstream.io",
@@ -53785,7 +53785,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "go-grpc-middleware",
@@ -53815,7 +53815,7 @@
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "lldap",
@@ -53837,11 +53837,11 @@
     "light",
     "implementation"
    ],
-   "stars": 6745,
+   "stars": 6749,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "kanidm",
@@ -53865,11 +53865,11 @@
     "management",
     "platform"
    ],
-   "stars": 5720,
+   "stars": 5730,
    "lic": "MPL-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "material-kit-react",
@@ -53899,11 +53899,11 @@
     "contains",
     "features"
    ],
-   "stars": 5572,
+   "stars": 5574,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "doorkeeper",
@@ -53930,7 +53930,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Flask-AppBuilder",
@@ -53962,7 +53962,7 @@
    "lic": "BSD-3-Clause",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ShopifyAutoAuth",
@@ -53989,11 +53989,11 @@
     "oauth",
     "client"
    ],
-   "stars": 4634,
+   "stars": 4630,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "gotrue",
@@ -54017,7 +54017,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "iron-session",
@@ -54044,11 +54044,11 @@
     "javascript",
     "framework"
    ],
-   "stars": 4165,
+   "stars": 4166,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "oauth2-client",
@@ -54074,7 +54074,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "flask-login",
@@ -54098,7 +54098,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "agentcore-samples",
@@ -54125,11 +54125,11 @@
     "scale",
     "reliability"
    ],
-   "stars": 3608,
+   "stars": 3611,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "guardian",
@@ -54152,7 +54152,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "authkit",
@@ -54183,7 +54183,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "vouch-proxy",
@@ -54211,11 +54211,11 @@
     "request",
     "module"
    ],
-   "stars": 3304,
+   "stars": 3305,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "TodoApp",
@@ -54246,7 +54246,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "laravel-auth",
@@ -54274,11 +54274,11 @@
     "social",
     "sign"
    ],
-   "stars": 3036,
+   "stars": 3035,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "SkillSpector",
@@ -54301,10 +54301,10 @@
     "claude-code",
     "مهارات"
    ],
-   "stars": 30796,
+   "stars": 31192,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "dotenv",
@@ -54325,11 +54325,11 @@
     "variables",
     "projects"
    ],
-   "stars": 20586,
+   "stars": 20590,
    "lic": "BSD-2-Clause",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "lynis",
@@ -54354,11 +54354,11 @@
     "systems",
     "assists"
    ],
-   "stars": 17047,
+   "stars": 17069,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "prowler",
@@ -54382,11 +54382,11 @@
     "platform",
     "automates"
    ],
-   "stars": 15522,
+   "stars": 15545,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "scapy",
@@ -54410,11 +54410,11 @@
     "program",
     "library"
    ],
-   "stars": 12760,
+   "stars": 12768,
    "lic": "GPL-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "my-arsenal-of-aws-security-tools",
@@ -54436,11 +54436,11 @@
     "defensive",
     "offensive"
    ],
-   "stars": 9555,
+   "stars": 9554,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "certificates",
@@ -54463,11 +54463,11 @@
     "secure",
     "automated"
    ],
-   "stars": 9191,
+   "stars": 9200,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "gosec",
@@ -54484,11 +54484,11 @@
     "static-code-analysis",
     "checker"
    ],
-   "stars": 9053,
+   "stars": 9058,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "bandit",
@@ -54509,11 +54509,11 @@
     "issues",
     "code"
    ],
-   "stars": 8448,
+   "stars": 8459,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "zizmor",
@@ -54531,11 +54531,11 @@
     "github",
     "actions"
    ],
-   "stars": 7393,
+   "stars": 7405,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "monkey",
@@ -54554,11 +54554,11 @@
     "emulation",
     "platform"
    ],
-   "stars": 7154,
+   "stars": 7157,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "syzkaller",
@@ -54580,11 +54580,11 @@
     "coverage",
     "guided"
    ],
-   "stars": 6453,
+   "stars": 6458,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "dotenvx",
@@ -54609,11 +54609,11 @@
     "secure",
     "creator"
    ],
-   "stars": 5921,
+   "stars": 5923,
    "lic": "BSD-3-Clause",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Modlishka",
@@ -54631,11 +54631,11 @@
     "reverse",
     "proxy"
    ],
-   "stars": 5467,
+   "stars": 5472,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "artex-global",
@@ -54664,11 +54664,11 @@
     "penetration",
     "testing"
    ],
-   "stars": 6897,
+   "stars": 7003,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ThreatMapper",
@@ -54695,11 +54695,11 @@
     "protection",
     "platform"
    ],
-   "stars": 5342,
+   "stars": 5343,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "IntelOwl",
@@ -54721,11 +54721,11 @@
     "intelligence",
     "scale"
    ],
-   "stars": 4873,
+   "stars": 4876,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ApplicationInspector",
@@ -54749,11 +54749,11 @@
     "characteristics",
     "answer"
    ],
-   "stars": 4403,
+   "stars": 4402,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "HyperDbg",
@@ -54773,11 +54773,11 @@
     "state",
     "native"
    ],
-   "stars": 4262,
+   "stars": 4269,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "onecli",
@@ -54806,11 +54806,11 @@
     "employee",
     "secured"
    ],
-   "stars": 3734,
+   "stars": 3754,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "SecretScanner",
@@ -54841,11 +54841,11 @@
     "file",
     "systems"
    ],
-   "stars": 3408,
+   "stars": 3411,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "vps-audit",
@@ -54873,11 +54873,11 @@
     "performance",
     "auditing"
    ],
-   "stars": 3378,
+   "stars": 3384,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "chipsec",
@@ -54895,11 +54895,11 @@
     "assessment",
     "framework"
    ],
-   "stars": 3348,
+   "stars": 3352,
    "lic": "GPL-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "dockle",
@@ -54926,11 +54926,11 @@
     "best",
     "practice"
    ],
-   "stars": 3309,
+   "stars": 3310,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "sysmon-modular",
@@ -54949,11 +54949,11 @@
     "configuration",
     "modules"
    ],
-   "stars": 3222,
+   "stars": 3223,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "betterleaks",
@@ -54983,11 +54983,11 @@
     "secrets",
     "everywhere"
    ],
-   "stars": 3721,
+   "stars": 3755,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ContainerSSH",
@@ -55013,7 +55013,7 @@
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "osv.dev",
@@ -55031,11 +55031,11 @@
     "triage",
     "service"
    ],
-   "stars": 3176,
+   "stars": 3186,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "acme.sh",
@@ -55057,12 +55057,12 @@
     "دومين",
     "certificate"
    ],
-   "stars": 48093,
+   "stars": 48112,
    "lic": "GPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ecapture",
@@ -55089,11 +55089,11 @@
     "installation",
     "supports"
    ],
-   "stars": 15681,
+   "stars": 15687,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "oauth2-proxy",
@@ -55120,11 +55120,11 @@
     "openid",
     "connect"
    ],
-   "stars": 15535,
+   "stars": 15548,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ttyd",
@@ -55146,11 +55146,11 @@
     "share",
     "over"
    ],
-   "stars": 12764,
+   "stars": 12768,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "acme-companion",
@@ -55177,11 +55177,11 @@
     "nginx",
     "proxy"
    ],
-   "stars": 7733,
+   "stars": 7735,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Kitura",
@@ -55205,7 +55205,7 @@
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "beast",
@@ -55230,7 +55230,7 @@
    "lic": "BSL-1.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "websockify",
@@ -55255,11 +55255,11 @@
     "connect",
     "application"
    ],
-   "stars": 4514,
+   "stars": 4515,
    "lic": "LGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "sslyze",
@@ -55279,11 +55279,11 @@
     "https",
     "scanning"
    ],
-   "stars": 3815,
+   "stars": 3816,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "illustrated-tls12",
@@ -55311,7 +55311,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "FluentFTP",
@@ -55338,11 +55338,11 @@
     "extensive",
     "commands"
    ],
-   "stars": 3414,
+   "stars": 3415,
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "NetCoreServer",
@@ -55373,7 +55373,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "badssl.com",
@@ -55399,11 +55399,11 @@
     "against",
     "configs"
    ],
-   "stars": 3066,
+   "stars": 3067,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "bunkerweb",
@@ -55431,11 +55431,11 @@
     "application",
     "firewall"
    ],
-   "stars": 11528,
+   "stars": 11561,
    "lic": "AGPL-3.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "wafw00f",
@@ -55457,11 +55457,11 @@
     "products",
     "protecting"
    ],
-   "stars": 6634,
+   "stars": 6635,
    "lic": "BSD-3-Clause",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "coraza",
@@ -55484,11 +55484,11 @@
     "firewall",
     "library"
    ],
-   "stars": 4149,
+   "stars": 4159,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "padrino-framework",
@@ -55511,7 +55511,7 @@
    "lic": "MIT",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "coreruleset",
@@ -55529,11 +55529,11 @@
     "official",
     "repository"
    ],
-   "stars": 3430,
+   "stars": 3433,
    "lic": "Apache-2.0",
    "checked": "2026-11-29",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Spoolman",
@@ -55557,11 +55557,11 @@
     "filament",
     "spools"
    ],
-   "stars": 3238,
+   "stars": 3257,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "diagrams",
@@ -55581,12 +55581,12 @@
     "كود",
     "ديجرام"
    ],
-   "stars": 42868,
+   "stars": 42870,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "plantuml",
@@ -55608,11 +55608,11 @@
     "textual",
     "description"
    ],
-   "stars": 13493,
+   "stars": 13497,
    "lic": "LGPL-3.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "drawio-skill",
@@ -55635,10 +55635,10 @@
     "مهارات",
     "وكيل"
    ],
-   "stars": 11509,
+   "stars": 11536,
    "lic": "MIT",
    "checked": "2026-11-30",
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "vscode-drawio",
@@ -55661,11 +55661,11 @@
     "diagrams",
     "code"
    ],
-   "stars": 9520,
+   "stars": 9523,
    "lic": "GPL-3.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "flowgram.ai",
@@ -55695,11 +55695,11 @@
     "form",
     "variable"
    ],
-   "stars": 8666,
+   "stars": 8665,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "C4-PlantUML",
@@ -55724,11 +55724,11 @@
     "describing",
     "communicate"
    ],
-   "stars": 7482,
+   "stars": 7488,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "answer-me-with-html",
@@ -55762,11 +55762,11 @@
     "questions",
     "page"
    ],
-   "stars": 7130,
+   "stars": 7219,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "vue-chartjs",
@@ -55789,11 +55789,11 @@
     "واجهة",
     "wrapper"
    ],
-   "stars": 5709,
+   "stars": 5711,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "vis-network",
@@ -55815,11 +55815,11 @@
     "customizable",
     "views"
    ],
-   "stars": 3658,
+   "stars": 3660,
    "lic": "Apache-2.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "rover",
@@ -55839,11 +55839,11 @@
     "configuration",
     "explorer"
    ],
-   "stars": 3353,
+   "stars": 3352,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "stack-diagram",
@@ -55870,11 +55870,11 @@
     "architecture",
     "official"
    ],
-   "stars": 3397,
+   "stars": 3414,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "mactype",
@@ -55892,11 +55892,11 @@
     "rendering",
     "windows"
    ],
-   "stars": 12080,
+   "stars": 12083,
    "lic": "GPL-3.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "beautiful-web-type",
@@ -55920,11 +55920,11 @@
     "https",
     "beautifulwebtype"
    ],
-   "stars": 7355,
+   "stars": 7357,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "fontmin",
@@ -55945,7 +55945,7 @@
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "opentype.js",
@@ -55968,11 +55968,11 @@
     "write",
     "fonts"
    ],
-   "stars": 5075,
+   "stars": 5079,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Cozette",
@@ -55996,11 +55996,11 @@
     "optimized",
     "coziness"
    ],
-   "stars": 3922,
+   "stars": 3926,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "departure-mono",
@@ -56020,11 +56020,11 @@
     "techy",
     "vibe"
    ],
-   "stars": 3766,
+   "stars": 3773,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "modern-font-stacks",
@@ -56051,11 +56051,11 @@
     "every",
     "operating"
    ],
-   "stars": 3548,
+   "stars": 3549,
    "lic": "CC0-1.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Mochy-Music",
@@ -56076,11 +56076,11 @@
     "sleek",
     "made"
    ],
-   "stars": 11366,
+   "stars": 12291,
    "lic": "GPL-3.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Sink",
@@ -56107,11 +56107,11 @@
     "running",
     "entirely"
    ],
-   "stars": 7362,
+   "stars": 7365,
    "lic": "AGPL-3.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "snowplow",
@@ -56133,11 +56133,11 @@
     "customer",
     "infrastructure"
    ],
-   "stars": 7056,
+   "stars": 7057,
    "lic": "Apache-2.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "covid19india.github.io",
@@ -56164,7 +56164,7 @@
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Tautulli",
@@ -56188,11 +56188,11 @@
     "media",
     "server"
    ],
-   "stars": 6667,
+   "stars": 6673,
    "lic": "GPL-3.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "helicone",
@@ -56223,11 +56223,11 @@
     "evaluate",
     "experiment"
    ],
-   "stars": 6335,
+   "stars": 6337,
    "lic": "Apache-2.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "phpinsights",
@@ -56257,7 +56257,7 @@
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "django-DefectDojo",
@@ -56283,11 +56283,11 @@
     "management",
     "aspm"
    ],
-   "stars": 5446,
+   "stars": 5460,
    "lic": "BSD-3-Clause",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "github-profile-views-counter",
@@ -56318,7 +56318,7 @@
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "langwatch",
@@ -56351,11 +56351,11 @@
     "test",
     "route"
    ],
-   "stars": 5108,
+   "stars": 5115,
    "lic": "Apache-2.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "age",
@@ -56383,11 +56383,11 @@
     "data",
     "processing"
    ],
-   "stars": 4987,
+   "stars": 4989,
    "lic": "Apache-2.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ahoy",
@@ -56410,7 +56410,7 @@
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "crate",
@@ -56437,11 +56437,11 @@
     "massive",
     "amounts"
    ],
-   "stars": 4458,
+   "stars": 4459,
    "lic": "Apache-2.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "briefer",
@@ -56471,7 +56471,7 @@
    "lic": "AGPL-3.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "preswald",
@@ -56500,11 +56500,11 @@
     "apps",
     "bundle"
    ],
-   "stars": 4263,
+   "stars": 4262,
    "lic": "Apache-2.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "AgenticResourceRegistry",
@@ -56534,11 +56534,11 @@
     "team",
     "self"
    ],
-   "stars": 4160,
+   "stars": 4163,
    "lic": "Apache-2.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "rotki",
@@ -56566,11 +56566,11 @@
     "protects",
     "privacy"
    ],
-   "stars": 4119,
+   "stars": 4121,
    "lic": "AGPL-3.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "maestro",
@@ -56597,11 +56597,11 @@
     "workflow",
     "orchestrator"
    ],
-   "stars": 3870,
+   "stars": 3873,
    "lic": "Apache-2.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "angle-grinder",
@@ -56626,7 +56626,7 @@
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "roapi",
@@ -56657,7 +56657,7 @@
    "lic": "Apache-2.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "melonDS",
@@ -56673,11 +56673,11 @@
     "العاب",
     "sorta"
    ],
-   "stars": 5333,
+   "stars": 5344,
    "lic": "GPL-3.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ministack",
@@ -56706,11 +56706,11 @@
     "real",
     "databases"
    ],
-   "stars": 5277,
+   "stars": 5282,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "SimpleNES",
@@ -56726,11 +56726,11 @@
     "محاكي",
     "العاب"
    ],
-   "stars": 5109,
+   "stars": 5108,
    "lic": "GPL-3.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "86Box",
@@ -56748,11 +56748,11 @@
     "العاب",
     "machines"
    ],
-   "stars": 5115,
+   "stars": 5126,
    "lic": "GPL-2.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Lemuroid",
@@ -56772,11 +56772,11 @@
     "محاكي",
     "العاب"
    ],
-   "stars": 4635,
+   "stars": 4649,
    "lic": "GPL-3.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Triton",
@@ -56802,11 +56802,11 @@
     "build",
     "program"
    ],
-   "stars": 4410,
+   "stars": 4413,
    "lic": "Apache-2.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "EmulatorJS",
@@ -56827,11 +56827,11 @@
     "frontend",
     "retroarch"
    ],
-   "stars": 4422,
+   "stars": 4427,
    "lic": "GPL-3.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "miasm",
@@ -56854,11 +56854,11 @@
     "engineering",
     "framework"
    ],
-   "stars": 4041,
+   "stars": 4042,
    "lic": "GPL-2.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "sogen",
@@ -56881,7 +56881,7 @@
    "lic": "GPL-2.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "desmume",
@@ -56900,11 +56900,11 @@
     "العاب",
     "nintendo"
    ],
-   "stars": 3720,
+   "stars": 3724,
    "lic": "GPL-2.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Husk",
@@ -56922,11 +56922,11 @@
     "natively",
     "emulated"
    ],
-   "stars": 3872,
+   "stars": 3935,
    "lic": "GPL-2.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Kernarium",
@@ -56948,11 +56948,11 @@
     "kernel",
     "natively"
    ],
-   "stars": 4029,
+   "stars": 4084,
    "lic": "GPL-2.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "RuView",
@@ -56971,12 +56971,12 @@
     "حساس",
     "wifi"
    ],
-   "stars": 110536,
+   "stars": 110841,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "frigate",
@@ -56997,12 +56997,12 @@
     "امن",
     "بيت"
    ],
-   "stars": 38976,
+   "stars": 39092,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ha-mcp",
@@ -57022,10 +57022,10 @@
     "mcp",
     "ام سي بي"
    ],
-   "stars": 8603,
+   "stars": 8671,
    "lic": "MIT",
    "checked": "2026-11-30",
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "evcc",
@@ -57047,11 +57047,11 @@
     "smart",
     "charging"
    ],
-   "stars": 7777,
+   "stars": 7793,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "python-miio",
@@ -57076,11 +57076,11 @@
     "smart",
     "appliances"
    ],
-   "stars": 4352,
+   "stars": 4354,
    "lic": "GPL-3.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "OpenMQTTGateway",
@@ -57107,11 +57107,11 @@
     "beacons",
     "detection"
    ],
-   "stars": 4143,
+   "stars": 4148,
    "lic": "GPL-3.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "android",
@@ -57133,11 +57133,11 @@
     "assistant",
     "companion"
    ],
-   "stars": 4150,
+   "stars": 4162,
    "lic": "Apache-2.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "orientdb",
@@ -57163,11 +57163,11 @@
     "document",
     "reactive"
    ],
-   "stars": 5006,
+   "stars": 5007,
    "lic": "Apache-2.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Medoo",
@@ -57194,7 +57194,7 @@
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "rosedb",
@@ -57219,11 +57219,11 @@
     "engine",
     "bitcask"
    ],
-   "stars": 4890,
+   "stars": 4889,
    "lic": "Apache-2.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "buntdb",
@@ -57245,11 +57245,11 @@
     "custom",
     "indexing"
    ],
-   "stars": 4879,
+   "stars": 4881,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "dataset",
@@ -57271,11 +57271,11 @@
     "table",
     "creation"
    ],
-   "stars": 4866,
+   "stars": 4867,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ydb",
@@ -57301,11 +57301,11 @@
     "strong",
     "consistency"
    ],
-   "stars": 4795,
+   "stars": 4793,
    "lic": "Apache-2.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "sqlectron",
@@ -57337,7 +57337,7 @@
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "esProc",
@@ -57365,7 +57365,7 @@
    "lic": "Apache-2.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "prest",
@@ -57399,11 +57399,11 @@
     "existing",
     "databases"
    ],
-   "stars": 4643,
+   "stars": 4645,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "objectbox-java",
@@ -57427,11 +57427,11 @@
     "device",
     "vector"
    ],
-   "stars": 4631,
+   "stars": 4632,
    "lic": "Apache-2.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "supabase-js",
@@ -57455,11 +57455,11 @@
     "query",
     "subscribe"
    ],
-   "stars": 4651,
+   "stars": 4652,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "redka",
@@ -57481,7 +57481,7 @@
    "lic": "BSD-3-Clause",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "rea",
@@ -57506,12 +57506,12 @@
     "اصطناعي",
     "reverse"
    ],
-   "stars": 512111,
+   "stars": 516191,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Agent-Reach",
@@ -57534,12 +57534,12 @@
     "تصفح",
     "agent"
    ],
-   "stars": 125638,
+   "stars": 130755,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "gemini-cli",
@@ -57560,12 +57560,12 @@
     "جوجل",
     "امر"
    ],
-   "stars": 110301,
+   "stars": 110412,
    "lic": "Apache-2.0",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "lazygit",
@@ -57585,12 +57585,12 @@
     "واجهه",
     "تسهيل"
    ],
-   "stars": 84734,
+   "stars": 84829,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Pake",
@@ -57610,12 +57610,12 @@
     "ويب",
     "برنامج"
    ],
-   "stars": 64799,
+   "stars": 64873,
    "lic": "GPL-3.0",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "dive",
@@ -57634,12 +57634,12 @@
     "تحليل",
     "تصغير"
    ],
-   "stars": 54838,
+   "stars": 54856,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "aider",
@@ -57660,12 +57660,12 @@
     "مساعد",
     "مبرمج"
    ],
-   "stars": 50619,
+   "stars": 50652,
    "lic": "Apache-2.0",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "BotSharp",
@@ -57683,11 +57683,11 @@
     "agent",
     "framework"
    ],
-   "stars": 3125,
+   "stars": 3127,
    "lic": "Apache-2.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "deepseek-harness",
@@ -57710,12 +57710,12 @@
     "agent",
     "plugin"
    ],
-   "stars": 300928,
+   "stars": 302614,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "orca",
@@ -57736,12 +57736,12 @@
     "تشغيل",
     "agent"
    ],
-   "stars": 215979,
+   "stars": 224201,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "claude-mem",
@@ -57764,12 +57764,12 @@
     "حفظ",
     "memory"
    ],
-   "stars": 124276,
+   "stars": 124602,
    "lic": "Apache-2.0",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ragflow",
@@ -57793,12 +57793,12 @@
     "قاعده",
     "معرفه"
    ],
-   "stars": 95939,
+   "stars": 96871,
    "lic": "Apache-2.0",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "OmniRoute",
@@ -57819,12 +57819,12 @@
     "توفير",
     "gateway"
    ],
-   "stars": 96835,
+   "stars": 97813,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ruflo",
@@ -57845,12 +57845,12 @@
     "agent",
     "swarm"
    ],
-   "stars": 85375,
+   "stars": 85658,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "ai-agents-for-beginners",
@@ -57871,12 +57871,12 @@
     "كورس",
     "شرح"
    ],
-   "stars": 84183,
+   "stars": 84407,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "claude-code-best-practice",
@@ -57897,12 +57897,12 @@
     "اصطناعي",
     "دليل"
    ],
-   "stars": 76270,
+   "stars": 76987,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "marketingskills",
@@ -57922,12 +57922,12 @@
     "ذكاء",
     "اصطناعي"
    ],
-   "stars": 68727,
+   "stars": 69506,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "crewAI",
@@ -57947,12 +57947,12 @@
     "اتمتة",
     "agent"
    ],
-   "stars": 62293,
+   "stars": 62398,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "goose",
@@ -57972,12 +57972,12 @@
     "اتمتة",
     "agent"
    ],
-   "stars": 58270,
+   "stars": 58380,
    "lic": "Apache-2.0",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "postiz-app",
@@ -57998,12 +57998,12 @@
     "تسويق",
     "نشر"
    ],
-   "stars": 44593,
+   "stars": 44824,
    "lic": "AGPL-3.0",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "oh-my-claudecode",
@@ -58022,12 +58022,12 @@
     "ذكاء",
     "اصطناعي"
    ],
-   "stars": 41446,
+   "stars": 41469,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "500-AI-Agents-Projects",
@@ -58046,12 +58046,12 @@
     "اصطناعي",
     "قايمه"
    ],
-   "stars": 41493,
+   "stars": 41551,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "claude-code-templates",
@@ -58069,12 +58069,12 @@
     "وكلاء",
     "اوامر"
    ],
-   "stars": 35258,
+   "stars": 35324,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "cognee",
@@ -58091,12 +58091,12 @@
     "ذكاء",
     "اصطناعي"
    ],
-   "stars": 34206,
+   "stars": 34305,
    "lic": "Apache-2.0",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "OpenCLI",
@@ -58120,11 +58120,11 @@
     "browser",
     "agent"
    ],
-   "stars": 33850,
+   "stars": 33962,
    "lic": "Apache-2.0",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Vaultwarden",
@@ -58144,10 +58144,10 @@
     "self",
     "hosted"
    ],
-   "stars": 73377,
+   "stars": 73535,
    "lic": "AGPL-3.0",
    "checked": "2026-11-30",
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "LibreOffice",
@@ -58166,10 +58166,10 @@
     "مستندات",
     "office"
    ],
-   "stars": 4847,
+   "stars": 4863,
    "lic": "GPL-3.0",
    "checked": "2026-11-30",
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Element",
@@ -58186,10 +58186,10 @@
     "تواصل",
     "matrix"
    ],
-   "stars": 13730,
+   "stars": 13742,
    "lic": "AGPL-3.0",
    "checked": "2026-11-30",
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Wireshark",
@@ -58207,10 +58207,10 @@
     "packets",
     "تتبع"
    ],
-   "stars": 10712,
+   "stars": 10750,
    "lic": "GPL-2.0",
    "checked": "2026-11-30",
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "OpenTofu",
@@ -58227,10 +58227,10 @@
     "terraform",
     "infrastructure"
    ],
-   "stars": 31353,
+   "stars": 31382,
    "lic": "MPL-2.0",
    "checked": "2026-11-30",
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "Langchain-Chatchat",
@@ -58249,12 +58249,12 @@
     "rag",
     "ملفات"
    ],
-   "stars": 38716,
+   "stars": 38710,
    "lic": "Apache-2.0",
    "checked": "2026-11-30",
    "auto": true,
    "ar": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "tegaki",
@@ -58278,11 +58278,11 @@
     "supports",
     "text"
    ],
-   "stars": 3555,
+   "stars": 3581,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "operator-mono-lig",
@@ -58308,7 +58308,7 @@
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "laravel-analytics",
@@ -58334,7 +58334,7 @@
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "stats",
@@ -58362,11 +58362,11 @@
     "package",
     "dependencies"
    ],
-   "stars": 3043,
+   "stars": 3044,
    "lic": "MIT",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "weld",
@@ -58391,11 +58391,11 @@
     "runtime",
     "applications"
    ],
-   "stars": 3014,
+   "stars": 3013,
    "lic": "BSD-3-Clause",
    "checked": "2026-11-30",
    "auto": true,
-   "stars_at": "2026-12-27"
+   "stars_at": "2026-12-30"
   },
   {
    "name": "chakra-ui",
@@ -101454,155 +101454,239 @@
    "name": "memex",
    "repo": "memexgarden/memex",
    "cat": "docs",
-   "desc": "Save, annotate and search web pages, PDFs, videos and social posts. Pre-release snapshot. History may change before launch.",
+   "desc": "إضافة متصفح بتحفظ وتعلّق على صفحات الويب وملفات PDF والفيديوهات والبوستات، وبتدوّر فيها كلها بحث كامل (لسه نسخة ما قبل الإطلاق).",
    "kw": [
     "memex",
     "annotate",
     "annotation",
     "annotations",
-    "browser-extension",
-    "chrome-extension",
-    "firefox-addon",
-    "full-text-search",
-    "javascript",
-    "ملاحظات",
-    "تدوين",
-    "save",
-    "search",
-    "pages",
-    "pdfs",
-    "videos",
-    "social",
-    "posts"
+    "حفظ صفحات",
+    "تعليقات",
+    "بحث",
+    "pdf",
+    "إضافة متصفح",
+    "بحث كامل"
    ],
    "stars": 4726,
    "lic": "MIT",
    "checked": "2026-12-29",
    "auto": true,
-   "stars_at": "2026-12-29"
+   "stars_at": "2026-12-29",
+   "ar": true
   },
   {
    "name": "doop",
    "repo": "doop-design/doop",
    "cat": "design",
-   "desc": "The open-source alternative to Paper.design. A multiplayer design canvas where humans and AI agents design together, live. MCP built in.",
+   "desc": "بديل مفتوح المصدر لـ Paper.design: كانفس تصميم بيتشارك فيه أكتر من واحد، والبشر والوكلاء بيصمموا مع بعض لايف، وMCP مدمج جواه.",
    "kw": [
     "doop",
     "ai-agents",
     "canvas",
     "claude",
-    "claude-code",
-    "claude-design",
-    "codex",
-    "design",
-    "design-tool",
-    "alternative",
-    "paper",
-    "multiplayer",
-    "humans",
-    "agents"
+    "تصميم",
+    "كانفس",
+    "وكلاء",
+    "تعاون",
+    "mcp",
+    "بديل مجاني"
    ],
    "stars": 3016,
    "lic": "AGPL-3.0",
    "checked": "2026-12-29",
    "auto": true,
-   "stars_at": "2026-12-29"
+   "stars_at": "2026-12-29",
+   "ar": true
   },
   {
    "name": "dify",
    "repo": "langgenius/dify",
    "cat": "dev",
-   "desc": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move ",
+   "desc": "منصة مفتوحة المصدر لبناء وكلاء ووركفلوذات الذكاء الاصطناعي ومسارات RAG: بتجمع الموديلات والأدوات في مساحة شغل واحدة، وتقدر تشغّلها على السحابة أو على سيرفرك.",
    "kw": [
     "dify",
     "agent",
     "agentic-ai",
     "agentic-framework",
-    "agentic-workflow",
-    "ai",
-    "automation",
-    "claude",
-    "deepseek",
-    "بدون",
-    "كود",
-    "نموذج",
-    "لغوي",
-    "شات",
-    "build",
-    "agentic",
-    "workflows",
-    "pipelines",
-    "rich",
-    "model",
-    "support",
-    "collaborative"
+    "وكلاء",
+    "ذكاء اصطناعي",
+    "rag",
+    "وركفلو",
+    "استضافة ذاتية",
+    "منصة",
+    "llm"
    ],
    "stars": 163945,
    "lic": "Apache-2.0",
    "checked": "2026-12-29",
    "auto": true,
-   "stars_at": "2026-12-29"
+   "stars_at": "2026-12-29",
+   "ar": true
   },
   {
    "name": "tinyasr",
    "repo": "dkaraush/tinyasr",
    "cat": "ai",
-   "desc": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 M",
+   "desc": "مكتبة تعرّف على الكلام خفيفة جدًا: موديلات مضغوطة (حوالي 30-38 ميجا للموديل) بتغطي 75 لغة وتشتغل على الموبايل والديسكتوب والمتصفح.",
    "kw": [
     "tinyasr",
     "english",
     "farsi",
     "italian",
-    "khmer",
-    "model",
-    "persian",
-    "portuguese",
-    "rust",
-    "تفريغ",
-    "نص",
-    "lightweight",
-    "speech",
-    "recognition",
-    "library",
-    "collection",
-    "quantized",
-    "models",
-    "bringing"
+    "تحويل الكلام لنص",
+    "تعرف صوتي",
+    "لغات",
+    "موديلات خفيفة",
+    "موبايل",
+    "متصفح"
    ],
    "stars": 5307,
    "lic": "GPL-3.0",
    "checked": "2026-12-29",
    "auto": true,
-   "stars_at": "2026-12-29"
+   "stars_at": "2026-12-29",
+   "ar": true
   },
   {
    "name": "LibreTV",
    "repo": "LibreSpark/LibreTV",
    "cat": "web",
-   "desc": "Deploy a self-hosted video streaming site in one minute",
+   "desc": "موقع بث فيديو تستضيفه بنفسك وتنشره في دقيقة: واجهة أفلام ومسلسلات جاهزة مبنية بـ Next.js.",
    "kw": [
     "libretv",
     "css",
     "film",
     "html",
-    "movie-web-app",
-    "movies-and-cinemas",
+    "بث فيديو",
+    "أفلام",
+    "مسلسلات",
+    "استضافة ذاتية",
     "nextjs",
-    "tv",
-    "تصميم",
-    "موقع",
-    "ستايل",
-    "deploy",
-    "self",
-    "hosted",
-    "video",
-    "streaming",
-    "site",
-    "minute"
+    "موقع"
    ],
-   "stars": 28451,
+   "stars": 28467,
    "lic": "AGPL-3.0",
    "checked": "2026-12-29",
+   "auto": true,
+   "ar": true,
+   "stars_at": "2026-12-30"
+  },
+  {
+   "name": "affectui",
+   "repo": "flohoeller/affectui",
+   "cat": "web",
+   "desc": "UI for AI agents. React components for what agents do – agent trees, tool calls, traces, handoffs and approvals – and for the rest of your app. One file each, i",
+   "kw": [
+    "affectui",
+    "agent-ui",
+    "ai",
+    "ai-agents",
+    "ai-ui",
+    "animation",
+    "components",
+    "dark-mode",
+    "illustrations",
+    "واجهة",
+    "مكونات",
+    "وكيل",
+    "ذكاء",
+    "اصطناعي",
+    "نموذج",
+    "لغوي",
+    "شات",
+    "ريأكت",
+    "agents",
+    "react",
+    "agent",
+    "trees",
+    "calls",
+    "traces"
+   ],
+   "stars": 3076,
+   "lic": "MIT",
+   "checked": "2026-12-30",
+   "auto": true
+  },
+  {
+   "name": "manifest",
+   "repo": "mnfst/manifest",
+   "cat": "apps",
+   "desc": "Open Source LLM Gateway 🦚",
+   "kw": [
+    "manifest",
+    "ai",
+    "ai-gateway",
+    "ai-sdk",
+    "anthropic",
+    "byok",
+    "cost-tracking",
+    "gateway",
+    "hermes-agent",
+    "استضافة",
+    "ذاتية",
+    "سيرفر"
+   ],
+   "stars": 7737,
+   "lic": "MIT",
+   "checked": "2026-12-30",
+   "auto": true
+  },
+  {
+   "name": "PixelPerch",
+   "repo": "Rover1218/PixelPerch",
+   "cat": "apps",
+   "desc": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One sm",
+   "kw": [
+    "pixelperch",
+    "arm64",
+    "customization",
+    "desktop-app",
+    "direct2d",
+    "dock",
+    "dynamic-island",
+    "notch",
+    "notch-app",
+    "انتاجية",
+    "تنظيم",
+    "dynamic",
+    "island",
+    "glass",
+    "taskbar",
+    "replacement",
+    "windows"
+   ],
+   "stars": 3015,
+   "lic": "MIT",
+   "checked": "2026-12-30",
+   "auto": true
+  },
+  {
+   "name": "creative-writing-skills",
+   "repo": "haowjy/creative-writing-skills",
+   "cat": "skills",
+   "desc": "Writing skills & specialist agents for long-form fiction and nonfiction — blind readers, voice guides, and Markdown canon.",
+   "kw": [
+    "creative-writing-skills",
+    "agent-skills",
+    "ai-writing",
+    "claude-code",
+    "codex",
+    "creative-writing",
+    "multi-agent",
+    "nonfiction",
+    "مهارات",
+    "وكيل",
+    "writing",
+    "skills",
+    "specialist",
+    "agents",
+    "long",
+    "form",
+    "fiction"
+   ],
+   "stars": 681,
+   "lic": "Apache-2.0",
+   "checked": "2026-12-30",
    "auto": true
   }
  ]
