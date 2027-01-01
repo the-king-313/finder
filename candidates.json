@@ -1213,6 +1213,46 @@
    "found": "2026-12-24",
    "status": "approved",
    "reviewed": "2026-12-25"
+  },
+  {
+   "repo": "babysor/UniThroat",
+   "name": "UniThroat",
+   "stars": 36849,
+   "license": "MIT",
+   "desc_en": "Clone a pet's voice from .7s audio. Generate real-time voice for any human and any specie by physical vocal tract. Not a AI.",
+   "topics": [
+    "audio",
+    "beatbox",
+    "bioacoustics",
+    "browser",
+    "dsp",
+    "fdtd",
+    "mcp-server",
+    "offline"
+   ],
+   "cat": "ai",
+   "found": "2027-01-01",
+   "status": "pending"
+  },
+  {
+   "repo": "osert-org/osert-suite",
+   "name": "osert-suite",
+   "stars": 3390,
+   "license": "AGPL-3.0",
+   "desc_en": "OSERT Suite: free and open-source web security testing. Intercepting proxy, Repeater, Intruder, Collaborator and a built-in ZAP scanner. Linux, macOS and Windows. AGPL-3.0.",
+   "topics": [
+    "application-security",
+    "appsec",
+    "bug-bounty",
+    "dast",
+    "http-proxy",
+    "infosec",
+    "intercepting-proxy",
+    "java"
+   ],
+   "cat": "sec",
+   "found": "2027-01-01",
+   "status": "pending"
   }
  ]
 }
