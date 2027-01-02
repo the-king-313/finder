@@ -1232,7 +1232,9 @@
    ],
    "cat": "ai",
    "found": "2027-01-01",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2027-01-02",
+   "note": "already in the catalog through auto-intake after the repo was renamed from UniversalThroat; the old duplicate entry is removed via catalog/remove.json"
   },
   {
    "repo": "osert-org/osert-suite",
@@ -1252,7 +1254,8 @@
    ],
    "cat": "sec",
    "found": "2027-01-01",
-   "status": "pending"
+   "status": "approved",
+   "reviewed": "2027-01-02"
   }
  ]
 }
